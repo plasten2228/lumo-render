@@ -155,6 +155,40 @@ def _round_head(p):
     return q
 
 
+HEAD_N = float(os.environ.get("HEAD_N", 0))
+
+
+def _round_head_mesh(ob):
+    """classic soft head: subdivide the head, push its horizontal section to a superellipse, smooth normals"""
+    import bmesh, math as _m
+    me = ob.data
+    try:
+        me.free_normals_split() if hasattr(me, "free_normals_split") else None
+    except Exception:
+        pass
+    if me.has_custom_normals:
+        bpy.context.view_layer.objects.active = ob
+        me.normals_split_custom_set([(0, 0, 0)] * len(me.loops))
+    bm = bmesh.new(); bm.from_mesh(me)
+    bmesh.ops.subdivide_edges(bm, edges=bm.edges[:], cuts=2, use_grid_fill=True)
+    xs = [v.co.x for v in bm.verts]; ys = [v.co.y for v in bm.verts]
+    cx, cy = (max(xs) + min(xs)) / 2, (max(ys) + min(ys)) / 2
+    sx, sy = (max(xs) - min(xs)) / 2, (max(ys) - min(ys)) / 2
+    n = HEAD_N
+    for v in bm.verts:
+        x, y = (v.co.x - cx) / sx, (v.co.y - cy) / sy
+        if abs(x) + abs(y) < 1e-6:
+            continue
+        th = _m.atan2(y, x); c, s_ = abs(_m.cos(th)), abs(_m.sin(th))
+        k = max(c, s_) * (c ** n + s_ ** n) ** (-1.0 / n)
+        v.co.x = cx + x * k * sx * 1.05; v.co.y = cy + y * k * sy * 1.05
+    bm.to_mesh(me); bm.free()
+    for p in me.polygons:
+        p.use_smooth = True
+    if me.has_custom_normals:
+        me.normals_split_custom_set([(0, 0, 0)] * len(me.loops))
+
+
 def _soften(ob):
     if SOFT_LIMBS <= 0:
         return
@@ -188,9 +222,9 @@ def import_avatar(avatar_dir, name=None):
         else:
             mat = head_material(name + "_head", os.path.join(avatar_dir, p["texture"]), p["color"])
         joint = _empty("%s_%s_joint" % (name, pname), col)
-        if pname == "Head":
-            p = _round_head(p)
         ob = make_mesh("%s_%s" % (name, pname), p, mat, col)
+        if pname == "Head" and HEAD_N > 0:
+            _round_head_mesh(ob)
         if pname != "Head" and len(p["verts"]) < 200:
             if p.get("normals"):
                 ob.data.normals_split_custom_set([(0, 0, 0)] * len(ob.data.loops))
