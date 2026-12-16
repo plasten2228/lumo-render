@@ -120,6 +120,9 @@ for name, avatar in data["actors"].items():
     adir = cdir if os.path.isdir(cdir) and not os.environ.get("PAINTED") else os.path.join(ROOT, "assets", "avatars", avatar)
     rig = rbx_import.import_avatar(adir, name)
     rig["root"].rotation_mode = "XYZ"
+    _k = data.get("scale", {}).get(name, 1.0)
+    if _k != 1.0:
+        rig["root"].scale = (_k, _k, _k)        # root sits at the feet: the body shrinks/grows about them
     rigs[name] = rig
     for ob in rig["collection"].objects:
         if ob.type == "MESH":
