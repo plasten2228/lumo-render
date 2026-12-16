@@ -1,0 +1,2707 @@
+{
+ "cast": {
+  "leo": "lumo_hero",
+  "kai": "ls_kai",
+  "mom": "lp_mom",
+  "grandpa": "lp_grandpa",
+  "kid": "lp_kevin",
+  "kid2": "lp_maya",
+  "dad": "lp_dad",
+  "gran": "lp_grandma"
+ },
+ "beats": [
+  {
+   "set": "moon",
+   "place": {
+    "kid": [
+     0,
+     0.5,
+     0
+    ],
+    "mom": [
+     -4.4,
+     0.5,
+     25
+    ],
+    "dad": [
+     4.4,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "kid",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "fly",
+     "h": 40,
+     "dur": 2.3,
+     "at": 0.15,
+     "bob": 0.25
+    },
+    {
+     "who": "mom",
+     "do": "wave",
+     "side": "r",
+     "at": "w3"
+    },
+    {
+     "who": "dad",
+     "do": "wave",
+     "side": "l",
+     "at": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "teary",
+     "at": "w8"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kid",
+     "size": "close",
+     "height": "ground",
+     "az": 0,
+     "move": "push",
+     "amount": 0.2
+    },
+    {
+     "at": "w5",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "sfx": [
+    [
+     "whoosh",
+     0.1,
+     1.0
+    ]
+   ],
+   "text": "In this world, every kid born on the Moon must jump down to Earth."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "kid2": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid2",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "terror"
+    },
+    {
+     "who": "kid2",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "kid2",
+     "do": "fly",
+     "h": 9,
+     "dur": 2.6,
+     "at": 0.1,
+     "bob": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kid2",
+     "size": "close",
+     "height": "ground",
+     "az": 10,
+     "move": "pull",
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "flying": {
+    "kid2": 3.0
+   },
+   "text": "Jump too soft, and you float into space forever."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "leo": [
+     -2.8,
+     0.5,
+     -10
+    ],
+    "kai": [
+     2.8,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "jump",
+     "dx": 0.0,
+     "dy": 0.0,
+     "height": 2.5,
+     "at": "w0"
+    },
+    {
+     "who": "kai",
+     "do": "jump",
+     "dx": 0.0,
+     "dy": 0.0,
+     "height": 3.5,
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "grin",
+     "at": "w0"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "text": "Up here, everything bounces."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "not_shown": {
+    "breakfast": "his cookie hops with him"
+   },
+   "text": "My breakfast bounces."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "grandpa": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandpa",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "shock"
+    },
+    {
+     "who": "grandpa",
+     "do": "fly",
+     "h": 30,
+     "dur": 1.2,
+     "at": "w2",
+     "bob": 0.25
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandpa",
+     "size": "close",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "not_shown": {
+    "roof": "bounces up off the moon"
+   },
+   "text": "Grandpa bounced off the roof once."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "leo": [
+     -3.9,
+     0.5,
+     -10
+    ],
+    "kai": [
+     0,
+     0.5,
+     0
+    ],
+    "mom": [
+     3.9,
+     0.5,
+     10
+    ],
+    "grandpa": [
+     0,
+     -9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "wave",
+     "side": "r",
+     "at": "w2"
+    },
+    {
+     "who": "kai",
+     "do": "wave",
+     "side": "r",
+     "at": "w2"
+    },
+    {
+     "who": "mom",
+     "do": "wave",
+     "side": "l",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "grin",
+     "at": "w0"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    },
+    {
+     "who": "grandpa",
+     "do": "pose",
+     "pose": "wave",
+     "at": "w0",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "kai",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "flying": {
+    "grandpa": 9
+   },
+   "text": "We still wave at him."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w0",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.35
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "text": "I'm Leo."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": "w0"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w6",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "punch": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "signs": [
+    {
+     "text": "12 TOMORROW",
+     "show": "w1",
+     "over": "leo"
+    }
+   ],
+   "text": "Tomorrow I turn twelve, and I'm scared of heights."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "jump",
+     "dx": 0.0,
+     "dy": 0.0,
+     "height": 5.0,
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w5",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "ground",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "text": "My little brother Kai isn't scared of anything."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "mom": [
+     2.8,
+     0.5,
+     20
+    ],
+    "leo": [
+     -2.8,
+     0.5,
+     -20
+    ],
+    "kai": [
+     -0.6,
+     1.8,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "point",
+     "at": "w0",
+     "face": "sus"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "neutral",
+     "at": "w0"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "sus",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "text": "Mom says there's one old rule."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "leo": [
+     -1.7,
+     0.5,
+     -45
+    ],
+    "kai": [
+     1.7,
+     0.5,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "neutral"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "signs": [
+    {
+     "text": "HOLD HANDS = NO FLOAT",
+     "show": "w0",
+     "pos": [
+      0,
+      0.5,
+      6.2
+     ],
+     "size": 0.6
+    }
+   ],
+   "not_shown": {
+    "away": "the sign: the rule",
+    "hands": "arms out to each other"
+   },
+   "text": "Two kids holding hands never float away."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "leo": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "kai": [
+     2.6,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0",
+     "face": "sus"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w4",
+     "face": "smug"
+    },
+    {
+     "who": "kai",
+     "do": "look",
+     "turn": 40,
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "text": "Nobody uses it, because nobody wants to hold their brother's hand."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "kai": [
+     7,
+     0.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "scurry",
+     "to": [
+      -5,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "sus",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "text": "That night, Kai snuck out to practice."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "jump",
+     "dx": 0.0,
+     "dy": 0.0,
+     "height": 3.0,
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "ground",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "text": "He jumped."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "fly",
+     "h": 3.0,
+     "dur": 0.9,
+     "at": 0,
+     "bob": 0.1
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "ground",
+     "az": 10,
+     "punch": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "flying": {
+    "kai": 1.2
+   },
+   "text": "Too soft."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "kai": [
+     0,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "terror"
+    },
+    {
+     "who": "kai",
+     "do": "fly",
+     "h": 10,
+     "dur": 2.2,
+     "at": 0,
+     "bob": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "move": "pull",
+     "amount": 0.25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "flying": {
+    "kai": 3.0
+   },
+   "text": "He floated up, past the houses, toward the stars."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w0",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "punch": 0.15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "text": "Mom screamed."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "dad": [
+     -2.8,
+     0.5,
+     -15
+    ],
+    "gran": [
+     2.8,
+     0.5,
+     15
+    ],
+    "kai": [
+     0,
+     -3.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "jump",
+     "dx": 0.0,
+     "dy": 0.0,
+     "height": 3.0,
+     "at": "w2"
+    },
+    {
+     "who": "gran",
+     "do": "jump",
+     "dx": 0.0,
+     "dy": 0.0,
+     "height": 2.5,
+     "at": "w3"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "scream"
+    },
+    {
+     "who": "gran",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "gran"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "flying": {
+    "kai": 6.5
+   },
+   "not_shown": {
+    "shoes": "they jump up at him"
+   },
+   "text": "The neighbors jumped for his shoes."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "facepalm",
+     "at": "w0",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "text": "Missed."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "gran": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gran",
+     "do": "jump",
+     "dx": 0.0,
+     "dy": 0.0,
+     "height": 2.0,
+     "at": 0.05
+    },
+    {
+     "who": "gran",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w1",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gran",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "text": "Missed again."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w0",
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "text": "I'm scared of heights."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w0"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w4",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "ground",
+     "az": -15,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "text": "But I'm more scared of losing Kai."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "leo": [
+     4,
+     0.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      -10.0,
+      2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": "w0"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w9",
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w9"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "h": 40,
+     "dur": 1.0,
+     "at": "w10",
+     "bob": 0.25
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "follow": true
+    },
+    {
+     "at": "w8",
+     "on": {
+      "x": -10.0,
+      "y": 2.0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "sfx": [
+    [
+     "whoosh",
+     "w10",
+     1.0
+    ]
+   ],
+   "text": "So I ran to the biggest crater and jumped as hard as I could."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "leo": [
+     -1.6,
+     0.5,
+     -30
+    ],
+    "kai": [
+     1.6,
+     0.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "fly",
+     "h": 9,
+     "dur": 0.5,
+     "at": 0,
+     "bob": 0.1
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "h": 6.0,
+     "dur": 0.5,
+     "at": "w4",
+     "bob": 0.1
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w6",
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w6",
+     "face": "teary"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "flying": {
+    "leo": 4.0,
+    "kai": 6.0
+   },
+   "not_shown": {
+    "grabbed": "hands reach out"
+   },
+   "text": "I flew right past him, then I grabbed his hand."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "leo": [
+     -1.7,
+     0.5,
+     -45
+    ],
+    "kai": [
+     1.7,
+     0.5,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "flying": {
+    "leo": 6.0,
+    "kai": 6.0
+   },
+   "standing_on": {
+    "leo": 0,
+    "kai": 0
+   },
+   "signs": [
+    {
+     "text": "HOLD HANDS = NO FLOAT",
+     "show": "w0",
+     "pos": [
+      0,
+      0.5,
+      11.5
+     ],
+     "size": 0.6
+    }
+   ],
+   "text": "And just like the rule said, we stopped floating."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "leo": [
+     -1.7,
+     0.5,
+     -45
+    ],
+    "kai": [
+     1.7,
+     0.5,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "h": 0.0,
+     "dur": 0.3,
+     "at": "w1",
+     "bob": 0
+    },
+    {
+     "who": "kai",
+     "do": "fly",
+     "h": 0.0,
+     "dur": 0.3,
+     "at": "w1",
+     "bob": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "flying": {
+    "leo": 6.0,
+    "kai": 6.0
+   },
+   "standing_on": {
+    "leo": 0,
+    "kai": 0
+   },
+   "not_shown": {
+    "dropped": "they fall"
+   },
+   "text": "We dropped."
+  },
+  {
+   "set": "park",
+   "place": {
+    "leo": [
+     -1.7,
+     0.5,
+     -45
+    ],
+    "kai": [
+     1.7,
+     0.5,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "h": 2.5,
+     "dur": 0.8,
+     "at": 0,
+     "bob": 0
+    },
+    {
+     "who": "kai",
+     "do": "fly",
+     "h": 2.5,
+     "dur": 0.8,
+     "at": 0,
+     "bob": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "flying": {
+    "leo": 9.0,
+    "kai": 9.0
+   },
+   "standing_on": {
+    "leo": 0,
+    "kai": 0
+   },
+   "look": "day",
+   "not_shown": {
+    "down": "falling through the sky"
+   },
+   "text": "Straight down."
+  },
+  {
+   "set": "park",
+   "place": {
+    "leo": [
+     -1.7,
+     0.5,
+     -45
+    ],
+    "kai": [
+     1.7,
+     0.5,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "flying": {
+    "leo": 3.0,
+    "kai": 3.0
+   },
+   "standing_on": {
+    "leo": 0,
+    "kai": 0
+   },
+   "look": "day",
+   "text": "All the way to Earth."
+  },
+  {
+   "set": "park",
+   "place": {
+    "leo": [
+     -2.4,
+     -3.0,
+     -25
+    ],
+    "kai": [
+     2.4,
+     -3.0,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "drop",
+     "height": 5,
+     "at": "w1",
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "drop",
+     "height": 5,
+     "at": "w1",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "kick": "w1"
+    },
+    {
+     "at": "w4",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "not_shown": {
+    "holding": "they land together",
+    "hands": "they land together"
+   },
+   "text": "We crashed into a park, holding hands, screaming."
+  },
+  {
+   "set": "park",
+   "place": {
+    "leo": [
+     -2.4,
+     0.5,
+     -15
+    ],
+    "kai": [
+     2.4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w2",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "push",
+     "amount": 0.25
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "look": "day",
+   "text": "Now we both live on Earth."
+  },
+  {
+   "set": "park",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "jump",
+     "dx": 0.0,
+     "dy": 0.0,
+     "height": 0.8,
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w2",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "look": "day",
+   "text": "I'm still scared of heights."
+  },
+  {
+   "set": "park",
+   "place": {
+    "leo": [
+     -1.7,
+     0.5,
+     -45
+    ],
+    "kai": [
+     1.7,
+     0.5,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w6",
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "kai"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "not_shown": {
+    "holds": "hands reach out"
+   },
+   "text": "But when Kai gets scared, he holds my hand."
+  },
+  {
+   "set": "park",
+   "place": {
+    "leo": [
+     -2.4,
+     0.5,
+     -10
+    ],
+    "kai": [
+     2.4,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "wave",
+     "side": "r",
+     "at": "w3"
+    },
+    {
+     "who": "kai",
+     "do": "wave",
+     "side": "l",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "not_shown": {
+    "moon": "they wave up at the night sky"
+   },
+   "text": "And every night, we wave at the Moon."
+  },
+  {
+   "set": "moon",
+   "place": {
+    "grandpa": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandpa",
+     "do": "pose",
+     "pose": "wave",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "grandpa",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandpa",
+     "size": "close",
+     "height": "ground",
+     "az": 0,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": {
+    "sun": {
+     "energy": 3.6,
+     "elev": 42.0,
+     "az": -30.0,
+     "color": "#ffffff",
+     "angle": 1.5
+    },
+    "ambient": {
+     "color": "#8f97cf",
+     "strength": 0.6
+    },
+    "haze": null,
+    "exposure": 0.1,
+    "dof": [
+     [
+      18.0,
+      0.0
+     ],
+     [
+      10.0,
+      2.0
+     ],
+     [
+      5.5,
+      4.0
+     ]
+    ]
+   },
+   "flying": {
+    "grandpa": 6.0
+   },
+   "text": "And Grandpa waves back."
+  }
+ ],
+ "sizes": {
+  "kai": 0.78
+ }
+}
