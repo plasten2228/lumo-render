@@ -99,18 +99,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -183,18 +185,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -278,18 +282,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -350,18 +356,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -423,18 +431,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -544,18 +554,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -611,18 +623,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -687,18 +701,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -764,18 +780,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -850,18 +868,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -928,18 +948,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -1035,18 +1057,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -1106,18 +1130,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -1175,18 +1201,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -1245,18 +1273,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -1320,18 +1350,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -1386,18 +1418,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -1492,18 +1526,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -1560,18 +1596,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -1630,18 +1668,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -1694,18 +1734,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -1764,18 +1806,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -1865,18 +1909,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -1973,18 +2019,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -2058,18 +2106,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -2172,18 +2222,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
@@ -2668,18 +2720,20 @@
    ],
    "look": {
     "sun": {
-     "energy": 3.6,
-     "elev": 42.0,
-     "az": -30.0,
-     "color": "#ffffff",
+     "energy": 4.4,
+     "elev": 38.0,
+     "az": 150.0,
+     "color": "#fff1dc",
      "angle": 1.5
     },
     "ambient": {
-     "color": "#8f97cf",
-     "strength": 0.6
+     "color": "#b4bcf2",
+     "strength": 0.95
     },
     "haze": null,
-    "exposure": 0.1,
+    "exposure": 0.25,
+    "bloom": true,
+    "sat": 1.15,
     "dof": [
      [
       18.0,
