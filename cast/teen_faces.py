@@ -41,6 +41,9 @@ def build(spec):
             if spec.get('bags'):           # tired / scared lines under the eyes
                 for j in range(2):
                     d.arc([cx - 70, cy + 60 + j * 22, cx + 70, cy + 120 + j * 22], 30, 150, fill=(60, 40, 50, 170), width=7)
+        elif eye == 'ring':                # the genre's deadpan stare: white round eye, small dot pupil, thin ring
+            d.ellipse([cx - 64, cy - 64, cx + 64, cy + 64], fill=(255, 255, 255, 255), outline=INK, width=12)
+            d.ellipse([cx - 15, cy - 9, cx + 15, cy + 21], fill=INK)
         elif eye == 'happy':               # closed happy arcs ^ ^
             d.arc([cx - 62, cy - 30, cx + 62, cy + 70], 200, 340, fill=INK, width=20)
         elif eye == 'closed':              # sleeping / crying lines
@@ -161,6 +164,9 @@ F = {
     'pain':    dict(eye='closed', brow=(22, -10), mouth='teeth'),
     'dizzy':   dict(eye='spiral', brow=(-10, -10), mouth='wobble'),
     'sleep':   dict(eye='closed', brow=(0, 4), mouth='line'),
+    'stare':   dict(eye='ring', brow=(2, 2), brow_y=-6, mouth='line'),            # competitor deadpan o_o
+    'laugh':   dict(eye='happy', brow=(-26, -14), mouth='yell', extra=['blush']),  # head-back laugh
+    'nervous': dict(eye='ring', brow=(-24, 12), mouth='wobble', extra=['sweat']),
 }
 
 if __name__ == '__main__':
