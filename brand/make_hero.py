@@ -10,7 +10,7 @@ HERO = dict(top=dict(style='jacket', color='#1E9BB8', trim='#167C94', inner='#1B
 GLASSES = dict(**{'from': 'skye', 'match': 'Glasses', 'scale': float(os.environ.get('GS', 1.12)),
                   'offset': [0, float(os.environ.get('GY', 0.30)), float(os.environ.get('GZ', -0.30))]})
 O.build('lumo_hero', 'remy', 'Lumo, the channel hero', HERO, 1.08,
-        look=dict(add=[GLASSES], hair_tint=[0.55, 0.55, 0.6]))
+        look=dict(add=[GLASSES], hair_tint=[0.55, 0.55, 0.6], hair_lift=[0, float(os.environ.get('HL', 0.16)), 0.07]))
 
 # Lumo's friend (owner 2026-12-16: the girl must be a teen too, not a little kid): long brown hair, pink bomber
 GIRL = dict(top=dict(style='jacket', color='#FF5D8F', trim='#E04A7A', inner='#1B1B22', deco='bomber', fabric='puffer'),

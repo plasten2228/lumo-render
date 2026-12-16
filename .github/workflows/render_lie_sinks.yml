@@ -50,7 +50,7 @@ jobs:
           s.update(blender='/tmp/blender/blender', render_jobs=2)
           json.dump(s, open(p, 'w'))
           EOF
-          cd /tmp/tse && python $GITHUB_WORKSPACE/cast/our_outfits.py | tail -1 && python $GITHUB_WORKSPACE/cast/old_faces.py | tail -1 && GY=0.0 GZ=-0.55 GS=1.15 python $GITHUB_WORKSPACE/brand/make_hero.py | tail -1 && python $GITHUB_WORKSPACE/stories/lie_sinks_cast.py
+          cd /tmp/tse && python $GITHUB_WORKSPACE/cast/our_outfits.py | tail -1 && python $GITHUB_WORKSPACE/cast/old_faces.py | tail -1 && GY=0.16 GZ=-0.48 GS=1.15 python $GITHUB_WORKSPACE/brand/make_hero.py | tail -1 && python $GITHUB_WORKSPACE/stories/lie_sinks_cast.py | tail -1 && python $GITHUB_WORKSPACE/cast/teen_faces.py
       - name: render group ${{ matrix.group }}
         env:
           ONLY: ${{ inputs.only }}

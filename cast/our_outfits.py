@@ -31,7 +31,8 @@ CAST = {   # new name: (bundled base, role, outfit, height or None)
 # Leo must not look like the kit's 'red' (owner 2026-12-16): no bear beanie, ginger hair, teal hoodie, yellow shorts
 LOOK = {'lp_leo': dict(drop=['Beanie'], hair_tint=[1.0, 0.55, 0.25]),
         'lp_pip': dict(hair_tint=[0.75, 0.45, 0.25]),
-        'lp_mail': dict(drop=['Kawaii'])}
+        'lp_mail': dict(drop=['Kawaii']),
+        'lp_kevin': dict(hair_lift=[0, 0.2, 0.1])}
 
 
 def deco_top(part, x, y, z, nz, ny, S):
@@ -304,6 +305,8 @@ def build(name, base, role, S, height, look=None):
     for a in av['accessories']:
         if look.get('hair_tint'):
             a['tint'] = look['hair_tint']
+        if look.get('hair_lift'):                                # move the fringe up/back so the eyes + brows show
+            a['verts'] = (np.array(a['verts'], float) + np.array(look['hair_lift'])).round(5).tolist()
     for extra in look.get('add', []):                          # borrow an accessory (e.g. sunglasses) from another base
         other = json.load(open(os.path.join(BUILT, extra['from'], 'avatar.json')))
         acc = [a for a in other['accessories'] if extra['match'] in a['name']][0]
