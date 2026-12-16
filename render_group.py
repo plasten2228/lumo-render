@@ -4,7 +4,7 @@ Groups are balanced by frame count, so every runner gets about the same work."""
 import importlib.util, json, os, shutil, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
 T, G, NG, OUT, JOBS = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), sys.argv[4], int(sys.argv[5])
-clip = os.path.join(T, 'bounce', 'clips', 'the_lamp')
+clip = os.path.join(T, 'bounce', 'clips', os.environ.get('CLIP', 'the_lamp'))
 spec = importlib.util.spec_from_file_location('story', os.path.join(clip, 'story.py'))
 story = importlib.util.module_from_spec(spec); spec.loader.exec_module(story)
 fr = [(i, story.frames_of(t0, t1)[1] - story.frames_of(t0, t1)[0]) for i, (n, t0, t1, s, f) in enumerate(story.SEGMENTS)]
