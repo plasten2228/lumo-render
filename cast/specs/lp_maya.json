@@ -1,0 +1,29 @@
+{
+  "name": "lp_maya",
+  "role": "a kid",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#C68A5E",
+    "torso": "#C68A5E",
+    "left_arm": "#C68A5E",
+    "right_arm": "#C68A5E",
+    "left_leg": "#C68A5E",
+    "right_leg": "#C68A5E"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    6794704014
+  ],
+  "outfit": {
+    "top": {
+      "style": "stripes",
+      "color": "#3AA55A",
+      "trim": "#F2F2EE"
+    },
+    "bottom": {
+      "style": "jeans",
+      "color": "#2B2B33",
+      "shoes": "#FFFFFF"
+    }
+  }
+}

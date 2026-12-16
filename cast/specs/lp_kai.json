@@ -1,0 +1,29 @@
+{
+  "name": "lp_kai",
+  "role": "a kid",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#8D5A3B",
+    "torso": "#8D5A3B",
+    "left_arm": "#8D5A3B",
+    "right_arm": "#8D5A3B",
+    "left_leg": "#8D5A3B",
+    "right_leg": "#8D5A3B"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    78195816190825
+  ],
+  "outfit": {
+    "top": {
+      "style": "tee",
+      "color": "#3A7BD5",
+      "trim": "#2F63A8"
+    },
+    "bottom": {
+      "style": "jeans",
+      "color": "#2F4F6A",
+      "shoes": "#F2F2F2"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "lp_brother",
+  "role": "the mayor's brother",
+  "height": 1.2,
+  "body_colors": {
+    "head": "#A9714B",
+    "torso": "#A9714B",
+    "left_arm": "#A9714B",
+    "right_arm": "#A9714B",
+    "left_leg": "#A9714B",
+    "right_leg": "#A9714B"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    15280099803,
+    86095903432829
+  ],
+  "outfit": {
+    "top": {
+      "style": "suit",
+      "color": "#7A2E3A",
+      "inner": "#FFFFFF",
+      "tie": "#1C1C22"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#3A1A20",
+      "shoes": "#1C1C22",
+      "sole": "#111111"
+    }
+  }
+}

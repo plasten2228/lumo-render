@@ -1,0 +1,32 @@
+{
+  "name": "lp_mail",
+  "role": "the mailman",
+  "height": 1.15,
+  "body_colors": {
+    "head": "#F5CDB0",
+    "torso": "#F5CDB0",
+    "left_arm": "#F5CDB0",
+    "right_arm": "#F5CDB0",
+    "left_leg": "#F5CDB0",
+    "right_leg": "#F5CDB0"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    120285082486114,
+    129917196677493
+  ],
+  "outfit": {
+    "top": {
+      "style": "shirt_tie",
+      "color": "#4A78B8",
+      "tie": "#2B3A67",
+      "sleeves": "short",
+      "deco": "mail"
+    },
+    "bottom": {
+      "style": "slacks",
+      "color": "#2B3A67",
+      "shoes": "#1C1C22"
+    }
+  }
+}

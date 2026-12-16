@@ -1,0 +1,32 @@
+{
+  "name": "lp_pip",
+  "role": "Pip, 4, little sister",
+  "height": 0.85,
+  "body_colors": {
+    "head": "#F5CDB0",
+    "torso": "#F5CDB0",
+    "left_arm": "#F5CDB0",
+    "right_arm": "#F5CDB0",
+    "left_leg": "#F5CDB0",
+    "right_leg": "#F5CDB0"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    82563746282309
+  ],
+  "outfit": {
+    "top": {
+      "style": "dress",
+      "color": "#FF8FC0",
+      "trim": "#FFFFFF",
+      "sleeves": "short",
+      "deco": "dots"
+    },
+    "bottom": {
+      "style": "skirt",
+      "color": "#FF8FC0",
+      "shoes": "#B9A2E8",
+      "sole": "#FFFFFF"
+    }
+  }
+}

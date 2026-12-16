@@ -1,0 +1,32 @@
+{
+  "name": "lp_teacher",
+  "role": "the teacher",
+  "height": 1.15,
+  "body_colors": {
+    "head": "#E0AC86",
+    "torso": "#E0AC86",
+    "left_arm": "#E0AC86",
+    "right_arm": "#E0AC86",
+    "left_leg": "#E0AC86",
+    "right_leg": "#E0AC86"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    14921100234,
+    82104552249669
+  ],
+  "outfit": {
+    "top": {
+      "style": "jacket",
+      "color": "#C86AD8",
+      "trim": "#A855B8",
+      "inner": "#FFFFFF",
+      "deco": "buttons"
+    },
+    "bottom": {
+      "style": "skirt",
+      "color": "#3A3550",
+      "shoes": "#1C1C22"
+    }
+  }
+}
