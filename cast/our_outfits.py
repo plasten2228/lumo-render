@@ -6,7 +6,7 @@ body texture with the engine's own painted-outfit styles (rbx/outfit.py), using 
 import json, os, shutil, sys
 import numpy as np
 from PIL import Image
-ROOT = os.getcwd(); sys.path.insert(0, ROOT)
+ROOT = os.getcwd(); sys.path.insert(0, ROOT); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from rbx import outfit
 BUILT = os.path.join(ROOT, 'assets', 'avatars_classic'); SPECS = os.path.join(ROOT, 'avatars_classic')
 PMAP = {'Torso': 'torso', 'Left Arm': 'left_arm', 'Right Arm': 'right_arm', 'Left Leg': 'left_leg', 'Right Leg': 'right_leg'}
@@ -327,6 +327,8 @@ def build(name, base, role, S, height, look=None):
     src, dst = os.path.join(BUILT, base), os.path.join(BUILT, name)
     shutil.rmtree(dst, ignore_errors=True); shutil.copytree(src, dst)
     av = json.load(open(os.path.join(dst, 'avatar.json'))); av['name'] = name
+    if os.environ.get('LUMO_BODY', '1') != '0':                # our own from-scratch meshes (lumo_body.py)
+        import lumo_body; lumo_body.replace_parts(av)
     if height: av['height'] = height
     look = look if look is not None else LOOK.get(name, {})   # our own hair: drop kit hats, recolour the hair
     av['accessories'] = [a for a in av['accessories'] if not any(k in a['name'] for k in look.get('drop', []))]
