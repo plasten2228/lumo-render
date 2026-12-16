@@ -66,7 +66,7 @@
     {
      "at": 0,
      "on": "kid",
-     "size": "close",
+     "size": 1.0,
      "height": "ground",
      "az": 10,
      "move": "push",
@@ -75,7 +75,7 @@
     {
      "at": "w8",
      "on": "kid",
-     "size": "medium",
+     "size": 0.7,
      "height": "high",
      "az": -15,
      "move": "push",
@@ -154,7 +154,7 @@
       "neighbor",
       "wife"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "chest",
      "az": 12
     }
@@ -213,7 +213,7 @@
     {
      "at": 0,
      "on": "neighbor",
-     "size": "close",
+     "size": 1.0,
      "height": "ground",
      "az": -12,
      "punch": "w2"
@@ -262,7 +262,7 @@
     {
      "at": 0,
      "on": "mayor",
-     "size": "medium",
+     "size": 0.7,
      "height": "chest",
      "az": 18
     }
@@ -313,7 +313,7 @@
       "x": 0,
       "y": 0.5
      },
-     "size": "medium",
+     "size": 0.7,
      "height": "ground",
      "az": 0
     }
@@ -364,7 +364,7 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 15,
      "move": "push",
@@ -417,7 +417,7 @@
     {
      "at": 0,
      "on": "kai",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": -15,
      "move": "push",
@@ -485,14 +485,14 @@
     {
      "at": 0,
      "on": "kai",
-     "size": "medium",
+     "size": 0.7,
      "height": "chest",
      "az": 12
     },
     {
      "at": "w8",
      "on": "kai",
-     "size": "close",
+     "size": 1.0,
      "height": "ground",
      "az": -10
     }
@@ -554,7 +554,7 @@
     {
      "at": 0,
      "on": "kid",
-     "size": "medium",
+     "size": 0.7,
      "height": "chest",
      "az": 0,
      "move": "push",
@@ -604,7 +604,7 @@
       "leo",
       "prop:ball"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "chest",
      "az": 15
     }
@@ -665,14 +665,14 @@
       "leo",
       "prop:lamp"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "chest",
      "az": 15
     },
     {
      "at": "w3",
      "on": "leo",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 25,
      "punch": "w3"
@@ -755,7 +755,7 @@
     {
      "at": 0,
      "on": "mom",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": -20,
      "move": "push",
@@ -817,7 +817,7 @@
     {
      "at": 0,
      "on": "kai",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 25
     }
@@ -873,7 +873,7 @@
     {
      "at": 0,
      "on": "kai",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": -8,
      "move": "push",
@@ -933,7 +933,7 @@
     {
      "at": 0,
      "on": "kai",
-     "size": "medium",
+     "size": 0.7,
      "height": "ground",
      "az": 15
     }
@@ -983,7 +983,7 @@
     {
      "at": 0,
      "on": "mom",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": -25,
      "punch": 0.1
@@ -1035,7 +1035,7 @@
       "mom",
       "kai"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "chest",
      "az": -20
     }
@@ -1085,14 +1085,14 @@
     {
      "at": 0,
      "on": "kai",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 20
     },
     {
      "at": "w3",
      "on": "leo",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 15
     }
@@ -1149,7 +1149,7 @@
     {
      "at": 0,
      "on": "kai",
-     "size": "close",
+     "size": 1.0,
      "height": "ground",
      "az": -15,
      "move": "push",
@@ -1209,7 +1209,7 @@
     {
      "at": 0,
      "on": "kai",
-     "size": "close",
+     "size": 1.0,
      "height": "high",
      "az": 0
     }
@@ -1278,7 +1278,7 @@
       "leo",
       "kai"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "chest",
      "az": -25
     }
@@ -1344,7 +1344,7 @@
     {
      "at": 0,
      "on": "mom",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": -30
     }
@@ -1415,12 +1415,12 @@
     {
      "at": 0,
      "on": [
-      "mail",
-      "kai"
+      "kai",
+      "mail"
      ],
      "size": "medium",
-     "height": "high",
-     "az": 50
+     "height": "top",
+     "az": 0
     }
    ],
    "life": [
@@ -1503,7 +1503,7 @@
       "kai",
       "mom"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "high",
      "az": 0,
      "world_az": true
@@ -1562,7 +1562,7 @@
     {
      "at": 0,
      "on": "kai",
-     "size": "close",
+     "size": 1.0,
      "height": "ground",
      "az": 0,
      "move": "push",
@@ -1610,7 +1610,7 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 10,
      "move": "push",
@@ -1658,7 +1658,7 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": -20,
      "move": "orbit"
@@ -1701,7 +1701,7 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "medium",
+     "size": 0.7,
      "height": "chest",
      "az": 180,
      "follow": true
@@ -1748,7 +1748,7 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "medium",
+     "size": 0.7,
      "height": "ground",
      "az": 0,
      "move": "push",
@@ -1802,7 +1802,7 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "close",
+     "size": 1.0,
      "height": "ground",
      "az": 20,
      "punch": 0.1
@@ -1858,7 +1858,7 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": -20
     }
@@ -1927,14 +1927,14 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "medium",
+     "size": 0.7,
      "height": "ground",
      "az": 10
     },
     {
      "at": "w4",
      "on": "mail",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 15
     }
@@ -1985,7 +1985,7 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "medium",
+     "size": 0.7,
      "height": "high",
      "az": 25
     }
@@ -2042,7 +2042,7 @@
     {
      "at": 0,
      "on": "mail",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 10,
      "move": "push",
@@ -2094,7 +2094,7 @@
     {
      "at": 0,
      "on": "kai",
-     "size": "medium",
+     "size": 0.7,
      "height": "ground",
      "az": 0,
      "kick": "w3"
@@ -2158,7 +2158,7 @@
       "kai",
       "leo"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "chest",
      "az": 30,
      "move": "pull",
@@ -2210,7 +2210,7 @@
     {
      "at": 0,
      "on": "mom",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 15,
      "move": "push",
@@ -2260,14 +2260,14 @@
     {
      "at": 0,
      "on": "mom",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": -20
     },
     {
      "at": "w2",
      "on": "leo",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 15
     }
@@ -2316,7 +2316,7 @@
       "leo",
       "kai"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "chest",
      "az": 0,
      "move": "push",
@@ -2371,7 +2371,7 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 20
     }
@@ -2408,7 +2408,7 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": -10,
      "move": "push",

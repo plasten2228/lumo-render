@@ -270,7 +270,7 @@
       "leo",
       "kai"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "chest",
      "az": 0,
      "world_az": true
@@ -345,7 +345,7 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 15
     }
@@ -420,7 +420,7 @@
     {
      "at": 0,
      "on": "grandpa",
-     "size": "close",
+     "size": 1.0,
      "height": "ground",
      "az": 0
     }
@@ -542,7 +542,7 @@
       "kai",
       "mom"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "ground",
      "az": 0,
      "world_az": true
@@ -610,7 +610,7 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 15,
      "move": "push",
@@ -682,14 +682,14 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": -15
     },
     {
      "at": "w6",
      "on": "leo",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 15,
      "punch": "w7"
@@ -855,7 +855,7 @@
     {
      "at": 0,
      "on": "mom",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": -20,
      "move": "push",
@@ -936,7 +936,7 @@
       "leo",
       "kai"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "chest",
      "az": 0,
      "world_az": true
@@ -1038,7 +1038,7 @@
       "leo",
       "kai"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "chest",
      "az": 0,
      "world_az": true
@@ -1046,7 +1046,7 @@
     {
      "at": "w6",
      "on": "kai",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 15
     }
@@ -1118,7 +1118,7 @@
     {
      "at": 0,
      "on": "kai",
-     "size": "medium",
+     "size": 0.7,
      "height": "chest",
      "az": 20,
      "follow": true
@@ -1190,7 +1190,7 @@
     {
      "at": 0,
      "on": "kai",
-     "size": "close",
+     "size": 1.0,
      "height": "ground",
      "az": -15
     }
@@ -1261,7 +1261,7 @@
     {
      "at": 0,
      "on": "kai",
-     "size": "close",
+     "size": 1.0,
      "height": "ground",
      "az": 10,
      "punch": 0.3
@@ -1406,7 +1406,7 @@
     {
      "at": 0,
      "on": "mom",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 15,
      "punch": 0.15
@@ -1514,7 +1514,7 @@
       "dad",
       "gran"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "ground",
      "az": 0,
      "world_az": true
@@ -1585,7 +1585,7 @@
     {
      "at": 0,
      "on": "dad",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": -15
     }
@@ -1657,7 +1657,7 @@
     {
      "at": 0,
      "on": "gran",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 15
     }
@@ -1721,7 +1721,7 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 10,
      "move": "push",
@@ -1793,7 +1793,7 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "close",
+     "size": 1.0,
      "height": "ground",
      "az": -15,
      "move": "push",
@@ -2007,7 +2007,7 @@
       "leo",
       "kai"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "ground",
      "az": 0,
      "world_az": true
@@ -2094,7 +2094,7 @@
       "leo",
       "kai"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "chest",
      "az": 0,
      "world_az": true
@@ -2210,7 +2210,7 @@
       "leo",
       "kai"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "high",
      "az": 0,
      "world_az": true
@@ -2317,7 +2317,7 @@
       "leo",
       "kai"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "ground",
      "az": 0,
      "world_az": true
@@ -2501,7 +2501,7 @@
       "leo",
       "kai"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "chest",
      "az": 0,
      "world_az": true,
@@ -2546,7 +2546,7 @@
     {
      "at": 0,
      "on": "leo",
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": -15
     }
@@ -2601,7 +2601,7 @@
       "leo",
       "kai"
      ],
-     "size": "close",
+     "size": 1.0,
      "height": "chest",
      "az": 0,
      "world_az": true
@@ -2664,7 +2664,7 @@
       "leo",
       "kai"
      ],
-     "size": "medium",
+     "size": 0.7,
      "height": "ground",
      "az": 0,
      "world_az": true
@@ -2707,7 +2707,7 @@
     {
      "at": 0,
      "on": "grandpa",
-     "size": "close",
+     "size": 1.0,
      "height": "ground",
      "az": 0,
      "move": "push",
