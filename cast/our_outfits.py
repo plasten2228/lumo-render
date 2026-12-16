@@ -12,20 +12,20 @@ BUILT = os.path.join(ROOT, 'assets', 'avatars_classic'); SPECS = os.path.join(RO
 PMAP = {'Torso': 'torso', 'Left Arm': 'left_arm', 'Right Arm': 'right_arm', 'Left Leg': 'left_leg', 'Right Leg': 'right_leg'}
 
 CAST = {   # new name: (bundled base, role, outfit, height or None)
-  'lp_leo':     ('red',       'Leo, the best hider',  dict(top=dict(style='hoodie', color='#1E9BB8', trim='#167C94', deco='lamp'), bottom=dict(style='shorts', color='#F2B134', shoes='#E8513A', sole='#FFFFFF')), None),
+  'lp_leo':     ('red',       'Leo, the best hider',  dict(top=dict(style='hoodie', color='#1E9BB8', trim='#167C94', deco='lamp', zip='#167C94'), bottom=dict(style='shorts', color='#F2B134', shoes='#E8513A', sole='#FFFFFF', accent='#FFFFFF')), None),
   'lp_pip':     ('zoe',       'Pip, 4, little sister', dict(top=dict(style='dress', color='#FF8FC0', trim='#FFFFFF', sleeves='short', deco='dots'), bottom=dict(style='skirt', color='#FF8FC0', shoes='#B9A2E8', sole='#FFFFFF')), 0.85),
-  'lp_mom':     ('mom',       'Mom',                  dict(top=dict(style='jacket', color='#2A9D8F', trim='#23867A', inner='#F6F1E6', deco='apron'), bottom=dict(style='slacks', color='#2B3A67', shoes='#C63C36', sole='#F4EFE6')), None),
-  'lp_grandpa': ('gary',      'Grandpa (bowling shirt)', dict(top=dict(style='tee', color='#2F7F8A', trim='#F2E3C2', sleeves='short', deco='bowling'), bottom=dict(style='slacks', color='#7A5A3A', shoes='#3A2A20', sole='#2A2018')), 1.15),
-  'lp_mayor':   ('mayor',     'Mayor Gruff, 12 ft',   dict(top=dict(style='suit', color='#5B2A86', inner='#FFFFFF', tie='#F0C24A', deco='sash'), bottom=dict(style='slacks', color='#3D1C5C', shoes='#1C1C22', sole='#111111')), 1.2),
+  'lp_mom':     ('mom',       'Mom',                  dict(top=dict(style='jacket', color='#2A9D8F', trim='#23867A', inner='#F6F1E6', deco='apron'), bottom=dict(style='slacks', color='#2B3A67', shoes='#C63C36', sole='#F4EFE6', belt='#5A3A22')), None),
+  'lp_grandpa': ('gary',      'Grandpa (bowling shirt)', dict(top=dict(style='tee', color='#2F7F8A', trim='#F2E3C2', sleeves='short', deco='bowling', pocket=True), bottom=dict(style='slacks', color='#7A5A3A', shoes='#3A2A20', sole='#2A2018', belt='#2A1A10', cuffs=True)), 1.15),
+  'lp_mayor':   ('mayor',     'Mayor Gruff, 12 ft',   dict(top=dict(style='suit', color='#5B2A86', inner='#FFFFFF', tie='#F0C24A', deco='sash', pocket=True), bottom=dict(style='slacks', color='#3D1C5C', shoes='#1C1C22', sole='#111111', belt='#1C1C22')), 1.2),
   'lp_brother': ('principal', 'the mayor\'s brother', dict(top=dict(style='suit', color='#7A2E3A', inner='#FFFFFF', tie='#1C1C22'), bottom=dict(style='slacks', color='#3A1A20', shoes='#1C1C22', sole='#111111')), 1.2),
-  'lp_kevin':   ('milo',      'Kevin (beanbag)',      dict(top=dict(style='tee', color='#E8872A', trim='#D4761F', deco='medal'), bottom=dict(style='shorts', color='#55595F', shoes='#3B82F6')), None),
-  'lp_maya':    ('mia',       'a kid',                dict(top=dict(style='stripes', color='#3AA55A', trim='#F2F2EE'), bottom=dict(style='jeans', color='#2B2B33', shoes='#FFFFFF')), None),
-  'lp_sam':     ('jax',       'a kid',                dict(top=dict(style='hoodie', color='#F2C230', trim='#E0A820'), bottom=dict(style='shorts', color='#2F4F8A', shoes='#FFFFFF')), None),
-  'lp_mail':    ('fogg',      'the mailman',          dict(top=dict(style='shirt_tie', color='#4A78B8', tie='#2B3A67', sleeves='short', deco='mail'), bottom=dict(style='slacks', color='#2B3A67', shoes='#1C1C22')), 1.15),
+  'lp_kevin':   ('milo',      'Kevin (beanbag)',      dict(top=dict(style='tee', color='#E8872A', trim='#D4761F', deco='medal'), bottom=dict(style='shorts', color='#55595F', shoes='#3B82F6', accent='#FFFFFF')), None),
+  'lp_maya':    ('mia',       'a kid',                dict(top=dict(style='stripes', color='#3AA55A', trim='#F2F2EE'), bottom=dict(style='jeans', color='#2B2B33', shoes='#FFFFFF', cuffs=True, accent='#3AA55A')), None),
+  'lp_sam':     ('jax',       'a kid',                dict(top=dict(style='hoodie', color='#F2C230', trim='#E0A820', zip='#1C1C22'), bottom=dict(style='shorts', color='#2F4F8A', shoes='#FFFFFF', accent='#F2C230')), None),
+  'lp_mail':    ('fogg',      'the mailman',          dict(top=dict(style='shirt_tie', color='#4A78B8', tie='#2B3A67', sleeves='short', deco='mail', pocket=True), bottom=dict(style='slacks', color='#2B3A67', shoes='#1C1C22', belt='#1C1C22', cargo=True)), 1.15),
   'lp_teacher': ('teacher',   'the teacher',          dict(top=dict(style='jacket', color='#C86AD8', trim='#A855B8', inner='#FFFFFF', deco='buttons'), bottom=dict(style='skirt', color='#3A3550', shoes='#1C1C22')), 1.15),
   'lp_grandma': ('grandma',   'a neighbour',          dict(top=dict(style='sweater', color='#D94D45', trim='#B83C36'), bottom=dict(style='skirt', color='#2A9D8F', shoes='#C63C36')), 1.1),
-  'lp_dad':     ('dad',       'a dad',                dict(top=dict(style='jacket', color='#3C6E5A', trim='#2D5546', inner='#ECE6D8'), bottom=dict(style='slacks', color='#5A4230', shoes='#3A2A20')), None),
-  'lp_kai':     ('kai',       'a kid',                dict(top=dict(style='tee', color='#3A7BD5', trim='#2F63A8'), bottom=dict(style='jeans', color='#2F4F6A', shoes='#F2F2F2')), None),
+  'lp_dad':     ('dad',       'a dad',                dict(top=dict(style='jacket', color='#3C6E5A', trim='#2D5546', inner='#ECE6D8', zip='#C9CDD2', collar='#2D5546'), bottom=dict(style='slacks', color='#6B6A4A', shoes='#3A2A20', belt='#2A1A10', cargo=True)), None),
+  'lp_kai':     ('kai',       'a kid',                dict(top=dict(style='tee', color='#3A7BD5', trim='#2F63A8', sleeve_stripes='#FFFFFF'), bottom=dict(style='jeans', color='#2F4F6A', shoes='#F2F2F2', cargo=True, accent='#3A7BD5')), None),
 }
 
 # Leo must not look like the kit's 'red' (owner 2026-12-16): no bear beanie, ginger hair, teal hoodie, yellow shorts
@@ -95,12 +95,108 @@ def deco_top(part, x, y, z, nz, ny, S):
     return out
 
 
+def detail_top(part, x, y, z, nz, ny, S):
+    """deco_top + general clothing details any outfit can ask for (2026-12-16, owner: richer clothes):
+    top.zip (centre zipper), top.letter (varsity patch), top.sleeve_stripes (colour), top.collar (colour),
+    top.pocket (chest pocket), top.strings (hoodie strings, default on for hoodies)."""
+    out = deco_top(part, x, y, z, nz, ny, S)
+    t = S['top']; C = outfit.rgb; front = nz < -0.5; side = np.abs(nz) > 0.4
+    base = C(t['color'])
+    if part == 'torso':
+        if t.get('zip'):
+            out[front & (np.abs(x) < 0.022) & (y < 0.72)] = C(t['zip'])
+            out[front & (np.abs(x) < 0.05) & (np.abs(y - 0.62) < 0.05)] = C('#C9CDD2')    # zip pull
+        if t.get('pocket'):
+            pk = front & (np.abs(x + 0.45) < 0.15) & (y > 0.18) & (y < 0.48)
+            out[pk & ((np.abs(np.abs(x + 0.45) - 0.15) < 0.025) | (np.abs(y - 0.48) < 0.025) | (np.abs(y - 0.18) < 0.025))] = outfit.shade(base, -0.3)
+        if t.get('letter'):                    # varsity patch: a felt letter with a white outline
+            L, col = t['letter'], C(t.get('letter_color', '#F2B134'))
+            cx, cy = -0.42, 0.32
+            u, v = -(x - cx) / 0.2, (y - cy) / 0.24     # -1..1 box (u mirrored: front faces -z)
+            box = front & (np.abs(u) < 1) & (np.abs(v) < 1)
+            strokes = {'L': (np.abs(u + 0.55) < 0.32) | ((v < -0.45) & (u > -0.9)),
+                       'K': (np.abs(u + 0.55) < 0.32) | (np.abs(v - (u + 0.2) * 1.3) < 0.38) & (u > -0.3) | (np.abs(v + (u + 0.2) * 1.3) < 0.38) & (u > -0.3),
+                       'M': (np.abs(np.abs(u) - 0.75) < 0.25) | ((np.abs(v - (0.6 - np.abs(u) * 1.6)) < 0.3) & (np.abs(u) < 0.75)),
+                       'S': ((np.abs(v - 0.75) < 0.25) | (np.abs(v) < 0.22) | (np.abs(v + 0.75) < 0.25)) & (np.abs(u) < 0.8) | (np.abs(u + 0.62) < 0.25) & (v > 0) | (np.abs(u - 0.62) < 0.25) & (v < 0)}
+            st = strokes.get(L, strokes['L'])
+            grow = box & (np.abs(u) < 1) & (np.abs(v) < 1)
+            near = np.zeros_like(st)
+            for du in (-0.18, 0, 0.18):
+                for dv in (-0.18, 0, 0.18):
+                    uu, vv = u + du, v + dv
+                    sst = {'L': (np.abs(uu + 0.55) < 0.32) | ((vv < -0.45) & (uu > -0.9))}.get(L)
+                    if sst is not None: near |= sst
+            if L == 'L': out[grow & near & ~st] = C('#FFFFFF')
+            out[box & st] = col
+        if t.get('collar'):
+            out[(y > 0.82) & side & ~(front & (np.abs(x) < 0.5))] = C(t['collar'])
+        if t.get('strings', t.get('style') == 'hoodie'):
+            for sx in (-0.16, 0.16):
+                out[front & ((x - sx) ** 2 + (y - 0.18) ** 2 < 0.0018)] = C('#E8E8E8')   # aglets
+    else:
+        if t.get('sleeve_stripes'):
+            sc = C(t['sleeve_stripes'])
+            out[side & ((np.abs(y - 0.30) < 0.045) | (np.abs(y - 0.16) < 0.045))] = sc
+    return out
+
+
+def detail_bottom(part, x, y, z, nz, ny, S):
+    """outfit._bottom + bottom.belt (colour), bottom.cargo (side pockets), bottom.cuffs (rolled hems),
+    bottom.accent (sneaker side stripe colour), knee seams and sneaker toe caps."""
+    out = outfit._bottom(part, x, y, z, nz, ny, S)
+    b = S['bottom']; C = outfit.rgb; front = nz < -0.5; back = nz > 0.5
+    side = (np.abs(nz) < 0.5) & (np.abs(ny) < 0.5)
+    base = C(b['color']); style = b.get('style', 'jeans'); long = style not in ('shorts', 'skirt')
+    shoe, sole = C(b.get('shoes', '#F2F2F2')), C(b.get('sole', '#FFFFFF'))
+    if b.get('belt'):
+        out[(y > 0.84) & (y < 0.98) & (np.abs(ny) < 0.5)] = C(b['belt'])
+        inner = (x > 0.28) if part == 'left_leg' else (x < -0.28)
+        out[front & inner & (y > 0.82) & (y < 1.0)] = C('#D9B44A')
+        out[front & inner & (y > 0.86) & (y < 0.96) & (np.abs(np.abs(x) - 0.41) < 0.06)] = C(b['belt'])
+    if b.get('cargo') and long:
+        pk = side & (np.abs(z) < 0.30) & (y > -0.30) & (y < 0.14)
+        out[pk] = outfit.shade(base, -0.06)
+        out[pk & ((np.abs(np.abs(z) - 0.30) < 0.03) | (np.abs(y + 0.30) < 0.03))] = outfit.shade(base, -0.28)
+        out[side & (np.abs(z) < 0.32) & (y > 0.04) & (y < 0.16)] = outfit.shade(base, -0.16)      # flap
+        out[side & (np.abs(z) < 0.04) & (np.abs(y - 0.06) < 0.03)] = C('#C9CDD2')                 # snap
+    if long and style == 'jeans':
+        out[front & (np.abs(y + 0.02) < 0.012) & (np.abs(x) < 0.3)] = outfit.shade(base, -0.18)   # knee crease
+        out[back & (np.abs(y - 0.70) < 0.15) & (np.abs(x) < 0.25) & ((np.abs(np.abs(x) - 0.25) < 0.02) | (np.abs(y - 0.55) < 0.02))] = outfit.shade(base, -0.25)  # back pocket
+    if b.get('cuffs') and long:
+        out[(y < -0.58) & (y >= -0.72) & (np.abs(ny) < 0.5)] = outfit.shade(base, 0.18)
+        out[(np.abs(y + 0.58) < 0.015) & (np.abs(ny) < 0.5)] = outfit.shade(base, -0.2)
+    # sneakers: white toe cap + side accent stripe + lace bars
+    sh = (y < -0.74) & (y >= -0.93)
+    out[front & sh & (y < -0.86)] = outfit.shade(sole, -0.03)
+    if b.get('accent'):
+        out[side & sh & (np.abs(y - (-0.84 + 0.25 * z)) < 0.035)] = C(b['accent'])
+    for ly in (-0.78, -0.82):
+        out[front & (np.abs(y - ly) < 0.012) & (np.abs(x) < 0.16)] = outfit.shade(shoe, -0.35) if shoe.mean() > 0.5 else C('#FFFFFF')
+    return out
+
+
+def folds(part, pos, nz):
+    """Soft fabric creases so clothes don't look flat: elbow/knee bands and a waist line (multiplier)."""
+    x, y = pos[:, 0], pos[:, 1]
+    k = np.ones(len(pos))
+    if part in ('left_arm', 'right_arm'):
+        k -= 0.035 * np.exp(-((y + 0.05) / 0.07) ** 2)
+        k -= 0.05 * np.exp(-((y - 0.62) / 0.06) ** 2) * (np.abs(nz) > 0.4)
+    elif part == 'torso':
+        k -= 0.04 * np.exp(-((y + 0.62) / 0.06) ** 2)
+        k += 0.05 * np.exp(-((x) / 0.5) ** 2 - ((y - 0.25) / 0.5) ** 2) * (nz < -0.5)       # chest highlight
+    else:
+        k -= 0.04 * np.exp(-((y - 0.05) / 0.07) ** 2)
+        k -= 0.05 * np.exp(-((y + 0.55) / 0.05) ** 2)
+    return k
+
+
 def paint(av, S, scale=2):
     W, H = outfit.ATLAS_W * scale, outfit.ATLAS_H * scale
     img = np.zeros((H, W, 3)); filled = np.zeros((H, W), bool)
     for pname, part in PMAP.items():
         p = av['parts'][pname]; V, N, T = np.array(p['verts'], float), np.array(p['normals'], float), np.array(p['uvs'], float)
-        P = T * np.array([W, H]); fn = deco_top if part in ('torso', 'left_arm', 'right_arm') else outfit._bottom
+        P = T * np.array([W, H]); fn = detail_top if part in ('torso', 'left_arm', 'right_arm') else detail_bottom
         for f in p['faces']:
             (x0, y0), (x1, y1), (x2, y2) = P[f[0]], P[f[1]], P[f[2]]
             area = (x1 - x0) * (y2 - y0) - (x2 - x0) * (y1 - y0)
@@ -114,7 +210,7 @@ def paint(av, S, scale=2):
             b0, b1, b2 = w0[m][:, None], w1[m][:, None], w2[m][:, None]
             pos = b0 * V[f[0]] + b1 * V[f[1]] + b2 * V[f[2]]; nrm = N[f[0]]
             col = fn(part, pos[:, 0], pos[:, 1], pos[:, 2], np.full(len(pos), nrm[2]), np.full(len(pos), nrm[1]), S)
-            k = 1.0 - 0.10 * (1 - (pos[:, 1] + 1) / 2) - (0.05 if abs(nrm[0]) > 0.5 else 0.0)
+            k = (1.0 - 0.10 * (1 - (pos[:, 1] + 1) / 2) - (0.05 if abs(nrm[0]) > 0.5 else 0.0)) * folds(part, pos, np.full(len(pos), nrm[2]))
             yy, xx = np.nonzero(m); img[yy + ya, xx + xa] = col * k[:, None]; filled[yy + ya, xx + xa] = True
     img += np.random.RandomState(7).normal(0, 0.006, img.shape[:2])[:, :, None] * filled[:, :, None]
     for _ in range(10):
