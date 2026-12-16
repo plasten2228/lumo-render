@@ -29,6 +29,9 @@ CAST = {   # new name: (bundled base, role, outfit, height or None)
 }
 
 # Leo must not look like the kit's 'red' (owner 2026-12-16): no bear beanie, ginger hair, teal hoodie, yellow shorts
+SKIN_DEFAULT = '#F2CBA6'                                       # light beige (most of the competitors' cast)
+SKIN = {'lp_sam': '#F5CD30', 'lp_mail': '#EBC199', 'lp_dad': '#EDC39C', 'lp_grandpa': '#F0CDB0',
+        'lp_grandma': '#F3D3BA', 'lumo_girl': '#F6D5B6', 'lp_maya': '#F6D5B6', 'lp_mom': '#F4D0B0'}
 LOOK = {'lp_leo': dict(drop=['Beanie'], hair_tint=[1.0, 0.55, 0.25]),
         'lp_pip': dict(hair_tint=[0.75, 0.45, 0.25]),
         'lp_mail': dict(drop=['Kawaii']),
@@ -313,6 +316,9 @@ def build(name, base, role, S, height, look=None):
         v = np.array(acc['verts'], float) * extra.get('scale', 1.0) + np.array(extra.get('offset', [0, 0, 0]))
         acc['verts'] = v.round(5).tolist(); av['accessories'].append(acc)
         shutil.copy(os.path.join(BUILT, extra['from'], acc['texture']), os.path.join(dst, acc['texture']))
+    json.dump(av, open(os.path.join(dst, 'avatar.json'), 'w'))
+    tone = SKIN.get(name, SKIN_DEFAULT)                       # owner 2026-12-16: light skin like the competitors
+    av['parts']['Head']['color'] = [round(int(tone[i:i + 2], 16) / 255, 4) for i in (1, 3, 5)]
     json.dump(av, open(os.path.join(dst, 'avatar.json'), 'w'))
     skin = av['parts']['Head'].get('color') or '#F5CDB0'
     if isinstance(skin, (list, tuple)): skin = '#%02X%02X%02X' % tuple(int(c * 255 if c <= 1 else c) for c in skin[:3])
