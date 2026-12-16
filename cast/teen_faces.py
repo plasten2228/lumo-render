@@ -33,7 +33,7 @@ def build(spec):
             d.ellipse([cx + ew * 0.05, cy - eh * 0.3 + lid * eh * 0.8, cx + ew * 0.05 + 26, cy - eh * 0.3 + lid * eh * 0.8 + 26], fill=(255, 255, 255, 255))
             if lid > 0:
                 y = cy - eh / 2 + lid * eh
-                d.line([(cx - ew * 0.75, y + (4 if k else -4)), (cx + ew * 0.75, y - (4 if k else -4))], fill=INK, width=16)
+                d.line([(cx - ew * 0.6, y + (3 if k else -3)), (cx + ew * 0.6, y - (3 if k else -3))], fill=INK, width=10)
         elif eye == 'wide':                # white eye, tiny shaking pupil (terror / shock), like the competitors' scare face
             d.ellipse([cx - 78, cy - 92, cx + 78, cy + 92], fill=(255, 255, 255, 255), outline=INK, width=15)
             px = cx + (8 if k else -8)
@@ -62,9 +62,9 @@ def build(spec):
         for k, cx in enumerate(EX):
             s = 1 if k else -1
             xi, xo = cx - s * 62, cx + s * 62
-            d.line([(xi, by + bi), (xo, by + bo)], fill=INK, width=26, joint='curve')
+            d.line([(xi, by + bi), (xo, by + bo)], fill=INK, width=19, joint='curve')
             for (x, y) in ((xi, by + bi), (xo, by + bo)):
-                d.ellipse([x - 13, y - 13, x + 13, y + 13], fill=INK)
+                d.ellipse([x - 9, y - 9, x + 9, y + 9], fill=INK)
         if spec.get('one_brow_up'):        # smirk: the right brow goes up
             pass
     mo = spec.get('mouth', 'line')
@@ -128,7 +128,7 @@ def build(spec):
 
 
 MY_X = 512
-GROW, GC, GDY = 1.32, (512, 500), 34      # 2nd pass: features read too small on the head at mid-shot -> scale up + lower a bit
+GROW, GC, GDY = 1.22, (512, 500), 30      # 2nd pass: features read too small on the head at mid-shot -> scale up + lower a bit
 
 
 def grow(im):
@@ -141,25 +141,25 @@ def grow(im):
 # brow (inner, outer): inner down + outer up = angry; inner up + outer down = sad/worried
 F = {
     'neutral': dict(brow=(0, 0), mouth='line'),
-    'blank':   dict(lid=0.45, brow=(6, 6), mouth='line'),
-    'smug':    dict(lid=0.42, brow=(-8, -22), mouth='smirk'),
-    'sus':     dict(lid=0.5, brow=(14, -2), mouth='line', esize=(74, 100)),
+    'blank':   dict(lid=0.25, brow=(4, 4), mouth='line'),
+    'smug':    dict(lid=0.26, brow=(-6, -16), mouth='smirk'),
+    'sus':     dict(lid=0.32, brow=(10, -2), mouth='line', esize=(74, 104)),
     'grin':    dict(brow=(-14, -10), mouth='grin'),
     'happy':   dict(eye='happy', brow=(-14, -6), mouth='smile'),
     'joy':     dict(eye='happy', brow=(-22, -12), mouth='grin', extra=['blush']),
     'love':    dict(eye='heart', brow=(-16, -8), mouth='smile', extra=['blush_big']),
     'blushing': dict(lid=0.25, brow=(-18, 4), mouth='wobble', extra=['blush_big']),
     'talk':    dict(brow=(-4, -8), mouth='o'),
-    'angry':   dict(lid=0.22, brow=(26, -24), mouth='frown'),
-    'furious': dict(lid=0.25, brow=(34, -30), mouth='teeth', extra=['vein']),
-    'evil':    dict(lid=0.38, brow=(30, -26), mouth='evil'),
+    'angry':   dict(lid=0.12, brow=(26, -24), mouth='frown'),
+    'furious': dict(lid=0.15, brow=(34, -30), mouth='teeth', extra=['vein']),
+    'evil':    dict(lid=0.25, brow=(30, -26), mouth='evil'),
     'worried': dict(brow=(-26, 10), mouth='wobble', extra=['sweat']),
-    'sad':     dict(lid=0.15, brow=(-24, 14), mouth='frown'),
+    'sad':     dict(lid=0.05, brow=(-24, 14), mouth='frown'),
     'teary':   dict(lid=0.1, brow=(-28, 14), mouth='wobble', extra=['tear']),
     'cry':     dict(eye='closed', brow=(-30, 16), mouth='frown', extra=['tears']),
     'sob':     dict(eye='closed', brow=(-34, 18), mouth='scream', extra=['tears']),
     'shock':   dict(eye='wide', brow=(-52, -30), brow_y=-12, mouth='o', extra=['sweat']),
-    'terror':  dict(eye='wide', bags=True, brow=(-60, -8), brow_y=-14, mouth='yell', extra=['sweat', 'sweat2']),
+    'terror':  dict(eye='wide', brow=(-60, -8), brow_y=-14, mouth='yell', extra=['sweat', 'sweat2']),
     'scream':  dict(brow=(-30, -30), mouth='scream', esize=(86, 130)),
     'pain':    dict(eye='closed', brow=(22, -10), mouth='teeth'),
     'dizzy':   dict(eye='spiral', brow=(-10, -10), mouth='wobble'),
