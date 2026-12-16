@@ -157,13 +157,38 @@ def fabric(kind, base, u, v, S=None, spec=None):
     return np.tile(base, (n, 1))
 
 
+PHOTO = dict(denim=('denim_fabric', 0.9, 1.0), puffer=('cotton_jersey', 0.5, 1.6), plaid=('waffle_pique_cotton', 0.8, 1.4),
+             camo=('cotton_jersey', 0.8, 1.6), knit=('knitted_fleece', 1.0, 1.3), fleece=('jogging_melange', 1.0, 1.4),
+             leather=('brown_leather', 0.4, 1.2))      # kind -> (Poly Haven CC0 photo, strength, tiles)
+_PH = {}
+
+
+def _photo(kind, u, v):
+    """real woven/knit detail from a CC0 fabric photo (assets/textures/fabric): luminance / mean, contrast-boosted"""
+    if kind not in PHOTO:
+        return np.ones(len(u))
+    name, k, t = PHOTO[kind]
+    if name not in _PH:
+        f = os.path.join(ROOT, 'assets', 'textures', 'fabric', name + '.jpg')
+        if not os.path.exists(f):
+            _PH[name] = None
+        else:
+            g = np.asarray(Image.open(f).convert('L').resize((512, 512)), float)
+            g = g / g.mean(); _PH[name] = 1.0 + (g - 1.0) * 2.2
+    g = _PH[name]
+    if g is None:
+        return np.ones(len(u))
+    iu = ((u * t) % 1.0 * 511).astype(int); iv = ((v * t) % 1.0 * 511).astype(int)
+    return np.clip(1.0 + (g[iv, iu] - 1.0) * k, 0.6, 1.4)
+
+
 def _apply_fabric(out, kind, base, x, y, z, nz, ny, spec, tol=0.09):
     if not kind:
         return out
     m = (np.abs(out - base[None, :]).max(axis=1) < tol) & (np.abs(ny) < 0.5)
     if m.any():
         u, v = _uv(x[m], y[m], z[m], nz[m])
-        out[m] = fabric(kind, base, u, v, spec=spec)
+        out[m] = np.clip(fabric(kind, base, u, v, spec=spec) * _photo(kind, u, v)[:, None], 0, 1)
     return out
 
 
@@ -209,7 +234,7 @@ def detail_top(part, x, y, z, nz, ny, S):
         if t.get('sleeve_stripes'):
             sc = C(t['sleeve_stripes'])
             out[side & ((np.abs(y - 0.30) < 0.045) | (np.abs(y - 0.16) < 0.045))] = sc
-    kind = t.get('sleeve_fabric') if part != 'torso' and t.get('sleeve_fabric') else t.get('fabric')
+    kind = t.get('sleeve_fabric') if part != 'torso' and t.get('sleeve_fabric') else t.get('fabric', 'fleece')
     sb = C(t['sleeve_color']) if part != 'torso' and t.get('sleeve_color') else base
     if part != 'torso' and t.get('sleeve_color'):
         cover = (np.abs(out - base[None, :]).max(axis=1) < 0.09)
@@ -249,7 +274,7 @@ def detail_bottom(part, x, y, z, nz, ny, S):
         out[side & sh & (np.abs(y - (-0.84 + 0.25 * z)) < 0.035)] = C(b['accent'])
     for ly in (-0.78, -0.82):
         out[front & (np.abs(y - ly) < 0.012) & (np.abs(x) < 0.16)] = outfit.shade(shoe, -0.35) if shoe.mean() > 0.5 else C('#FFFFFF')
-    return _apply_fabric(out, b.get('fabric', 'denim' if style == 'jeans' else None), base, x, y, z, nz, ny, b)
+    return _apply_fabric(out, b.get('fabric', 'denim' if style == 'jeans' else 'fleece'), base, x, y, z, nz, ny, b)
 
 
 def folds(part, pos, nz):
