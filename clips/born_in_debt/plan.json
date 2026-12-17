@@ -1,0 +1,2018 @@
+{
+ "cast": {
+  "leo": "lumo_hero",
+  "mom": "lp_mom",
+  "mayor": "lp_mayor",
+  "rk": "lp_kevin",
+  "m1": "lp_mail",
+  "m2": "lp_dad",
+  "doc": "pizza_guy",
+  "gpa": "lp_grandpa",
+  "gma": "lp_grandma",
+  "kid": "lp_maya"
+ },
+ "beats": [
+  {
+   "set": "doctor_office",
+   "place": {
+    "doc": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "kid": [
+     2.2,
+     -5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "run",
+     "to": [
+      2.2,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "doc",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "grin"
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w7",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "doc",
+      "kid"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "push",
+     "amount": 0.45,
+     "still": true
+    },
+    {
+     "at": "w6",
+     "on": "kid",
+     "size": 1.0,
+     "height": "ground",
+     "az": -25,
+     "punch": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "$1,000,000",
+     "over": "kid",
+     "show": "w5",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     "w5",
+     0.8
+    ]
+   ],
+   "not_shown": {
+    "baby": "a tiny kid at the hospital",
+    "dollars": "the number over his head"
+   },
+   "text": "In this world, every baby is born owing a million dollars."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "gpa": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w0",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gpa",
+     "size": 1.0,
+     "height": "chest",
+     "az": -20,
+     "whip": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "$980,000",
+     "over": "gpa",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "text": "Can't pay?"
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "gpa": [
+     0,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "hold",
+     "item": "mailbag",
+     "at": 0
+    },
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "carry",
+     "at": "w0",
+     "face": "sad"
+    },
+    {
+     "who": "gpa",
+     "do": "walk",
+     "to": [
+      0,
+      1.0
+     ],
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gpa",
+     "size": 0.7,
+     "height": "chest",
+     "az": 25,
+     "follow": true
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "signs": [
+    {
+     "text": "WORK",
+     "over": "gpa",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "not_shown": {
+    "die": "an old man still working"
+   },
+   "text": "You work until you die."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "gma": [
+     -4.4,
+     0.5,
+     -10
+    ],
+    "kid": [
+     0,
+     0.5,
+     0
+    ],
+    "m2": [
+     4.4,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gma",
+      "kid",
+      "m2"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "$700,000",
+     "over": "gma",
+     "show": "w1",
+     "color": "#ef4444",
+     "size": 0.7
+    },
+    {
+     "text": "$1,000,000",
+     "over": "kid",
+     "show": "w2",
+     "color": "#ef4444",
+     "size": 0.7
+    },
+    {
+     "text": "$900,000",
+     "over": "m2",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "text": "The number floats over your head."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "kid": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "face",
+     "face": "teary",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kid",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "FOREVER",
+     "over": "kid",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "text": "Forever."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "rk": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rk",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w2",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "rk",
+     "size": 1.0,
+     "height": "ground",
+     "az": -20,
+     "whip": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "$0",
+     "over": "rk",
+     "show": "w4",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "text": "Rich kids are born at zero."
+  },
+  {
+   "set": "doctor_office",
+   "place": {
+    "mayor": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "doc": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "smug"
+    },
+    {
+     "who": "doc",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mayor",
+      "doc"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "PAID",
+     "over": "mayor",
+     "show": "w3",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "contacts": [
+    [
+     "mayor",
+     "doc",
+     0,
+     "end"
+    ]
+   ],
+   "not_shown": {
+    "pay": "he hands over the paper",
+    "parents": "a rich dad"
+   },
+   "text": "Their parents pay it off at the hospital."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "wave",
+     "at": "w0",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "text": "I'm Leo."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 0.7,
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "$1,000,200",
+     "over": "leo",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "text": "My number is one million and two hundred."
+  },
+  {
+   "set": "doctor_office",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sus",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "eat",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "+$200 SNACKS",
+     "over": "leo",
+     "show": "w1",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "snacks": "he eats a cookie"
+   },
+   "text": "The two hundred was for the hospital snacks."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "mailbag",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "carry",
+     "at": "w1",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 0.7,
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "signs": [
+    {
+     "text": "3 JOBS",
+     "over": "mom",
+     "show": "w3",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "text": "My mom works three jobs."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w2",
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "$999,999",
+     "over": "mom",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "Her number never goes down."
+  },
+  {
+   "set": "map_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "map_paper",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "think",
+     "at": "w3",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "map_pile",
+     "name": "pages",
+     "pos": [
+      -5,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "name": "page",
+     "pos": [
+      5,
+      -4,
+      0
+     ]
+    }
+   ],
+   "not_shown": {
+    "book": "he reads the paper",
+    "line": "he reads the paper"
+   },
+   "text": "But there's one line in the debt book nobody reads."
+  },
+  {
+   "set": "map_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "map_paper",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w5",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "ground",
+     "az": 20,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NO PAGE = $0",
+     "over": "leo",
+     "show": "w4",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "props": [
+    {
+     "prop": "map_pile",
+     "name": "pages",
+     "pos": [
+      -5,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "name": "page",
+     "pos": [
+      5,
+      -4,
+      0
+     ]
+    }
+   ],
+   "not_shown": {
+    "page": "the paper in his hand"
+   },
+   "text": "If your page is gone, you owe nothing."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "m1": [
+     -2.0,
+     -7,
+     0
+    ],
+    "m2": [
+     2.0,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "m1",
+     "do": "walk",
+     "to": [
+      -2.0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "m2",
+     "do": "walk",
+     "to": [
+      2.0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "m1",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w4",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "m1",
+      "m2"
+     ],
+     "size": 0.7,
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "sfx": [
+    [
+     "door_open",
+     "w2",
+     0.6
+    ]
+   ],
+   "text": "Then the bank men came."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "m1": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "mom": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "m1",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "m1",
+      "mom"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "MISSED 1",
+     "over": "mom",
+     "show": "w2",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "text": "Mom missed one payment."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "m1": [
+     -2.0,
+     -6,
+     0
+    ],
+    "mom": [
+     0,
+     -6,
+     0
+    ],
+    "m2": [
+     2.0,
+     -6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "m1",
+     "do": "walk",
+     "to": [
+      -2.0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "walk",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "m2",
+     "do": "walk",
+     "to": [
+      2.0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "scream",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "m1",
+      "mom",
+      "m2"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "FACTORY",
+     "pos": [
+      9,
+      -4,
+      7
+     ],
+     "show": "w4",
+     "color": "#ef4444",
+     "size": 1.3
+    }
+   ],
+   "contacts": [
+    [
+     "m1",
+     "mom",
+     0,
+     "end"
+    ],
+    [
+     "m2",
+     "mom",
+     0,
+     "end"
+    ]
+   ],
+   "look": "dusk",
+   "not_shown": {
+    "factory": "the sign"
+   },
+   "text": "They dragged her away to the factory."
+  },
+  {
+   "set": "map_room",
+   "place": {
+    "leo": [
+     -6,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "walk",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w2",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 0.7,
+     "height": "chest",
+     "az": -30,
+     "follow": true,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "props": [
+    {
+     "prop": "map_pile",
+     "name": "pages",
+     "pos": [
+      -5,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "name": "page",
+     "pos": [
+      5,
+      -4,
+      0
+     ]
+    }
+   ],
+   "text": "So that night, I snuck into the bank."
+  },
+  {
+   "set": "map_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:pages",
+      "prop:page"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "props": [
+    {
+     "prop": "map_pile",
+     "name": "pages",
+     "pos": [
+      -5,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "name": "page",
+     "pos": [
+      5,
+      -4,
+      0
+     ]
+    }
+   ],
+   "text": "Millions of pages."
+  },
+  {
+   "set": "map_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "map_paper",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "props": [
+    {
+     "prop": "map_pile",
+     "name": "pages",
+     "pos": [
+      -5,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "name": "page",
+     "pos": [
+      5,
+      -4,
+      0
+     ]
+    }
+   ],
+   "text": "One for every family."
+  },
+  {
+   "set": "map_room",
+   "place": {
+    "m2": [
+     -4,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "m2",
+     "do": "face",
+     "face": "angry",
+     "at": "w1"
+    },
+    {
+     "who": "m2",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "m2",
+     "size": 1.0,
+     "height": "ground",
+     "az": -15,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "props": [
+    {
+     "prop": "map_pile",
+     "name": "pages",
+     "pos": [
+      -5,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "name": "page",
+     "pos": [
+      5,
+      -4,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     "w2",
+     0.6
+    ]
+   ],
+   "text": "The guard heard me."
+  },
+  {
+   "set": "map_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w0",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "0:10",
+     "over": "leo",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "props": [
+    {
+     "prop": "map_pile",
+     "name": "pages",
+     "pos": [
+      -5,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "name": "page",
+     "pos": [
+      5,
+      -4,
+      0
+     ]
+    }
+   ],
+   "text": "I had ten seconds."
+  },
+  {
+   "set": "map_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "map_paper",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sus",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:page"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": -20,
+     "move": "push",
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "MAYOR'S PAGE",
+     "over": "leo",
+     "show": "w4",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "props": [
+    {
+     "prop": "map_pile",
+     "name": "pages",
+     "pos": [
+      -5,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "name": "page",
+     "pos": [
+      5,
+      -4,
+      0
+     ]
+    }
+   ],
+   "text": "That's when I saw the mayor's page."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": 1.0,
+     "height": "chest",
+     "az": 20,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "$0 ?",
+     "over": "mayor",
+     "show": 0,
+     "color": "#4ade80",
+     "size": 0.7,
+     "hide": "w3"
+    }
+   ],
+   "look": "dusk",
+   "text": "His number wasn't zero."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": 1.0,
+     "height": "ground",
+     "az": -15,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "$900,000,000",
+     "over": "mayor",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "text": "It was the biggest of all."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w1",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": 0.7,
+     "height": "chest",
+     "az": 25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "text": "He just never paid."
+  },
+  {
+   "set": "map_room",
+   "place": {
+    "leo": [
+     -3,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "mailbag",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      6,
+      0.5
+     ],
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:page"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 30,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "props": [
+    {
+     "prop": "map_pile",
+     "name": "pages",
+     "pos": [
+      -5,
+      -4,
+      0
+     ]
+    },
+    {
+     "prop": "map_stack",
+     "name": "page",
+     "pos": [
+      5,
+      -4,
+      0
+     ]
+    }
+   ],
+   "not_shown": {
+    "backpack": "his bag",
+    "page": "the bag of pages"
+   },
+   "text": "I stuffed every page into my backpack and ran."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -1.6,
+     0.5,
+     -30
+    ],
+    "gma": [
+     1.6,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "map_paper",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "happy"
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "gma"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    4,
+    2
+   ],
+   "contacts": [
+    [
+     "leo",
+     "gma",
+     0,
+     "end"
+    ]
+   ],
+   "look": "dusk",
+   "text": "I gave one page to every family on my street."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "gma": [
+     -5.0,
+     0.5,
+     -10
+    ],
+    "gpa": [
+     0,
+     0.5,
+     0
+    ],
+    "kid": [
+     5.0,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "hold",
+     "item": "map_paper",
+     "at": 0
+    },
+    {
+     "who": "gpa",
+     "do": "hold",
+     "item": "map_paper",
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "hold",
+     "item": "map_paper",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gma",
+      "gpa",
+      "kid"
+     ],
+     "size": 0.7,
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "whip": true
+    }
+   ],
+   "life": [
+    4,
+    2
+   ],
+   "signs": [
+    {
+     "text": "$0",
+     "over": "gma",
+     "show": "w3",
+     "color": "#4ade80",
+     "size": 0.7
+    },
+    {
+     "text": "$0",
+     "over": "gpa",
+     "show": "w3",
+     "color": "#4ade80",
+     "size": 0.7
+    },
+    {
+     "text": "$0",
+     "over": "kid",
+     "show": "w3",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "not_shown": {
+    "tore": "they throw the pages up"
+   },
+   "text": "And they tore them up."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w5",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "$1,000,200",
+     "over": "leo",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7,
+     "hide": "w5"
+    },
+    {
+     "text": "$0",
+     "over": "leo",
+     "show": "w5",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "look": "day",
+   "text": "The next morning, my number said zero."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mom": [
+     1.8,
+     -6,
+     0
+    ],
+    "leo": [
+     -1.8,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "run",
+     "to": [
+      1.8,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "leo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "$0",
+     "over": "mom",
+     "show": 0,
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "contacts": [
+    [
+     "mom",
+     "leo",
+     "w2",
+     "end"
+    ]
+   ],
+   "look": "day",
+   "text": "Mom came home."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": 1.0,
+     "height": "chest",
+     "az": -20,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "text": "And the mayor?"
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mayor": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "item": "pizza_box",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "carry",
+     "at": "w1",
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": 0.7,
+     "height": "chest",
+     "az": 20,
+     "move": "pull",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "signs": [
+    {
+     "text": "PIZZA BOY",
+     "over": "mayor",
+     "show": "w2",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "day",
+   "not_shown": {
+    "job": "he delivers pizza"
+   },
+   "text": "He got a job."
+  }
+ ],
+ "camera": "lively"
+}

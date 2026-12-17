@@ -1,0 +1,2004 @@
+{
+ "cast": {
+  "leo": "lumo_hero",
+  "maya": "lp_maya",
+  "teach": "lp_grandma",
+  "prin": "lp_mayor",
+  "rk": "lp_kevin",
+  "man": "lp_dad",
+  "mom": "lp_mom",
+  "gpa": "lp_grandpa",
+  "mail": "lp_mail",
+  "kid": "pizza_guy"
+ },
+ "beats": [
+  {
+   "set": "school_front",
+   "place": {
+    "kid": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "kid",
+     "do": "fall_back",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kid",
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "push",
+     "amount": 0.5,
+     "still": true
+    },
+    {
+     "at": "w7",
+     "on": "kid",
+     "size": 1.0,
+     "height": "ground",
+     "az": 20,
+     "punch": "w8"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "signs": [
+    {
+     "text": "F",
+     "over": "kid",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "ui_drop",
+     "w3",
+     0.8
+    ]
+   ],
+   "not_shown": {
+    "test": "his test paper"
+   },
+   "text": "In this world, one test at twelve decides your whole life."
+  },
+  {
+   "set": "park",
+   "place": {
+    "kid": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w0",
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kid",
+     "size": 1.0,
+     "height": "chest",
+     "az": -20,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "F",
+     "over": "kid",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    },
+    {
+     "text": "POOR FOREVER",
+     "over": "kid",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.7,
+     "z": 3.0
+    }
+   ],
+   "look": "dusk",
+   "text": "Fail it, and you're poor forever."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "rk": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rk",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w1",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "rk",
+     "size": 0.7,
+     "height": "ground",
+     "az": 20
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "A",
+     "over": "rk",
+     "show": 0,
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "mansions": "his big house"
+   },
+   "text": "A's get mansions."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "man": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "man",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w1",
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "man",
+     "size": 0.7,
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "C",
+     "over": "man",
+     "show": 0,
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "house": "a small house"
+   },
+   "text": "C's get a tiny house."
+  },
+  {
+   "set": "park",
+   "place": {
+    "gpa": [
+     -6.0,
+     -4.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "sit",
+     "on": "bench2",
+     "at": 0
+    },
+    {
+     "who": "gpa",
+     "do": "face",
+     "face": "sleep",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gpa",
+     "size": 0.7,
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "F",
+     "over": "gpa",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "text": "F's sleep in the park."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -4.4,
+     0.5,
+     -10
+    ],
+    "rk": [
+     0,
+     0.5,
+     0
+    ],
+    "mail": [
+     4.4,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "rk",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "rk",
+      "mail"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "B",
+     "over": "mom",
+     "show": "w1",
+     "color": "#facc15",
+     "size": 0.7
+    },
+    {
+     "text": "A",
+     "over": "rk",
+     "show": "w2",
+     "color": "#4ade80",
+     "size": 0.7
+    },
+    {
+     "text": "D",
+     "over": "mail",
+     "show": "w3",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "text": "Your grade floats over your head for life."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mail": [
+     -2.6,
+     0.5,
+     -20
+    ],
+    "rk": [
+     2.6,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "rk",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "smug"
+    },
+    {
+     "who": "mail",
+     "do": "face",
+     "face": "sad",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mail",
+      "rk"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "D",
+     "over": "mail",
+     "show": 0,
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "dogs": "everyone checks your grade"
+   },
+   "text": "Even dogs check it."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "wave",
+     "at": "w0",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "text": "I'm Leo."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "remote",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w2",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 0.7,
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "text": "I can fix anything."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w0",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:bike"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 20,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "bike",
+     "pos": [
+      2.6,
+      0.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "text": "Bikes."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "TOAST",
+     "over": "leo",
+     "show": 0,
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "toasters": "fresh toast"
+   },
+   "text": "Toasters."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "ground",
+     "az": 15,
+     "whip": true
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "signs": [
+    {
+     "text": "F ?",
+     "over": "leo",
+     "show": "w2",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "text": "But not tests."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "maya": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "pose": "wave",
+     "at": "w3",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "maya"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "text": "My best friend Maya is the smartest kid in school."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "maya": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "maya",
+     "size": 1.0,
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "A",
+     "over": "maya",
+     "show": "w3",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "text": "She'll get an A for sure."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "think",
+     "at": "w3",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:test"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": -15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "homework_desk",
+     "name": "test",
+     "pos": [
+      2.6,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "text": "But there's one rule on the back of the test."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "rk": [
+     -4.4,
+     0.5,
+     -10
+    ],
+    "maya": [
+     0,
+     0.5,
+     0
+    ],
+    "kid": [
+     4.4,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "rk",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "maya",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "rk",
+      "maya",
+      "kid"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Nobody ever turns it over."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "teach": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teach",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "teach",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teach",
+     "size": 1.0,
+     "height": "ground",
+     "az": 20,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "TEST DAY",
+     "over": "teach",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "text": "Test day."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "teach": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teach",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teach",
+     "size": 0.7,
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "door_close",
+     "w3",
+     0.9
+    ]
+   ],
+   "not_shown": {
+    "door": "the click of the lock"
+   },
+   "text": "The teacher locked the door."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "teach": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teach",
+     "do": "pose",
+     "pose": "point",
+     "at": "w0",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teach",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "1:00:00",
+     "over": "teach",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "text": "One hour."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "prop:test"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "Q1",
+     "over": "leo",
+     "show": 0,
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "props": [
+    {
+     "prop": "homework_desk",
+     "name": "test",
+     "pos": [
+      2.6,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "text": "Question one."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": -20,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "No idea."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "ground",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "Q2",
+     "over": "leo",
+     "show": 0,
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "text": "Question two."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "facepalm",
+     "at": "w0",
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Nope."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "maya": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w2",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "maya",
+     "size": 1.0,
+     "height": "chest",
+     "az": 20,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "DONE 0:10",
+     "over": "maya",
+     "show": "w2",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "text": "Maya finished in ten minutes."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "maya": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "leo": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "turn",
+     "yaw": 40,
+     "at": "w1"
+    },
+    {
+     "who": "maya",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "teary",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "maya",
+      "leo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "orbit"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Then she looked at me."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "maya": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w6",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "maya",
+     "size": 1.0,
+     "height": "chest",
+     "az": -20,
+     "punch": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "F",
+     "over": "maya",
+     "show": "w7",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "If they caught her helping, she'd get an F."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "maya": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "face",
+     "face": "teary",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "maya",
+     "size": 1.0,
+     "height": "ground",
+     "az": 15,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "FOREVER",
+     "over": "maya",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "Forever."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sus",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": 20,
+     "move": "push",
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "That's when I turned my paper over."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "YOU MAY HELP",
+     "over": "leo",
+     "show": "w1",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "text": "\"You may help anyone who asks.\""
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 0.7,
+     "height": "ground",
+     "az": 20,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "HELP ME!",
+     "over": "leo",
+     "show": "w4",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "text": "So I stood up and asked."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "teach": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teach",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teach",
+     "size": 1.0,
+     "height": "chest",
+     "az": -20,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Out loud."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "maya": [
+     -1.6,
+     0.5,
+     -30
+    ],
+    "leo": [
+     1.6,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "maya",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "maya",
+      "leo"
+     ],
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "contacts": [
+    [
+     "maya",
+     "leo",
+     0,
+     "end"
+    ]
+   ],
+   "text": "Maya helped me."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "rk": [
+     -7.2,
+     0.5,
+     -10
+    ],
+    "kid": [
+     -2.4,
+     0.5,
+     -5
+    ],
+    "maya": [
+     2.4,
+     0.5,
+     5
+    ],
+    "leo": [
+     7.2,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "rk",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "rk",
+      "kid",
+      "maya",
+      "leo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "class": "the classmates in the exam room"
+   },
+   "text": "Then the whole class helped each other."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "prin": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "prin",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "prin",
+     "do": "fall_back",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prin",
+     "size": "wide",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "bodyfall",
+     "w1",
+     0.8
+    ]
+   ],
+   "text": "The principal fainted."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "rk": [
+     -7.2,
+     0.5,
+     -10
+    ],
+    "kid": [
+     -2.4,
+     0.5,
+     -5
+    ],
+    "maya": [
+     2.4,
+     0.5,
+     5
+    ],
+    "leo": [
+     7.2,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "rk",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w0",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "rk",
+      "kid",
+      "maya",
+      "leo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Thirty kids."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "rk": [
+     -7.2,
+     0.5,
+     -10
+    ],
+    "kid": [
+     -2.4,
+     0.5,
+     -5
+    ],
+    "maya": [
+     2.4,
+     0.5,
+     5
+    ],
+    "leo": [
+     7.2,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "rk",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "rk",
+      "kid",
+      "maya",
+      "leo"
+     ],
+     "size": 0.7,
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "A",
+     "over": "rk",
+     "show": "w1",
+     "color": "#4ade80",
+     "size": 0.7
+    },
+    {
+     "text": "A",
+     "over": "kid",
+     "show": "w1",
+     "color": "#4ade80",
+     "size": 0.7
+    },
+    {
+     "text": "A",
+     "over": "maya",
+     "show": "w1",
+     "color": "#4ade80",
+     "size": 0.7
+    },
+    {
+     "text": "A",
+     "over": "leo",
+     "show": "w1",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "text": "Thirty A's."
+  },
+  {
+   "set": "park",
+   "place": {
+    "gpa": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "leo": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w2",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gpa",
+      "leo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "look": "day",
+   "text": "Now nobody sleeps in the park."
+  },
+  {
+   "set": "park",
+   "place": {
+    "leo": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "maya": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "wave",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "maya",
+     "do": "pose",
+     "pose": "wave",
+     "at": "w2",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "maya"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "pull",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "A",
+     "over": "leo",
+     "show": 0,
+     "color": "#4ade80",
+     "size": 0.7
+    },
+    {
+     "text": "A",
+     "over": "maya",
+     "show": 0,
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "look": "day",
+   "text": "It's just a park again."
+  }
+ ],
+ "camera": "lively"
+}

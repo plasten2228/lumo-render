@@ -1,0 +1,2064 @@
+{
+ "cast": {
+  "leo": "lumo_hero",
+  "gpa": "lp_grandpa",
+  "p1": "lp_mail",
+  "p2": "lp_dad",
+  "chief": "lp_mayor",
+  "kid": "lp_kevin",
+  "mom": "lp_mom",
+  "girl": "lp_maya",
+  "gma": "lp_grandma",
+  "clown": "pizza_guy"
+ },
+ "beats": [
+  {
+   "set": "driveway",
+   "place": {
+    "kid": [
+     0,
+     0.5,
+     0
+    ],
+    "p1": [
+     -6,
+     -4,
+     60
+    ],
+    "p2": [
+     6,
+     -4,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "p1",
+     "do": "run",
+     "to": [
+      -2.6,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "p2",
+     "do": "run",
+     "to": [
+      2.6,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "face": "terror",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kid",
+      "p1",
+      "p2"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "push",
+     "amount": 0.45,
+     "still": true
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "signs": [
+    {
+     "text": "HA HA",
+     "over": "kid",
+     "show": 0,
+     "color": "#facc15",
+     "size": 0.7,
+     "hide": "w3"
+    },
+    {
+     "text": "ILLEGAL",
+     "over": "kid",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "contacts": [
+    [
+     "p1",
+     "kid",
+     "w3",
+     "end"
+    ],
+    [
+     "p2",
+     "kid",
+     "w3",
+     "end"
+    ]
+   ],
+   "sfx": [
+    [
+     "alarm",
+     "w3",
+     0.6
+    ]
+   ],
+   "not_shown": {
+    "laughing": "he laughs, the police run in"
+   },
+   "text": "In this world, laughing is illegal."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "p1": [
+     -2.4,
+     -6,
+     0
+    ],
+    "kid": [
+     0,
+     -6,
+     0
+    ],
+    "p2": [
+     2.4,
+     -6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "p1",
+     "do": "walk",
+     "to": [
+      -2.4,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "walk",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "p2",
+     "do": "walk",
+     "to": [
+      2.4,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "face": "scream",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "p1",
+      "kid",
+      "p2"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "SMILE POLICE",
+     "pos": [
+      0,
+      -12,
+      7
+     ],
+     "show": "w4",
+     "color": "#ef4444",
+     "size": 1.3
+    }
+   ],
+   "contacts": [
+    [
+     "p1",
+     "kid",
+     0,
+     "end"
+    ],
+    [
+     "p2",
+     "kid",
+     0,
+     "end"
+    ]
+   ],
+   "look": "dusk",
+   "text": "Laugh once, and the Smile Police take you away."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "girl": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "girl",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w0",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "girl",
+     "size": 1.0,
+     "height": "ground",
+     "az": 15,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "FOREVER",
+     "over": "girl",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "text": "Forever."
+  },
+  {
+   "set": "baseplate",
+   "place": {
+    "clown": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "clown",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w1",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "clown",
+      "prop:show"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "...",
+     "over": "clown",
+     "show": "w2",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "show",
+     "pos": [
+      0,
+      -1.2,
+      0
+     ]
+    }
+   ],
+   "not_shown": {
+    "comedy": "a comedian on stage, nobody laughs"
+   },
+   "text": "Comedy shows are silent."
+  },
+  {
+   "set": "baseplate",
+   "place": {
+    "p1": [
+     -2.6,
+     0.5,
+     -20
+    ],
+    "clown": [
+     2.6,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "p1",
+     "do": "pose",
+     "pose": "point",
+     "at": "w0",
+     "face": "angry"
+    },
+    {
+     "who": "clown",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w1",
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "p1",
+      "clown"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "JAIL",
+     "over": "clown",
+     "show": "w2",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "show",
+     "pos": [
+      0,
+      -1.2,
+      0
+     ]
+    }
+   ],
+   "not_shown": {
+    "clowns": "the comedian is arrested"
+   },
+   "text": "Clowns go to jail."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "p2": [
+     -2.6,
+     0.5,
+     -20
+    ],
+    "girl": [
+     2.6,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "p2",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "girl",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "p2",
+      "girl"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "WARNING 1",
+     "over": "girl",
+     "show": "w3",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "babies": "a little girl gets a warning"
+   },
+   "text": "Even babies get a warning."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "wave",
+     "at": "w0",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "whip": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "text": "I'm Leo."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w2",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "ground",
+     "az": -20
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "laugh": "he covers his laugh"
+   },
+   "text": "And I laugh at everything."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "kid": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "hold",
+     "item": "soda",
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "face": "blushing",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kid",
+     "size": 1.0,
+     "height": "chest",
+     "az": 20,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "BURP",
+     "over": "kid",
+     "show": 0,
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "text": "Burps."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w0",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "KNOCK KNOCK",
+     "over": "mom",
+     "show": 0,
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "text": "Bad jokes."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "gpa": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w0",
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gpa",
+     "size": 0.7,
+     "height": "ground",
+     "az": 15,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "SOCKS",
+     "over": "gpa",
+     "show": "w1",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "text": "Grandpa's socks."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "gpa": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0",
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gpa",
+     "size": 1.0,
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "50 YEARS",
+     "over": "gpa",
+     "show": "w3",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "text": "Grandpa hasn't laughed in fifty years."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "gpa": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "leo": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "nod",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gpa",
+      "leo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "He says it's safer that way."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "think",
+     "at": "w2",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "whip": true
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "not_shown": {
+    "law": "he reads the old paper"
+   },
+   "text": "But there's one old law nobody remembers."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w6",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "ground",
+     "az": 20,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "signs": [
+    {
+     "text": "ALL LAUGH = SAFE",
+     "over": "leo",
+     "show": "w4",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "text": "If everyone laughs at once, the police can't take anyone."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "gpa": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "leo": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "hold",
+     "item": "mug",
+     "at": 0
+    },
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gpa",
+      "leo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    },
+    {
+     "at": "w5",
+     "on": "gpa",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "ACHOO!",
+     "over": "gpa",
+     "show": "w5",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "sfx": [
+    [
+     "whoosh",
+     "w5",
+     0.7
+    ]
+   ],
+   "not_shown": {
+    "soup": "his mug of soup"
+   },
+   "text": "Then, at dinner, Grandpa sneezed right into his soup."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": -20,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "HA HA HA",
+     "over": "leo",
+     "show": "w1",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "And I laughed."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "p1": [
+     -2.8,
+     -6,
+     0
+    ],
+    "p2": [
+     2.8,
+     -6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "p1",
+     "do": "run",
+     "to": [
+      -2.8,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "p2",
+     "do": "run",
+     "to": [
+      2.8,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "p1",
+     "do": "pose",
+     "pose": "point",
+     "at": "w5",
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "p1",
+      "p2"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "POLICE",
+     "over": "p1",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "sfx": [
+    [
+     "door_open",
+     "w4",
+     0.9
+    ]
+   ],
+   "not_shown": {
+    "door": "they burst in"
+   },
+   "text": "The Smile Police kicked the door open."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "p1": [
+     -1.6,
+     0.5,
+     -45
+    ],
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "p1",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "p1",
+      "leo"
+     ],
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "contacts": [
+    [
+     "p1",
+     "leo",
+     0,
+     "end"
+    ]
+   ],
+   "look": "night",
+   "not_shown": {
+    "arm": "the police hold him"
+   },
+   "text": "They grabbed my arm."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "p1": [
+     -2.0,
+     -6,
+     0
+    ],
+    "leo": [
+     0,
+     -6,
+     0
+    ],
+    "p2": [
+     2.0,
+     -6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "p1",
+     "do": "walk",
+     "to": [
+      -2.0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "walk",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "p2",
+     "do": "walk",
+     "to": [
+      2.0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "scream",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "p1",
+      "leo",
+      "p2"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "contacts": [
+    [
+     "p1",
+     "leo",
+     0,
+     "end"
+    ],
+    [
+     "p2",
+     "leo",
+     0,
+     "end"
+    ]
+   ],
+   "look": "dusk",
+   "text": "They dragged me down the street."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -4.4,
+     0.5,
+     -10
+    ],
+    "girl": [
+     0,
+     0.5,
+     0
+    ],
+    "gma": [
+     4.4,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "blank",
+     "at": "w0"
+    },
+    {
+     "who": "girl",
+     "do": "face",
+     "face": "blank",
+     "at": "w0"
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "blank",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "girl",
+      "gma"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "text": "Everyone watched, faces frozen."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "gpa": [
+     0,
+     -11,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "run",
+     "to": [
+      0,
+      -3
+     ],
+     "at": 0
+    },
+    {
+     "who": "gpa",
+     "do": "face",
+     "face": "scream",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gpa",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "text": "Grandpa ran after us."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "gpa": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "fall",
+     "at": "w1",
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gpa",
+     "size": "wide",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "sfx": [
+    [
+     "bodyfall",
+     "w1",
+     0.7
+    ]
+   ],
+   "text": "He couldn't stop them."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sus",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "text": "That's when I saw it."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "chief": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chief",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w3",
+     "face": "blushing"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "chief",
+     "size": 1.0,
+     "height": "chest",
+     "az": -20,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "CHIEF",
+     "over": "chief",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "not_shown": {
+    "lip": "he covers his mouth"
+   },
+   "text": "The police chief was biting his lip."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "chief": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "chief",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w2",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "chief",
+     "size": 1.0,
+     "height": "ground",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "text": "He wanted to laugh too."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "p1": [
+     -1.8,
+     0.5,
+     -20
+    ],
+    "leo": [
+     1.8,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "contacts": [
+    [
+     "p1",
+     "leo",
+     0,
+     "end"
+    ]
+   ],
+   "look": "dusk",
+   "text": "So I did the only thing I could."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w2",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": 20,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "ACHOO!",
+     "over": "leo",
+     "show": "w3",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "sfx": [
+    [
+     "whoosh",
+     "w3",
+     0.8
+    ]
+   ],
+   "not_shown": {
+    "Grandpa": "his fake sneeze"
+   },
+   "text": "I did Grandpa's sneeze."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 0.7,
+     "height": "ground",
+     "az": -10,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "ACHOOOO!!",
+     "over": "leo",
+     "show": 0,
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "text": "Super loud."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "kid": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w1",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kid",
+     "size": 1.0,
+     "height": "chest",
+     "az": 20,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "HA",
+     "over": "kid",
+     "show": "w1",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "text": "One kid laughed."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 1.0,
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "HA HA",
+     "over": "mom",
+     "show": "w1",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "text": "Then his mom."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -7.2,
+     0.5,
+     -10
+    ],
+    "kid": [
+     -2.4,
+     0.5,
+     -5
+    ],
+    "girl": [
+     2.4,
+     0.5,
+     5
+    ],
+    "gma": [
+     7.2,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "girl",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "kid",
+      "girl",
+      "gma"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true
+    }
+   ],
+   "life": [
+    4,
+    2
+   ],
+   "look": "dusk",
+   "text": "Then the whole street."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "p1": [
+     -5.2,
+     0.5,
+     -15
+    ],
+    "chief": [
+     0,
+     0.5,
+     0
+    ],
+    "p2": [
+     5.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "p1",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "chief",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "p2",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "p1",
+      "chief",
+      "p2"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "HA HA HA",
+     "over": "chief",
+     "show": "w1",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "text": "Then the police."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -2.0,
+     0.5,
+     -15
+    ],
+    "gpa": [
+     2.0,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "get_up",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "gpa",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "gpa"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "orbit"
+    }
+   ],
+   "life": [
+    4,
+    2
+   ],
+   "signs": [
+    {
+     "text": "FREE",
+     "over": "leo",
+     "show": "w2",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "contacts": [
+    [
+     "leo",
+     "gpa",
+     "w2",
+     "end"
+    ]
+   ],
+   "look": "day",
+   "text": "Nobody could take anyone."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "gpa": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "hold",
+     "item": "mug",
+     "at": 0
+    },
+    {
+     "who": "gpa",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gpa",
+     "size": 1.0,
+     "height": "chest",
+     "az": 20,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "And Grandpa?"
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "gpa": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "leo": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "hold",
+     "item": "mug",
+     "at": 0
+    },
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gpa",
+      "leo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "pull",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "HA HA",
+     "over": "gpa",
+     "show": "w1",
+     "color": "#facc15",
+     "size": 0.7,
+     "hide": "w5"
+    },
+    {
+     "text": "ACHOO!",
+     "over": "gpa",
+     "show": "w5",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w5",
+     0.7
+    ]
+   ],
+   "not_shown": {
+    "soup": "his mug of soup"
+   },
+   "text": "He laughed so hard, he sneezed into his soup again."
+  }
+ ],
+ "camera": "lively"
+}
