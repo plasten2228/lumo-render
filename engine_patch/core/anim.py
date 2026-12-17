@@ -126,7 +126,7 @@ class Actor:
         self.spring = dict(SPRING_DEFAULT)
         self._sim = {}
         self.spring_keys = {}    # channel or group -> [(t, spec)]: spring spec switches at t (spring_at)
-        self.pitch_legs = 0.0    # 1 = legs counter-swing torso.pitch after the springs so planted feet stay down
+        self.pitch_legs = 1.0    # Lumo 2026-12-17: on by default (owner: bodies leaned, feet left the ground). 1 = legs counter-swing torso.pitch after the springs so planted feet stay down
         self.pivot_z = -1.0      # root.pivot point below the torso centre: -1 = hips, -3 = feet
         self._nospring = {}     # channel -> [(t0, t1)]: spring off (follows keys exactly) inside the window
         self.layers = []        # callables (actor, t) -> {channel: additive offset}

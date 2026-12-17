@@ -40,6 +40,7 @@ jobs:
           cp engine_patch/render/proplib.py /tmp/tse/bounce/render/
           cp engine_patch/core/propinfo.py /tmp/tse/bounce/core/
           cp engine_patch/core/anim.py /tmp/tse/bounce/core/
+          cp engine_patch/camera/shots.py /tmp/tse/bounce/camera/
           cp engine_patch/blender/rbx_import.py /tmp/tse/blender/
           mkdir -p /tmp/tse/assets/textures/fabric && cp textures/fabric/*.jpg /tmp/tse/assets/textures/fabric/
           cp engine_patch/tools/plan_story.py /tmp/tse/bounce/tools/
