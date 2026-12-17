@@ -125,3 +125,25 @@ def replace_parts(av):
         p['uvs'] = np.round(T, 5).tolist(); p['normals'] = np.round(N, 5).tolist()
     av['body'] = 'lumo_v1'
     return av
+
+
+def fit_hair(av, out=1.05, back_z=0.60, side_x=0.92):
+    """Owner 2026-12-17: "the girl's hair looks eaten and some goes into her clothes".
+    1) push every head-accessory vertex that sits inside (or just on) our round head out past its surface, so the
+       head's corners never poke through the hair (the "eaten" bald patches);
+    2) hair hanging below the head is eased behind the back and kept off the arms, so it never cuts into the jacket.
+    Accessory verts are head-local (head centre at 0; the torso spans y -2.5..-0.5, x +-1, z +-0.5; face is -z)."""
+    a, b, c, nh, nv = HEAD['a'], HEAD['b'], HEAD['c'], HEAD['nh'], HEAD['nv']
+    for acc in av.get('accessories', []):
+        if acc.get('part', 'Head') != 'Head':
+            continue
+        V = np.array(acc['verts'], float)
+        F = ((np.abs(V[:, 0]) / a) ** nh + (np.abs(V[:, 2]) / c) ** nh) ** (nv / nh) + (np.abs(V[:, 1]) / b) ** nv
+        tgt = out ** nv
+        s = np.where(F < tgt, (tgt / np.maximum(F, 1e-6)) ** (1 / nv), 1.0)
+        V = V * s[:, None]
+        w = np.clip((-0.35 - V[:, 1]) / 0.45, 0, 1)                 # 0 at the jaw -> 1 at the shoulders and below
+        V[:, 2] = V[:, 2] + w * np.maximum(0, back_z - V[:, 2])
+        V[:, 0] = V[:, 0] + w * (np.clip(V[:, 0], -side_x, side_x) - V[:, 0])
+        acc['verts'] = V.round(5).tolist()
+    return av

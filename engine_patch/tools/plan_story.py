@@ -881,11 +881,33 @@ def build_beat(plan, i):
             others = [x for x in actors.values() if x not in subj_list]
             c = None
             base_az = sh.get("az", 0)
-            for daz in (0, 45, -45, 90, -90, 135, -135):      # auto-rotate until no cast member blocks the lens
+            # owner 2026-12-17 ("the camera must travel, come and go, like the Ice King shorts"): with the plan's
+            # "camera": "lively" every shot physically moves: a real dolly (not only lens zoom), an orbit that swings
+            # left/right on alternate shots, a stronger drift; "whip": true cuts in with a whip pan.
+            lv = {}
+            if (plan.p.get("camera") == "lively" or sh.get("lively")) and not sh.get("still"):
+                k = len(S.cuts)
+                side = 1 if k % 2 == 0 else -1
+                mv = sh.get("move", ("push", "orbit", "pull", "push")[k % 4])
+                lv = dict(move=mv, dolly=sh.get("dolly", 0.7), drift=sh.get("drift", 0.7 if mv != "orbit" else 0.45),
+                          orbit=sh.get("orbit", 28.0 * side if mv == "orbit" else 10.0 * side),
+                          orbit_drift=sh.get("orbit_drift", 0.55 * side),
+                          amount=sh.get("amount", 0.35 if mv != "orbit" else 0.2))
+            kw = dict(move=lv.get("move", sh.get("move", "push")), amount=lv.get("amount", sh.get("amount", 0.25)))
+            for key_ in ("dolly", "drift", "orbit", "orbit_drift", "roll"):
+                if key_ in lv or key_ in sh:
+                    kw[key_] = lv.get(key_, sh.get(key_))
+            if sh.get("whip") and len(S.cuts):
+                try:
+                    c = C.whip(S, t, subj, size=sh.get("size", "medium"), height=sh.get("height", "chest"),
+                               az=base_az, world_az=sh.get("world_az", False), **kw)
+                except Exception as e:                   # whip needs a previous camera; fall back to a cut
+                    print("whip skipped:", e); c = None
+            for daz in (() if c is not None else (0, 45, -45, 90, -90, 135, -135)):   # auto-rotate until no cast member blocks the lens
                 c = C.shot(S, t, subj, size=sh.get("size", "medium"), height=sh.get("height", "chest"),
-                           az=base_az + daz, move=sh.get("move", "push"), amount=sh.get("amount", 0.25),
-                           follow=sh.get("follow", False), pose_t=at(sh["pose_at"]) if "pose_at" in sh else None,
-                           world_az=sh.get("world_az", False))
+                           az=base_az + daz, follow=sh.get("follow", False),
+                           pose_t=at(sh["pose_at"]) if "pose_at" in sh else None,
+                           world_az=sh.get("world_az", False), **kw)
                 if not others or not _blocked(S, t, others):
                     break
                 S.cuts.pop()

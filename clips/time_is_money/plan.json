@@ -1,0 +1,2602 @@
+{
+ "cast": {
+  "leo": "lumo_hero",
+  "dad": "lp_grandpa",
+  "baker": "pizza_guy",
+  "man": "lp_dad",
+  "rich": "lp_mayor",
+  "banker": "lp_mail",
+  "nb": "lp_mom",
+  "son": "lp_kevin",
+  "kid": "lp_maya",
+  "gran": "lp_grandma"
+ },
+ "beats": [
+  {
+   "set": "driveway",
+   "place": {
+    "man": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "baker": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "baker",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "baker",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "grin"
+    },
+    {
+     "who": "man",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "man",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "man",
+      "baker"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "push",
+     "amount": 0.45,
+     "still": true
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "signs": [
+    {
+     "text": "52 YRS",
+     "over": "man",
+     "show": 0,
+     "color": "#facc15",
+     "size": 0.7,
+     "hide": "w5"
+    },
+    {
+     "text": "-1 HOUR",
+     "over": "man",
+     "show": "w5",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "contacts": [
+    [
+     "man",
+     "baker",
+     0,
+     "end"
+    ]
+   ],
+   "not_shown": {
+    "money": "no money changes hands: the clock drops"
+   },
+   "text": "In this world, you don't pay with money."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "man": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "man",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w0",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "man",
+     "size": 1.0,
+     "height": "ground",
+     "az": 15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "-1 HOUR",
+     "over": "man",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "not_shown": {
+    "life": "his clock dropped"
+   },
+   "text": "You pay with your life."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "baker": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "baker",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "baker",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "baker",
+     "size": 1.0,
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "BREAD = 1 HOUR",
+     "over": "baker",
+     "show": "w1",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "bread": "he holds the bread out"
+   },
+   "text": "Bread costs one hour."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "kid": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "hold",
+     "item": "ticket",
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kid",
+     "size": 0.7,
+     "height": "chest",
+     "az": 25
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "signs": [
+    {
+     "text": "BUS = 10 MIN",
+     "over": "kid",
+     "show": "w1",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "bus": "the bus stop: the price over her head"
+   },
+   "text": "The bus costs ten minutes."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -3.0,
+     0.5,
+     -90
+    ],
+    "kid": [
+     -6.0,
+     3.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "walk",
+     "to": [
+      3.0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "walk",
+     "to": [
+      0.0,
+      3.0
+     ],
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "kid"
+     ],
+     "size": 0.7,
+     "height": "ground",
+     "az": 30,
+     "follow": true
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "text": "So we walk."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "nb": [
+     -3.6,
+     0.5,
+     -10
+    ],
+    "son": [
+     0,
+     0.5,
+     0
+    ],
+    "gran": [
+     3.8,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "son",
+     "do": "pose",
+     "pose": "wave",
+     "at": "w3",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nb",
+      "son",
+      "gran"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "31 YRS",
+     "over": "nb",
+     "show": "w2",
+     "color": "#facc15",
+     "size": 0.7
+    },
+    {
+     "text": "50 YRS",
+     "over": "son",
+     "show": "w3",
+     "color": "#facc15",
+     "size": 0.7
+    },
+    {
+     "text": "4 YRS",
+     "over": "gran",
+     "show": "w4",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "clock": "counters over their heads",
+    "wrist": "counters over their heads"
+   },
+   "text": "Everyone has a clock on their wrist."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "gran": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gran",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "gran",
+     "do": "sink",
+     "to": 6.0,
+     "at": "w4",
+     "dur": 0.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gran",
+     "size": 1.0,
+     "height": "chest",
+     "az": 10,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "0:00",
+     "over": "gran",
+     "show": "w2",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "sfx": [
+    [
+     "ui_drop",
+     "w4",
+     0.8
+    ]
+   ],
+   "text": "When it hits zero, you're gone."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "rich": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rich",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "rich",
+     "size": 1.0,
+     "height": "ground",
+     "az": -20,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "600 YRS",
+     "over": "rich",
+     "show": "w1",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "text": "The rich have hundreds of years."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "rich": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rich",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "rich",
+     "size": 0.7,
+     "height": "chest",
+     "az": 25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "DOG: 300 YRS",
+     "over": "rich",
+     "show": "w2",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "dog": "the price sign: his dog has 300 years"
+   },
+   "text": "The mayor's dog has three hundred."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "wave",
+     "at": "w0",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "text": "I'm Leo."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 0.7,
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "40 YRS",
+     "over": "leo",
+     "show": "w4",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "twelve": "Leo"
+   },
+   "text": "I'm twelve, and my clock says forty years."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": 0.7,
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "My dad is thirty-five."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": 1.0,
+     "height": "chest",
+     "az": -10,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "2 DAYS",
+     "over": "dad",
+     "show": "w2",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "text": "His clock says two days."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w0",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": 1.0,
+     "height": "ground",
+     "az": 25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "He looks like a grandpa."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "leo": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w5",
+     "face": "grin"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "leo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "He always told me it was from working too hard."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "think",
+     "at": "w0",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "whip": true
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "text": "But there's one thing they don't teach in school."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "son": [
+     -2.2,
+     0.5,
+     -20
+    ],
+    "kid": [
+     2.2,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "son",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "evil"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w2",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "son",
+      "kid"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "NO STEALING",
+     "over": "kid",
+     "show": "w2",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "time": "a kid tries to grab another kid's clock"
+   },
+   "text": "Time can't be stolen."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "son": [
+     -1.6,
+     0.5,
+     -30
+    ],
+    "kid": [
+     1.6,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "son",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "happy"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "son",
+      "kid"
+     ],
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "orbit"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "+1 DAY",
+     "over": "kid",
+     "show": "w5",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "contacts": [
+    [
+     "son",
+     "kid",
+     0,
+     "end"
+    ]
+   ],
+   "not_shown": {
+    "hand": "they hold hands",
+    "given": "they hold hands"
+   },
+   "text": "It can only be given, hand to hand."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     -2.4,
+     0.5,
+     -20
+    ],
+    "leo": [
+     2.4,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "leo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    },
+    {
+     "at": "w5",
+     "on": "dad",
+     "size": 0.7,
+     "height": "chest",
+     "az": 15,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "BEEP BEEP",
+     "over": "dad",
+     "show": "w5",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "sfx": [
+    [
+     "alarm",
+     "w5",
+     0.6
+    ]
+   ],
+   "text": "Then, at dinner, Dad's clock started beeping."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w1",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": 0.7,
+     "height": "chest",
+     "az": -15,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "1:00:00",
+     "over": "dad",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "One hour left."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -4.0,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      4.0,
+      0.5
+     ],
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 35,
+     "follow": true,
+     "still": true
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "signs": [
+    {
+     "text": "TIME BANK",
+     "pos": [
+      6,
+      -4,
+      7
+     ],
+     "show": 0,
+     "color": "#facc15",
+     "size": 1.3
+    }
+   ],
+   "look": "night",
+   "text": "I ran to the Time Bank."
+  },
+  {
+   "set": "map_room",
+   "place": {
+    "banker": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "banker",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w0",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "banker",
+     "size": 1.0,
+     "height": "chest",
+     "az": 20,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "The banker laughed."
+  },
+  {
+   "set": "map_room",
+   "place": {
+    "banker": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "banker",
+     "do": "face",
+     "face": "smug",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "banker",
+     "size": 1.0,
+     "height": "ground",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "\"A loan?"
+  },
+  {
+   "set": "map_room",
+   "place": {
+    "banker": [
+     -1.6,
+     0.5,
+     -30
+    ],
+    "leo": [
+     1.6,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "banker",
+     "do": "nod",
+     "at": "w0"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "banker",
+     "size": 0.7,
+     "height": "chest",
+     "az": 30
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Sure."
+  },
+  {
+   "set": "map_room",
+   "place": {
+    "banker": [
+     -2.4,
+     0.5,
+     -20
+    ],
+    "leo": [
+     2.4,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "banker",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "evil"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "banker",
+      "leo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "+1 HOUR = -2 DAYS",
+     "over": "banker",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "text": "One hour now, two days back.\""
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "leo": [
+     4.0,
+     0.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      -4.0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "teary",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 0.7,
+     "height": "chest",
+     "az": -30,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "text": "I ran home with nothing."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "fall_back",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sleep",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": 0.7,
+     "height": "high",
+     "az": 0,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "text": "Dad was on the floor."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w0",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "ground",
+     "az": 10,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "DAD: 10 MIN",
+     "over": "leo",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "Ten minutes."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "homework",
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sus",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 0.7,
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "not_shown": {
+    "bill": "the paper in his hand",
+    "pocket": "the paper in his hand"
+   },
+   "text": "That's when I found the school bill in his pocket."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "LEO'S SCHOOL",
+     "over": "leo",
+     "show": 0,
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "\"Leo's school."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "10 YEARS",
+     "over": "leo",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "Ten years."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "teary",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "ground",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "PAID",
+     "over": "leo",
+     "show": 0,
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "Paid in full.\""
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -1.6,
+     0.5,
+     -30
+    ],
+    "dad": [
+     1.6,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "fall_back",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sad",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 0.7,
+     "height": "chest",
+     "az": 25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "text": "He didn't get old from working."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "cry",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "text": "He got old paying for me."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "fall_back",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": 0.7,
+     "height": "high",
+     "az": 20,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "0:05:00",
+     "over": "dad",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7,
+     "z": 3.0
+    }
+   ],
+   "look": "night",
+   "text": "Five minutes."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -1.2,
+     0.5,
+     -45
+    ],
+    "dad": [
+     1.2,
+     0.5,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "sleep"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "dad"
+     ],
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "contacts": [
+    [
+     "leo",
+     "dad",
+     0,
+     "end"
+    ]
+   ],
+   "look": "night",
+   "not_shown": {
+    "hand": "he grabs his hand"
+   },
+   "text": "I grabbed his hand and squeezed as hard as I could."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "ground",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "40 YRS",
+     "over": "leo",
+     "show": 0,
+     "color": "#facc15",
+     "size": 0.7,
+     "hide": "w2"
+    },
+    {
+     "text": "35 YRS",
+     "over": "leo",
+     "show": "w2",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "My clock dropped."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "30 YRS",
+     "over": "leo",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "Thirty years."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": 1.0,
+     "height": "chest",
+     "az": 20,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "20 YRS",
+     "over": "leo",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "Twenty."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "sleep"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": 0.7,
+     "height": "high",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "20 YRS +",
+     "over": "dad",
+     "show": "w1",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "His went up."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "nb": [
+     -1.4,
+     0.5,
+     -45
+    ],
+    "dad": [
+     1.4,
+     0.5,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "nb",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "sleep"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nb",
+      "dad"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "contacts": [
+    [
+     "nb",
+     "dad",
+     0,
+     "end"
+    ]
+   ],
+   "look": "night",
+   "not_shown": {
+    "hand": "she holds his hand"
+   },
+   "text": "Then our neighbor took his other hand."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "son": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "son",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "son",
+     "size": 1.0,
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "+1 DAY",
+     "over": "son",
+     "show": "w1",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "Then her son."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "nb": [
+     -4.5,
+     0.5,
+     -10
+    ],
+    "son": [
+     -1.5,
+     0.5,
+     -5
+    ],
+    "kid": [
+     1.5,
+     0.5,
+     5
+    ],
+    "gran": [
+     4.5,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "nb",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "happy"
+    },
+    {
+     "who": "son",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "happy"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "happy"
+    },
+    {
+     "who": "gran",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nb",
+      "son",
+      "kid",
+      "gran"
+     ],
+     "size": 0.7,
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "whip": true
+    }
+   ],
+   "life": [
+    4,
+    2
+   ],
+   "look": "night",
+   "contacts": [
+    [
+     "nb",
+     "son",
+     0,
+     "end"
+    ],
+    [
+     "son",
+     "kid",
+     0,
+     "end"
+    ],
+    [
+     "kid",
+     "gran",
+     0,
+     "end"
+    ],
+    [
+     "son",
+     "nb",
+     0,
+     "end"
+    ],
+    [
+     "kid",
+     "son",
+     0,
+     "end"
+    ],
+    [
+     "gran",
+     "kid",
+     0,
+     "end"
+    ]
+   ],
+   "text": "Then the whole street."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "nb": [
+     -4.5,
+     0.5,
+     -10
+    ],
+    "son": [
+     -1.5,
+     0.5,
+     -5
+    ],
+    "kid": [
+     1.5,
+     0.5,
+     5
+    ],
+    "gran": [
+     4.5,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "nb",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "son",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "gran",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nb",
+      "son",
+      "kid",
+      "gran"
+     ],
+     "size": 0.7,
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "+1 DAY",
+     "over": "nb",
+     "show": "w3",
+     "color": "#4ade80",
+     "size": 0.7
+    },
+    {
+     "text": "+1 DAY",
+     "over": "son",
+     "show": "w4",
+     "color": "#4ade80",
+     "size": 0.7
+    },
+    {
+     "text": "+1 DAY",
+     "over": "kid",
+     "show": "w5",
+     "color": "#4ade80",
+     "size": 0.7
+    },
+    {
+     "text": "+1 DAY",
+     "over": "gran",
+     "show": "w6",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "contacts": [
+    [
+     "nb",
+     "son",
+     0,
+     "end"
+    ],
+    [
+     "son",
+     "kid",
+     0,
+     "end"
+    ],
+    [
+     "kid",
+     "gran",
+     0,
+     "end"
+    ],
+    [
+     "son",
+     "nb",
+     0,
+     "end"
+    ],
+    [
+     "kid",
+     "son",
+     0,
+     "end"
+    ],
+    [
+     "gran",
+     "kid",
+     0,
+     "end"
+    ]
+   ],
+   "not_shown": {
+    "hand": "a chain of hands",
+    "block": "the street"
+   },
+   "text": "Hand to hand, one day each, all the way down the block."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "sleep"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": 1.0,
+     "height": "high",
+     "az": 10,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "1 YEAR",
+     "over": "dad",
+     "show": "w4",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "His clock stopped at one year."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     -2.2,
+     0.5,
+     -20
+    ],
+    "leo": [
+     2.2,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "get_up",
+     "at": "w1"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "text": "Dad opened his eyes."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "baker": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "baker",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "baker",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "face": "grin"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w5",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "baker"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true,
+     "still": true
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "contacts": [
+    [
+     "dad",
+     "baker",
+     0,
+     "end"
+    ]
+   ],
+   "look": "day",
+   "not_shown": {
+    "bread": "the baker gives him the bread",
+    "morning": "a sunny morning"
+   },
+   "text": "The next morning, he bought bread."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": 1.0,
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "-1 HOUR",
+     "over": "dad",
+     "show": "w1",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "day",
+   "text": "It cost one hour."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "leo": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "eat",
+     "at": "w3"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w6",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "leo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "pull",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "signs": [
+    {
+     "text": "1 YEAR",
+     "over": "dad",
+     "show": 0,
+     "color": "#4ade80",
+     "size": 0.7
+    },
+    {
+     "text": "20 YRS",
+     "over": "leo",
+     "show": 0,
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "day",
+   "text": "He said it was the best hour he ever spent."
+  }
+ ],
+ "camera": "lively"
+}

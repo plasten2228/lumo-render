@@ -343,6 +343,8 @@ def build(name, base, role, S, height, look=None):
         v = np.array(acc['verts'], float) * extra.get('scale', 1.0) + np.array(extra.get('offset', [0, 0, 0]))
         acc['verts'] = v.round(5).tolist(); av['accessories'].append(acc)
         shutil.copy(os.path.join(BUILT, extra['from'], acc['texture']), os.path.join(dst, acc['texture']))
+    if os.environ.get('LUMO_BODY', '1') != '0' and look.get('fit_hair', True):
+        import lumo_body; lumo_body.fit_hair(av)                 # no head poking through hair, no hair in the clothes
     json.dump(av, open(os.path.join(dst, 'avatar.json'), 'w'))
     tone = SKIN.get(name, SKIN_DEFAULT)                       # owner 2026-12-16: light skin like the competitors
     av['parts']['Head']['color'] = [round(int(tone[i:i + 2], 16) / 255, 4) for i in (1, 3, 5)]
