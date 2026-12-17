@@ -19,6 +19,8 @@ PROPS = {
     "toothbrush":   dict(size=(0.18, 1.5, 0.2), hand=True),
     "ticket":       dict(size=(1.0, 0.04, 0.55), hand=True),
     "air_tank":     dict(size=(0.45, 0.45, 0.95), hand=True),
+    "flower":       dict(size=(0.6, 0.6, 1.35), hand=True),
+    "bread":        dict(size=(1.0, 0.5, 0.45), hand=True),
     "remote":       dict(size=(0.4, 1.3, 0.18), hand=True),
     "cookie":       dict(size=(0.6, 0.6, 0.15), hand=True),
     "pizza_slice":  dict(size=(1.0, 1.4, 0.15), hand=True),

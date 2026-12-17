@@ -737,3 +737,27 @@ def ice_block(k):
 
 
 BUILDERS.update(campfire=campfire, campfire_out=campfire_out, air_tank=air_tank, ice_block=ice_block)
+
+
+def flower(k):
+    """A big hand-held flower: green stem, yellow middle, pink petals (the giant's gift)."""
+    k.cyl(0.05, 1.2, (0, 0, 0.6), "#16a34a", sides=8, rough=0.6)
+    k.cyl(0.16, 0.1, (0, 0, 1.25), "#facc15", sides=14, rough=0.5)
+    import math as _m
+    for i in range(6):
+        a = i * _m.pi / 3
+        k.box((0.22, 0.22, 0.06), (0.24 * _m.cos(a), 0.24 * _m.sin(a), 1.25), "#f472b6", rough=0.5, bevel=0.05)
+    k.box((0.3, 0.12, 0.04), (0.12, 0, 0.55), "#22c55e", rough=0.6, bevel=0.0)
+
+
+BUILDERS.update(flower=flower)
+
+
+def bread(k):
+    """A golden loaf of bread with three score lines."""
+    k.box((1.0, 0.5, 0.42), (0, 0, 0.21), "#d08a3a", rough=0.7, bevel=0.18)
+    for x in (-0.28, 0.0, 0.28):
+        k.box((0.06, 0.44, 0.04), (x, 0, 0.43), "#f3c27a", rough=0.7, bevel=0.0)
+
+
+BUILDERS.update(bread=bread)

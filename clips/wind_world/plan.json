@@ -1,0 +1,1538 @@
+{
+ "cast": {
+  "jax": "jax",
+  "lily": "lily",
+  "mia": "mia",
+  "ben": "ben",
+  "teacher": "teacher",
+  "dex": "dex"
+ },
+ "beats": [
+  {
+   "set": "driveway",
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "fly",
+     "h": 7,
+     "at": "w2",
+     "dur": 1.6
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "scream",
+     "at": "w2"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": 0.7,
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "still": true,
+     "drone": {
+      "dur": 2.0
+     }
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "WIND",
+     "over": "ben",
+     "show": "w5",
+     "color": "#93c5fd",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w0",
+     0.9
+    ],
+    [
+     "whoosh",
+     "w4",
+     0.9
+    ]
+   ],
+   "not_shown": {
+    "wind": "he is blown away"
+   },
+   "text": "In this world, the wind never stops."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "scream",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "GONE",
+     "over": "mia",
+     "show": "w6",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w5",
+     0.8
+    ]
+   ],
+   "not_shown": {
+    "let": "she loses her grip",
+    "something": "her phone"
+   },
+   "text": "If you let go of something, it's gone forever."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dex": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "scream",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": 0.7,
+     "height": "chest",
+     "az": -20,
+     "punch": "w1"
+    },
+    {
+     "at": "w1",
+     "on": "prop:bike",
+     "size": 0.7,
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "BYE",
+     "over": "dex",
+     "show": "w2",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "props": [
+    {
+     "prop": "bike",
+     "pos": [
+      -3.2,
+      0.5
+     ],
+     "yaw": 30
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dog",
+     "at": [
+      2.6,
+      -1.5,
+      20
+     ],
+     "style": "dog",
+     "scale": 1.0,
+     "z": 0,
+     "show": "w2",
+     "z_keys": [
+      [
+       "w2",
+       0
+      ],
+      [
+       "w3",
+       6
+      ]
+     ]
+    }
+   ],
+   "not_shown": {
+    "hats": "everything flies off"
+   },
+   "text": "Hats, bikes, dogs."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dex": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w2",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "kick": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "1 HOUSE",
+     "over": "dex",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "house": "he points at the empty lot"
+   },
+   "text": "Once, a whole house."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w2",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": 0.7,
+     "height": "ground",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "50 KG BOOTS",
+     "over": "mia",
+     "show": "w4",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "boots": "heavy boots"
+   },
+   "text": "So we wear heavy boots."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "mia": [
+     -4,
+     -3,
+     0
+    ],
+    "ben": [
+     0,
+     -3,
+     0
+    ],
+    "dex": [
+     4,
+     -3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "walk",
+     "to": [
+      -4,
+      3
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "ben",
+     "do": "walk",
+     "to": [
+      0,
+      3
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "dex",
+     "do": "walk",
+     "to": [
+      4,
+      3
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w0",
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w0",
+     "face": "worried"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w0",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "ben",
+      "dex"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "rope": "they walk in a line, leaning into the wind"
+   },
+   "text": "We hold the rope when we walk to school."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "wave",
+     "at": "w0",
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "I'm Jax."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w2",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": 0.7,
+     "height": "ground",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "19 KG",
+     "over": "jax",
+     "show": "w3",
+     "color": "#93c5fd",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "jax": 0.85
+   },
+   "not_shown": {
+    "class": "outside the school"
+   },
+   "text": "I'm the lightest kid in my class."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w5",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": 0.7,
+     "height": "chest",
+     "az": 15,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "#1 HEAVY",
+     "over": "lily",
+     "show": "w6",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "lily": 1.15
+   },
+   "text": "My best friend Lily is the heaviest."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -1.8,
+     -3,
+     0
+    ],
+    "lily": [
+     1.8,
+     -3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "walk",
+     "to": [
+      -1.8,
+      3
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "lily",
+     "do": "walk",
+     "to": [
+      1.8,
+      3
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "lily"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sizes": {
+    "jax": 0.85,
+    "lily": 1.15
+   },
+   "not_shown": {
+    "hand": "side by side every day"
+   },
+   "text": "She holds my hand every day."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -2.2,
+     0.5,
+     -10
+    ],
+    "lily": [
+     2.2,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w3",
+     "face": "terror"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w3",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "lily"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "sizes": {
+    "jax": 0.85,
+    "lily": 1.15
+   },
+   "sfx": [
+    [
+     "whoosh",
+     "w3",
+     1.0
+    ]
+   ],
+   "not_shown": {
+    "storm": "the sky goes dark, they lean into the wind"
+   },
+   "text": "Then the big storm came."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w2",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "kick": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "?!",
+     "over": "jax",
+     "show": "w8",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "sizes": {
+    "jax": 0.85
+   },
+   "not_shown": {
+    "hear": "hands on his ears",
+    "loud": "hands on his ears"
+   },
+   "text": "The wind got so loud, nobody could hear anything."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "fall_back",
+     "at": "w1"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "terror",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "sizes": {
+    "lily": 1.15
+   },
+   "text": "Lily slipped."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -2.0,
+     0.5,
+     -10
+    ],
+    "lily": [
+     2.0,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w3",
+     "face": "scream"
+    },
+    {
+     "who": "lily",
+     "do": "fly",
+     "h": 4,
+     "at": "w3",
+     "dur": 0.6
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "scream",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "lily"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "sizes": {
+    "jax": 0.85,
+    "lily": 1.15
+   },
+   "not_shown": {
+    "hand": "their hands come apart"
+   },
+   "text": "And her hand let go."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "fly",
+     "h": 12,
+     "at": "w0",
+     "dur": 3.0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "scream",
+     "at": "w0"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "flying": {
+    "lily": 4
+   },
+   "sizes": {
+    "lily": 1.15
+   },
+   "not_shown": {
+    "houses": "the rooftops below",
+    "smaller": "she shrinks into the sky"
+   },
+   "text": "She went up, flying over the houses, getting smaller."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "mia": [
+     -4,
+     0.5,
+     -10
+    ],
+    "teacher": [
+     0,
+     0.5,
+     0
+    ],
+    "dex": [
+     4,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sad",
+     "at": "w2"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "sad",
+     "at": "w2"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "sad",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "teacher",
+      "dex"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "GONE",
+     "over": "teacher",
+     "show": "w4",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "text": "Everyone said she was gone."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w1",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "not_shown": {
+    "wind": "the grown-ups give up",
+    "takes": "the grown-ups give up"
+   },
+   "text": "Everything the wind takes is gone."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "angry",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "whip": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "19 KG",
+     "over": "jax",
+     "show": "w3",
+     "color": "#93c5fd",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "sizes": {
+    "jax": 0.85
+   },
+   "text": "But I'm the lightest kid in town."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3",
+     "face": "angry"
+    },
+    {
+     "who": "jax",
+     "do": "fly",
+     "h": 3,
+     "at": "w4",
+     "dur": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": 0.7,
+     "height": "ground",
+     "az": 0,
+     "kick": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "sizes": {
+    "jax": 0.85
+   },
+   "sfx": [
+    [
+     "whoosh",
+     "w4",
+     1.0
+    ]
+   ],
+   "not_shown": {
+    "rope": "he opens his hands"
+   },
+   "text": "So I let go of the rope."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "fly",
+     "h": 14,
+     "at": "w0",
+     "dur": 2.0
+    },
+    {
+     "who": "jax",
+     "do": "walk",
+     "to": [
+      16,
+      20
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "scream",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "flying": {
+    "jax": 3
+   },
+   "sizes": {
+    "jax": 0.85
+   },
+   "not_shown": {
+    "wind": "he is blown away into the sky"
+   },
+   "text": "The wind took me too."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "jax": [
+     -2.6,
+     0.5,
+     -20
+    ],
+    "lily": [
+     2.6,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "lily"
+     ],
+     "size": 0.7,
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "flying": {
+    "jax": 14,
+    "lily": 14
+   },
+   "sizes": {
+    "jax": 0.85,
+    "lily": 1.15
+   },
+   "text": "Straight to her."
+  },
+  {
+   "set": "park",
+   "place": {
+    "jax": [
+     -2.6,
+     0.5,
+     -20
+    ],
+    "lily": [
+     2.6,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "land",
+     "at": "w1"
+    },
+    {
+     "who": "lily",
+     "do": "land",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "lily"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "flying": {
+    "jax": 6,
+    "lily": 6
+   },
+   "sizes": {
+    "jax": 0.85,
+    "lily": 1.15
+   },
+   "not_shown": {
+    "place": "a strange golden park"
+   },
+   "text": "We landed in a place nobody has ever seen."
+  },
+  {
+   "set": "park",
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": 0.7,
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w4",
+     "on": "prop:bike",
+     "size": 0.7,
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "sizes": {
+    "lily": 1.15
+   },
+   "props": [
+    {
+     "prop": "bike",
+     "pos": [
+      -3.4,
+      0.5
+     ],
+     "yaw": 20
+    },
+    {
+     "prop": "bike",
+     "pos": [
+      3.4,
+      1.5
+     ],
+     "yaw": -30
+    }
+   ],
+   "not_shown": {
+    "hat": "piles of lost things"
+   },
+   "text": "Every lost hat, every lost bike."
+  },
+  {
+   "set": "park",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "love",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": 0.7,
+     "height": "chest",
+     "az": -20,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "sizes": {
+    "jax": 0.85
+   },
+   "turkeys": [
+    {
+     "id": "dog",
+     "at": [
+      2.8,
+      -1.2,
+      -30
+     ],
+     "style": "dog",
+     "scale": 1.0
+    }
+   ],
+   "text": "Every lost dog."
+  },
+  {
+   "set": "park",
+   "place": {
+    "jax": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "lily": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w2",
+     "face": "smug"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w2",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "lily"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "sizes": {
+    "jax": 0.85,
+    "lily": 1.15
+   },
+   "text": "And we're not coming back."
+  },
+  {
+   "set": "park",
+   "place": {
+    "jax": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "lily": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "angry"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w6",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "lily"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "pull",
+     "amount": 0.6
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "look": "dusk",
+   "sizes": {
+    "jax": 0.85,
+    "lily": 1.15
+   },
+   "not_shown": {
+    "everyone": "they plan the rescue"
+   },
+   "text": "Not until we find a way to bring everyone else."
+  }
+ ],
+ "camera": "lively"
+}

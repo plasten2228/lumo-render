@@ -1,0 +1,1341 @@
+{
+ "cast": {
+  "remy": "remy",
+  "grandpa": "gary",
+  "grandma": "grandma",
+  "skye": "skye",
+  "ben": "ben",
+  "dad": "dad",
+  "mom": "mom",
+  "nora": "nora"
+ },
+ "beats": [
+  {
+   "set": "park",
+   "place": {
+    "skye": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "walk",
+     "to": [
+      0,
+      4
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "skye",
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true,
+     "drone": {
+      "dur": 2.0
+     }
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "FOG",
+     "over": "skye",
+     "show": "w5",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "look": "fog",
+   "text": "In this world, the fog comes every evening."
+  },
+  {
+   "set": "park",
+   "place": {
+    "skye": [
+     0,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "walk",
+     "to": [
+      0,
+      3
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "terror",
+     "at": "w4"
+    },
+    {
+     "who": "skye",
+     "do": "vanish",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "skye",
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "GONE",
+     "over": "skye",
+     "show": "w7",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "fog",
+   "sfx": [
+    [
+     "whoosh",
+     "w6",
+     0.8
+    ]
+   ],
+   "text": "Anyone who walks in it alone is never seen again."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w1",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NEVER ALONE",
+     "over": "ben",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "fog",
+   "text": "So nobody goes out alone."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "ben": [
+     -1.4,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "prop:mailbox"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "fog",
+   "props": [
+    {
+     "prop": "mailbox",
+     "pos": [
+      2.4,
+      1.0
+     ],
+     "yaw": -20
+    }
+   ],
+   "text": "Not even to the mailbox."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "ben": [
+     -2.2,
+     -3,
+     0
+    ],
+    "nora": [
+     2.2,
+     -3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "walk",
+     "to": [
+      -2.2,
+      3
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "nora",
+     "do": "walk",
+     "to": [
+      2.2,
+      3
+     ],
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "nora"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "x2",
+     "over": "nora",
+     "show": "w3",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "fog",
+   "text": "Kids walk in pairs."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dad": [
+     -4.4,
+     -3,
+     0
+    ],
+    "mom": [
+     0,
+     -3,
+     0
+    ],
+    "nora": [
+     4.4,
+     -3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "walk",
+     "to": [
+      -4.4,
+      3
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "mom",
+     "do": "walk",
+     "to": [
+      0,
+      3
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "nora",
+     "do": "walk",
+     "to": [
+      4.4,
+      3
+     ],
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "mom",
+      "nora"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "x3",
+     "over": "mom",
+     "show": "w3",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "fog",
+   "text": "Grown-ups walk in threes."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "grandpa": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandpa",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w1",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandpa",
+     "size": 0.7,
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "room",
+   "not_shown": {
+    "old": "grandpa indoors",
+    "home": "indoors"
+   },
+   "text": "Old people stay home."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "remy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "wave",
+     "at": "w0",
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "text": "I'm Remy."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "remy": [
+     -2.4,
+     0.5,
+     -15
+    ],
+    "grandpa": [
+     2.4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    },
+    {
+     "who": "grandpa",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w6",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "remy",
+      "grandpa"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "grandpa",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "ALONE",
+     "over": "grandpa",
+     "show": "w11",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "not_shown": {
+    "walks": "grandpa, the one who goes",
+    "fog": "evening falls"
+   },
+   "text": "And my grandpa is the only person who walks in the fog alone."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "grandpa": [
+     0,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandpa",
+     "do": "walk",
+     "to": [
+      0,
+      4
+     ],
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandpa",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "fog",
+   "not_shown": {
+    "out": "he walks off into the fog"
+   },
+   "text": "Every evening, he goes out."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "grandpa": [
+     0,
+     -5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandpa",
+     "do": "walk",
+     "to": [
+      0,
+      2
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "grandpa",
+     "do": "wave",
+     "at": "w4",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandpa",
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "fog",
+   "text": "Every night, he comes back."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "ben": [
+     -5.8,
+     0.5,
+     -10
+    ],
+    "mom": [
+     0,
+     0.5,
+     0
+    ],
+    "nora": [
+     5.8,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w1",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "mom",
+      "nora"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "over": "mom",
+     "show": "w2",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "text": "Nobody knows how."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "grandpa": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandpa",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w1",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandpa",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "room",
+   "text": "Grandpa won't say."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "remy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "terror",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "move": "push",
+     "amount": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "1:00 AM",
+     "over": "remy",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "hall_night",
+   "not_shown": {
+    "back": "his chair is empty",
+    "night": "late, dark house"
+   },
+   "text": "Then one night, he didn't come back."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "remy": [
+     0,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "walk",
+     "to": [
+      0,
+      4
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "angry",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "fog",
+   "not_shown": {
+    "out": "he walks into the fog"
+   },
+   "text": "So I went out after him."
+  },
+  {
+   "set": "park",
+   "place": {
+    "remy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w0",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": 0.7,
+     "height": "chest",
+     "az": 15,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "ALONE",
+     "over": "remy",
+     "show": "w0",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "fog",
+   "text": "Alone."
+  },
+  {
+   "set": "park",
+   "place": {
+    "remy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "fog",
+   "not_shown": {
+    "hands": "hands held out, lost in grey"
+   },
+   "text": "The fog was so thick I couldn't see my hands."
+  },
+  {
+   "set": "park",
+   "place": {
+    "remy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "terror",
+     "at": "w2"
+    },
+    {
+     "who": "remy",
+     "do": "turn",
+     "yaw": 30,
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "kick": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "remy...",
+     "over": "remy",
+     "show": "w4",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "look": "fog",
+   "sfx": [
+    [
+     "whoosh",
+     "w3",
+     0.5
+    ]
+   ],
+   "text": "I heard someone whisper my name."
+  },
+  {
+   "set": "park",
+   "place": {
+    "remy": [
+     -3.4,
+     0.5,
+     -15
+    ],
+    "grandpa": [
+     3.4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "grandpa",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "remy",
+      "grandpa"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "fog",
+   "text": "Then I found Grandpa."
+  },
+  {
+   "set": "park",
+   "place": {
+    "grandpa": [
+     -2.0,
+     0.5,
+     -10
+    ],
+    "grandma": [
+     2.0,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "grandpa",
+     "do": "face",
+     "face": "love",
+     "at": "w1"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "love",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandpa",
+      "grandma"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "fog",
+   "not_shown": {
+    "hands": "side by side, arm in arm"
+   },
+   "text": "He was holding hands with Grandma."
+  },
+  {
+   "set": "park",
+   "place": {
+    "grandma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "wave",
+     "at": "w2",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.4
+    },
+    {
+     "at": "w5",
+     "on": "grandma",
+     "size": 0.7,
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w9",
+     "on": "grandma",
+     "size": 1.0,
+     "height": "ground",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "30 YEARS",
+     "over": "grandma",
+     "show": "w8",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "fog",
+   "text": "My grandma, who was lost in the fog thirty years ago."
+  },
+  {
+   "set": "park",
+   "place": {
+    "grandpa": [
+     -2.0,
+     -4,
+     0
+    ],
+    "grandma": [
+     2.0,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandpa",
+     "do": "walk",
+     "to": [
+      -2.0,
+      2
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "grandma",
+     "do": "walk",
+     "to": [
+      2.0,
+      2
+     ],
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandpa",
+      "grandma"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "fog",
+   "text": "He was never walking alone."
+  },
+  {
+   "set": "park",
+   "place": {
+    "grandpa": [
+     -2.4,
+     -4,
+     0
+    ],
+    "grandma": [
+     1.6,
+     -4,
+     0
+    ],
+    "remy": [
+     5.6,
+     1,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "grandpa",
+     "do": "walk",
+     "to": [
+      -2.4,
+      1
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "grandma",
+     "do": "walk",
+     "to": [
+      1.6,
+      1
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "teary",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandpa",
+      "grandma",
+      "remy"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "fog",
+   "text": "He was walking with her."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "remy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w6",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "fog",
+   "not_shown": {
+    "home": "by his front door"
+   },
+   "text": "Now when the fog comes, I don't stay home."
+  },
+  {
+   "set": "park",
+   "place": {
+    "grandpa": [
+     -3.4,
+     -3,
+     0
+    ],
+    "remy": [
+     0,
+     -3,
+     0
+    ],
+    "grandma": [
+     3.4,
+     -3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "grandpa",
+     "do": "walk",
+     "to": [
+      -3.4,
+      3
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "remy",
+     "do": "walk",
+     "to": [
+      0,
+      3
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "grandma",
+     "do": "walk",
+     "to": [
+      3.4,
+      3
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandpa",
+      "remy",
+      "grandma"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "pull",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "fog",
+   "text": "I go out, and I walk with them."
+  }
+ ],
+ "camera": "lively"
+}

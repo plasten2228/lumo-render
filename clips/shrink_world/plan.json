@@ -1,0 +1,1514 @@
+{
+ "cast": {
+  "zoe": "zoe",
+  "theo": "theo",
+  "mayor": "mayor",
+  "tall": "gary",
+  "granny": "grandma",
+  "rosa": "rosa",
+  "dex": "dex"
+ },
+ "beats": [
+  {
+   "set": "school_front",
+   "place": {
+    "dex": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w1",
+     "face": "smug"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true,
+     "drone": {
+      "dur": 2.0
+     }
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "-1 INCH",
+     "over": "dex",
+     "show": "w6",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "dex": 0.75
+   },
+   "sfx": [
+    [
+     "ui_drop",
+     "w6",
+     0.8
+    ]
+   ],
+   "not_shown": {
+    "lie": "he fibs with a smug shrug"
+   },
+   "text": "In this world, every lie makes you shrink one inch."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "dex": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "cry",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "FOREVER",
+     "over": "dex",
+     "show": "w0",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "dex": 0.75
+   },
+   "text": "Forever."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "mayor": [
+     0,
+     -1,
+     0
+    ],
+    "rosa": [
+     3.4,
+     1,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w1",
+     "face": "smug"
+    },
+    {
+     "who": "rosa",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": 0.7,
+     "height": "ground",
+     "az": 0,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "MAYOR",
+     "over": "mayor",
+     "show": "w1",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "mayor": 0.22
+   },
+   "not_shown": {
+    "mouse": "he is tiny at her feet"
+   },
+   "text": "The mayor is as small as a mouse."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "mayor": [
+     0,
+     -1,
+     0
+    ],
+    "rosa": [
+     -3,
+     -4,
+     0
+    ],
+    "dex": [
+     3,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rosa",
+     "do": "walk",
+     "to": [
+      -3,
+      3
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "dex",
+     "do": "walk",
+     "to": [
+      3,
+      3
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mayor",
+      "rosa",
+      "dex"
+     ],
+     "size": 0.7,
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sizes": {
+    "mayor": 0.22,
+    "dex": 0.75
+   },
+   "text": "We step around him."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "tall": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tall",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w2",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tall",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "move": "pull",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "0 LIES",
+     "over": "tall",
+     "show": "w5",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "tall": 3.2
+   },
+   "not_shown": {
+    "lie": "the honest giant of a man"
+   },
+   "text": "The tallest man in town has never told a lie."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "tall": [
+     0,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tall",
+     "do": "wave",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tall",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sizes": {
+    "tall": 3.2
+   },
+   "not_shown": {
+    "clouds": "his head up in the sky"
+   },
+   "text": "His head is in the clouds."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "wave",
+     "at": "w0",
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "I'm Zoe."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w1",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": 0.7,
+     "height": "ground",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "100%",
+     "over": "zoe",
+     "show": "w2",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "text": "I'm normal size."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w0",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "99%",
+     "over": "zoe",
+     "show": "w0",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "text": "Mostly."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "zoe": [
+     -2.0,
+     0.5,
+     -15
+    ],
+    "theo": [
+     2.0,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "grin",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "zoe",
+      "theo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "-1 INCH",
+     "over": "theo",
+     "show": "w5",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "theo": 0.7
+   },
+   "text": "My big brother Theo is shrinking fast."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "zoe": [
+     -2.0,
+     0.5,
+     -15
+    ],
+    "theo": [
+     2.0,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "zoe",
+      "theo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "-1 INCH",
+     "over": "theo",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "theo": 0.55
+   },
+   "text": "Every day he's a little smaller."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "zoe": [
+     -2.0,
+     0.5,
+     -15
+    ],
+    "theo": [
+     2.0,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w1",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "zoe",
+      "theo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "WHY?",
+     "over": "zoe",
+     "show": "w3",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "theo": 0.55
+   },
+   "text": "I asked him why."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "theo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w2",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "I'M FINE",
+     "over": "theo",
+     "show": "w2",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "theo": 0.55
+   },
+   "text": "He said, \"I'm fine.\""
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "theo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": 0.7,
+     "height": "high",
+     "az": -15,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "-1 INCH",
+     "over": "theo",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "theo": 0.45
+   },
+   "sfx": [
+    [
+     "ui_drop",
+     "w3",
+     0.8
+    ]
+   ],
+   "text": "And he got smaller."
+  },
+  {
+   "set": "maze_exit",
+   "place": {
+    "theo": [
+     0,
+     -1,
+     0
+    ],
+    "zoe": [
+     -4,
+     -6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "walk",
+     "to": [
+      6,
+      3
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "zoe",
+     "do": "walk",
+     "to": [
+      1,
+      0
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "smug",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "theo",
+      "zoe"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "sizes": {
+    "theo": 0.45
+   },
+   "not_shown": {
+    "followed": "she sneaks behind him"
+   },
+   "text": "So I followed him."
+  },
+  {
+   "set": "maze_exit",
+   "place": {
+    "theo": [
+     11,
+     -6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "walk",
+     "to": [
+      14,
+      -3.0
+     ],
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "BAKERY",
+     "pos": [
+      14,
+      -2.5,
+      7
+     ],
+     "show": 0,
+     "color": "#facc15",
+     "size": 1.4
+    }
+   ],
+   "look": "dusk",
+   "sizes": {
+    "theo": 0.45
+   },
+   "text": "Every morning, he went to the bakery."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "theo": [
+     -1.6,
+     0.5,
+     -15
+    ],
+    "granny": [
+     1.6,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "bread",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "face": "happy"
+    },
+    {
+     "who": "granny",
+     "do": "face",
+     "face": "happy",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "theo",
+      "granny"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sizes": {
+    "theo": 0.45
+   },
+   "not_shown": {
+    "bakery": "he comes home with the loaf",
+    "door": "at her front step"
+   },
+   "text": "He came out with bread for the old lady next door."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "theo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "bread",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w1",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "I FOUND IT",
+     "over": "theo",
+     "show": "w0",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "theo": 0.45
+   },
+   "text": "\"I found it,\" he said."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "theo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "bread",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": 0.7,
+     "height": "high",
+     "az": 0,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "-1 INCH",
+     "over": "theo",
+     "show": "w0",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "theo": 0.35
+   },
+   "sfx": [
+    [
+     "ui_drop",
+     "w0",
+     0.9
+    ]
+   ],
+   "text": "Shrink."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "That's when I understood."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "think",
+     "at": "w2",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "lying": "she thinks it through",
+    "hurt": "she thinks it through"
+   },
+   "text": "He wasn't lying to hurt anyone."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "theo": [
+     -1.6,
+     0.5,
+     -15
+    ],
+    "granny": [
+     1.6,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "bread",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w5",
+     "face": "love"
+    },
+    {
+     "who": "granny",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w5",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "theo",
+      "granny"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sizes": {
+    "theo": 0.35
+   },
+   "not_shown": {
+    "lying": "he hands it over"
+   },
+   "text": "He was lying so she'd take the bread."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "zoe": [
+     -0.8,
+     0.5,
+     0
+    ],
+    "theo": [
+     1.4,
+     2.4,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "teary"
+    },
+    {
+     "who": "theo",
+     "do": "wave",
+     "at": "w5",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "zoe",
+      "theo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "THUMB",
+     "over": "theo",
+     "show": "w6",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "theo": 0.18
+   },
+   "not_shown": {
+    "thumb": "he is tiny at her feet"
+   },
+   "text": "Now Theo is as small as my thumb."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "zoe": [
+     -2.4,
+     0.5,
+     -15
+    ],
+    "granny": [
+     2.4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "teary"
+    },
+    {
+     "who": "granny",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "zoe",
+      "granny"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "TRUTH",
+     "over": "zoe",
+     "show": "w6",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "text": "So I told the old lady the truth."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "granny": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "granny",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w2",
+     "face": "cry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "granny",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "And she cried."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "granny": [
+     -1.0,
+     0.5,
+     -20
+    ],
+    "theo": [
+     1.0,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "granny",
+     "do": "hug",
+     "to": "theo",
+     "at": "w1"
+    },
+    {
+     "who": "granny",
+     "do": "face",
+     "face": "teary",
+     "at": "w0"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "love",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "granny",
+      "theo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sizes": {
+    "theo": 0.3
+   },
+   "text": "And she hugged him."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "zoe": [
+     -2.0,
+     0.5,
+     -15
+    ],
+    "theo": [
+     2.0,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "happy",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "zoe",
+      "theo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "+1 INCH",
+     "over": "theo",
+     "show": "w6",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "theo": 0.5
+   },
+   "text": "Every day since, Theo has grown back one inch."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "zoe": [
+     -3.4,
+     0.5,
+     -15
+    ],
+    "theo": [
+     0,
+     0.5,
+     0
+    ],
+    "granny": [
+     3.4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "granny",
+     "do": "hold",
+     "item": "bread",
+     "at": 0
+    },
+    {
+     "who": "granny",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w3",
+     "face": "love"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "zoe",
+      "theo",
+      "granny"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "pull",
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "THANK YOU",
+     "over": "granny",
+     "show": "w3",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "theo": 0.6
+   },
+   "text": "Because now she says thank you."
+  }
+ ],
+ "camera": "lively"
+}

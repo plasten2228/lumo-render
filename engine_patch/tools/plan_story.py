@@ -464,7 +464,7 @@ def build_beat(plan, i):
     for k, name in enumerate(sorted(who)):
         x, y, yaw = (b.get("place", {}).get(name) or [-3.5 * (len(who) - 1) / 2 + 3.5 * k, 0.0, 0.0])[:3]
         actors[name] = S.actor(name, avatar=cast.get(name, name), x=x, y=y, yaw=yaw)
-        actors[name].scale = float(plan.p.get("sizes", {}).get(name, 1.0))   # "sizes": {"kai": 0.8} = a smaller kid
+        actors[name].scale = float((b.get("sizes") or {}).get(name, plan.p.get("sizes", {}).get(name, 1.0)))   # beat "sizes" overrides   # "sizes": {"kai": 0.8} = a smaller kid
         pl = b.get("place", {}).get(name) or []
         if len(pl) > 3 and pl[3]:                      # 4th value: already sunk this deep (studs)
             actors[name].sink_start = pl[3]
@@ -856,7 +856,10 @@ def build_beat(plan, i):
     if b.get("shots"):
         for sh in b["shots"]:
             on = sh.get("on")
-            if isinstance(on, dict):                 # frame a spot (e.g. a turkey): invisible stand-in actor there
+            if isinstance(on, dict) and "box" in on:  # frame a big box (e.g. a scale-3.2 giant): {"x","y","box":[w,d,h]}
+                bw, bd, bh = on["box"]
+                subj = dict(pos=(on["x"], on["y"], 0.0), size=(bw, bd, bh), yaw=on.get("yaw", 0))
+            elif isinstance(on, dict):                 # frame a spot (e.g. a turkey): invisible stand-in actor there
                 px = S.actor("_spot%d" % len(S.actors), avatar="red", x=on["x"], y=on["y"], yaw=on.get("yaw", 0))
                 px.visible = [(0.0, False)]
                 px.extra = False
@@ -867,6 +870,8 @@ def build_beat(plan, i):
                           height="chest" if sh.get("height") == "ground" else sh.get("height", "chest"))
             else:
                 def _res(n):                          # "prop:<name>" frames a prop (pos + size) like an actor
+                    if isinstance(n, dict) and "box" in n:
+                        return dict(pos=(n["x"], n["y"], 0.0), size=tuple(n["box"]), yaw=n.get("yaw", 0))
                     if isinstance(n, str) and n.startswith("prop:"):
                         pn = n[5:].lower()
                         for pr in S.props:
