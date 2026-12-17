@@ -1,0 +1,1607 @@
+{
+ "cast": {
+  "remy": "remy",
+  "tess": "tess",
+  "g1": "principal",
+  "g2": "teacher",
+  "doc": "doctor",
+  "theo": "theo",
+  "dex": "dex",
+  "skye": "skye",
+  "jax": "jax",
+  "zoe": "zoe"
+ },
+ "beats": [
+  {
+   "set": "driveway",
+   "place": {
+    "g1": [
+     -3.6,
+     0.5,
+     -15
+    ],
+    "dex": [
+     0,
+     -6,
+     0
+    ],
+    "g2": [
+     3.6,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "run",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "g1",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w6",
+     "face": "angry"
+    },
+    {
+     "who": "g2",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w9",
+     "face": "angry"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "terror",
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "g1",
+      "dex",
+      "g2"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "push",
+     "amount": 0.4,
+     "still": true,
+     "drone": {
+      "dur": 2.0
+     }
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "signs": [
+    {
+     "text": "DAY  |  NIGHT",
+     "over": "dex",
+     "show": 0,
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "props": [
+    {
+     "prop": "finish_ribbon",
+     "name": "line",
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "dusk",
+   "contacts": [
+    [
+     "g2",
+     "dex",
+     "w9",
+     "end"
+    ]
+   ],
+   "not_shown": {
+    "half": "the town split into day and night",
+    "town": "the street"
+   },
+   "text": "In this world, half the town is always day, and half is always night."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "dex": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w0",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dex",
+      "prop:line"
+     ],
+     "size": 0.7,
+     "height": "ground",
+     "az": 20,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "DO NOT CROSS",
+     "over": "dex",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "props": [
+    {
+     "prop": "finish_ribbon",
+     "name": "line",
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "dusk",
+   "text": "And nobody crosses the line."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "skye": [
+     -4.4,
+     0.5,
+     -10
+    ],
+    "theo": [
+     4.4,
+     -3.0,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "smug",
+     "at": "w0"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "skye",
+      "theo",
+      "prop:line"
+     ],
+     "size": 0.7,
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "props": [
+    {
+     "prop": "finish_ribbon",
+     "name": "line",
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "dusk",
+   "text": "The line runs down the middle of the street."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "g1": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "g2": [
+     2.6,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "g1",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0",
+     "face": "evil"
+    },
+    {
+     "who": "g2",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "g1",
+      "g2"
+     ],
+     "size": 0.7,
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "GUARD",
+     "over": "g1",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    },
+    {
+     "text": "GUARD",
+     "over": "g2",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "text": "Step over it, and the guards take you."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "skye": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "jax": [
+     2.6,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "pose",
+     "pose": "wave",
+     "at": "w0",
+     "face": "grin"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w4",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "skye",
+      "jax"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "signs": [
+    {
+     "text": "STAR?",
+     "over": "jax",
+     "show": "w5",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "day",
+   "text": "Day kids have never seen a star."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "theo": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "dex": [
+     2.6,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "sad",
+     "at": "w0"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "theo",
+      "dex"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "SUN?",
+     "over": "dex",
+     "show": "w5",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "Night kids have never seen the sun."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "remy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "wave",
+     "at": "w0",
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "text": "I'm Remy."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "remy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": 0.7,
+     "height": "ground",
+     "az": -20
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "NIGHT SIDE",
+     "over": "remy",
+     "show": "w5",
+     "color": "#93c5fd",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "I was born on the night side."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "tess": [
+     -5.9,
+     -3.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "sleep",
+     "on": "bed",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": 0.7,
+     "height": "high",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "not_shown": {
+    "sick": "she lies in bed"
+   },
+   "text": "My little sister Tess is sick."
+  },
+  {
+   "set": "doctor_office",
+   "place": {
+    "doc": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "doc",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "doc",
+     "size": 1.0,
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "text": "The doctor says she needs one thing."
+  },
+  {
+   "set": "doctor_office",
+   "place": {
+    "doc": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "doc",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "doc",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "SUNLIGHT",
+     "over": "doc",
+     "show": 0,
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "Sunlight."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "remy": [
+     0,
+     -6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "walk",
+     "to": [
+      0,
+      -1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "angry",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "remy",
+      "prop:line"
+     ],
+     "size": 0.7,
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "finish_ribbon",
+     "name": "line",
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "night",
+   "text": "So I walked up to the line."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "g1": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "g1",
+     "do": "point",
+     "xy": [
+      0,
+      -8
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "g1",
+     "do": "face",
+     "face": "evil",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "g1",
+     "size": 1.0,
+     "height": "ground",
+     "az": 20,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "text": "The guard just pointed back."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "remy": [
+     -1.0,
+     -6,
+     0
+    ],
+    "tess": [
+     1.0,
+     -6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "run",
+     "to": [
+      -1.0,
+      0.5
+     ],
+     "at": "w4"
+    },
+    {
+     "who": "tess",
+     "do": "run",
+     "to": [
+      1.0,
+      0.5
+     ],
+     "at": "w4"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "angry",
+     "at": "w0"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "sleep",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "remy",
+      "tess"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "contacts": [
+    [
+     "remy",
+     "tess",
+     0,
+     "end"
+    ]
+   ],
+   "look": "night",
+   "not_shown": {
+    "picked": "he pulls her along by the hand"
+   },
+   "text": "That night, I picked her up, and I ran."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "remy": [
+     0,
+     -2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "walk",
+     "to": [
+      0,
+      -1.6
+     ],
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "remy",
+      "prop:line"
+     ],
+     "size": 0.7,
+     "height": "ground",
+     "az": 20,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "finish_ribbon",
+     "name": "line",
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "night",
+   "sfx": [
+    [
+     "ui_drop",
+     "w1",
+     0.6
+    ]
+   ],
+   "text": "One step."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "remy": [
+     0,
+     -1.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "walk",
+     "to": [
+      0,
+      0.2
+     ],
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "remy",
+      "prop:line"
+     ],
+     "size": 0.7,
+     "height": "ground",
+     "az": -20,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "finish_ribbon",
+     "name": "line",
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "dusk",
+   "sfx": [
+    [
+     "ui_drop",
+     "w0",
+     0.7
+    ]
+   ],
+   "text": "Two."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "remy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "look": "day",
+   "text": "Then the sun hit my face for the first time."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "remy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w0",
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": 1.0,
+     "height": "ground",
+     "az": -15,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "text": "It burned my eyes."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "g1": [
+     -2.6,
+     -7,
+     0
+    ],
+    "g2": [
+     2.6,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "g1",
+     "do": "run",
+     "to": [
+      -2.6,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "g2",
+     "do": "run",
+     "to": [
+      2.6,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "g1",
+     "do": "face",
+     "face": "furious",
+     "at": "w0"
+    },
+    {
+     "who": "g2",
+     "do": "face",
+     "face": "furious",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "g1",
+      "g2"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "text": "The guards ran at us."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "g1": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "g2": [
+     2.6,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "g1",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "g2",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "g1",
+      "g2"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "text": "And then, they stopped."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "tess": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": 1.0,
+     "height": "chest",
+     "az": 20,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "text": "Tess was laughing."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "tess": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "blushing",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "text": "Her cheeks were pink again."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "skye": [
+     -4.4,
+     -6,
+     0
+    ],
+    "jax": [
+     0,
+     -7,
+     0
+    ],
+    "zoe": [
+     4.4,
+     -6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "walk",
+     "to": [
+      -4.4,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "walk",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "walk",
+     "to": [
+      4.4,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "skye",
+      "jax",
+      "zoe"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "text": "The day kids came out to stare at us."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "think",
+     "at": "w3",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": 1.0,
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "WHAT'S A STAR?",
+     "over": "zoe",
+     "show": "w4",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "day",
+   "text": "One of them asked, \"What's a star?\""
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "remy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "sus",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "move": "push",
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "text": "That's when I realized."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "g1": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "g1",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "g1",
+      "prop:line"
+     ],
+     "size": 0.7,
+     "height": "ground",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "finish_ribbon",
+     "name": "line",
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "dusk",
+   "text": "The line was never keeping us out."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "skye": [
+     -4.4,
+     0.5,
+     -10
+    ],
+    "jax": [
+     0,
+     0.5,
+     0
+    ],
+    "zoe": [
+     4.4,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "skye",
+      "jax",
+      "zoe"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "text": "It was keeping them in."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "theo": [
+     -7.2,
+     0.5,
+     -10
+    ],
+    "remy": [
+     -2.4,
+     0.5,
+     -5
+    ],
+    "tess": [
+     2.4,
+     0.5,
+     5
+    ],
+    "zoe": [
+     7.2,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "face": "happy"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "face": "happy"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "face": "happy"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "theo",
+      "remy",
+      "tess",
+      "zoe"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "props": [
+    {
+     "prop": "finish_ribbon",
+     "name": "line",
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "dusk",
+   "text": "Now every evening, both sides stand on the line."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "remy": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "tess": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "point",
+     "at": "w6",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "remy",
+      "tess"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "pull",
+     "amount": 0.6
+    }
+   ],
+   "life": [
+    4,
+    2
+   ],
+   "props": [
+    {
+     "prop": "finish_ribbon",
+     "name": "line",
+     "pos": [
+      0,
+      -1.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "look": "dusk",
+   "text": "And for one minute, the whole town gets a sunset."
+  }
+ ],
+ "camera": "lively"
+}

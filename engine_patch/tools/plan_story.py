@@ -916,6 +916,19 @@ def build_beat(plan, i):
                 c = C.shot(S, t, subj, size=sh.get("size", "medium"), height=sh.get("height", "chest"),
                            az=base_az, move=sh.get("move", "push"), amount=sh.get("amount", 0.25),
                            follow=sh.get("follow", False), world_az=sh.get("world_az", False))
+            if sh.get("drone"):
+                # owner 2026-12-17 (his reference clip): the opening flies in like a drone: it starts high above and
+                # far back (the whole world in frame) and swoops down and in onto the subject, slowing as it lands.
+                dr = sh["drone"] if isinstance(sh["drone"], dict) else {}
+                _t0, _dur = t, float(dr.get("dur", 1.6))
+                _up, _back = float(dr.get("up", 55.0)), float(dr.get("back", 1.9))
+                _R = C.rig(c)
+
+                def _ease(tt, _t0=_t0, _dur=_dur):
+                    u = min(1.0, max(0.0, (tt - _t0) / _dur))
+                    return 1.0 - (1.0 - u) ** 3
+                _R.off(lambda tt, _up=_up, _e=_ease: dict(el=_up * (1.0 - _e(tt))))
+                _R.zoom(lambda tt, _b=_back, _e=_ease: -_b * (1.0 - _e(tt)), 1.0)
             if "kick" in sh:
                 C.kick(c, at(sh["kick"]))
             if "punch" in sh:
