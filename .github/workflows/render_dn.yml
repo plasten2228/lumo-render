@@ -47,6 +47,7 @@ jobs:
           cp cast/specs/lp_*.json /tmp/tse/avatars_classic/
           mkdir -p /tmp/tse/bounce/clips/day_night && cp clips/day_night/* /tmp/tse/bounce/clips/day_night/
           cp engine_patch/render/setlib/moon.* /tmp/tse/bounce/render/setlib/
+          cp engine_patch/render/sets.py /tmp/tse/bounce/render/
           python - <<'EOF'
           import json, os
           p = '/tmp/tse/settings.json'

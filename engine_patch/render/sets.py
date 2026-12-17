@@ -96,6 +96,14 @@ LOOKS["fog"] = dict(LOOKS["dusk"],   # evening fog (Fog World): thick pale haze 
     ambient=dict(color="#9aa3bd", strength=0.8),
     sky=[(0.0, "#c3c7d4"), (0.3, "#a3a9bd"), (1.0, "#5d6380")],
     clouds=[(0.5, "#b8bccb"), (0.75, "#d6d9e3")])
+LOOKS["hot"] = dict(LOOKS["day"],   # Sun World: blinding white-gold light, bleached sky, warm haze
+    exposure=0.0, sat=1.08, contrast=0.12, lift=(0.0, 0.0, 0.0),
+    bloom=0.5, bloom_threshold=0.85, bloom_size=0.6,
+    haze=dict(color="#ffd9a0", start=70.0, scale=200.0, max=0.4),
+    sun=dict(energy=4.6, elev=40.0, az=-30.0, color="#ffe3a8", angle=4.0),
+    ambient=dict(color="#ffd08a", strength=0.7),
+    sky=[(0.0, "#fff1cc"), (0.15, "#ffd98a"), (0.5, "#f0a957"), (1.0, "#c9703a")],
+    clouds=[(0.5, "#ffe9c2"), (0.75, "#fff7e6")])
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",

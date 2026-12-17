@@ -21,6 +21,7 @@ PROPS = {
     "air_tank":     dict(size=(0.45, 0.45, 0.95), hand=True),
     "flower":       dict(size=(0.6, 0.6, 1.35), hand=True),
     "bread":        dict(size=(1.0, 0.5, 0.45), hand=True),
+    "street_line":  dict(size=(16.0, 0.6, 0.06)),
     "remote":       dict(size=(0.4, 1.3, 0.18), hand=True),
     "cookie":       dict(size=(0.6, 0.6, 0.15), hand=True),
     "pizza_slice":  dict(size=(1.0, 1.4, 0.15), hand=True),

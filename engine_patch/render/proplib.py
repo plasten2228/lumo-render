@@ -761,3 +761,13 @@ def bread(k):
 
 
 BUILDERS.update(bread=bread)
+
+
+def street_line(k):
+    """The glowing line painted across the street (Day & Night World): flat, so nobody clips through it."""
+    k.box((16.0, 0.55, 0.05), (0, 0, 0.025), "#facc15", rough=0.4, bevel=0.0)
+    for x in range(-7, 8, 2):
+        k.box((0.9, 0.57, 0.06), (x, 0, 0.03), "#ef4444", rough=0.4, bevel=0.0)
+
+
+BUILDERS.update(street_line=street_line)
