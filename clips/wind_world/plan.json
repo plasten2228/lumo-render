@@ -1,11 +1,11 @@
 {
  "cast": {
   "jax": "jax",
-  "lily": "lily",
+  "lily": "ivy",
   "mia": "mia",
   "ben": "ben",
   "teacher": "teacher",
-  "dex": "dex"
+  "dex": "kai"
  },
  "beats": [
   {
