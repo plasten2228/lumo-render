@@ -1,0 +1,9 @@
+{
+  "use": "cloud world, living on clouds, sky, rain, falling, rich and poor clouds",
+  "look": "aerial",
+  "surface": "carpet",
+  "ambience": null,
+  "stage": [-16, -6, 16, 6],
+  "lanes": [[-16, -3.0, 16, -3.0], [-16, 3.5, 16, 3.5]],
+  "spots": [[-10, -4, 20], [10, -4.5, -20]]
+}

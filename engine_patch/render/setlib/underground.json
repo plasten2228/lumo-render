@@ -1,0 +1,9 @@
+{
+  "use": "underground world, cave town, tunnels, lamps instead of sky, digging",
+  "look": "night",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-20, -6, 20, 6],
+  "lanes": [[-50, -3.0, 50, -3.0], [-50, 3.5, 50, 3.5]],
+  "spots": [[-12, -4, 20], [12, -4.5, -20]]
+}

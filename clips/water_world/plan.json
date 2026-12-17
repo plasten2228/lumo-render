@@ -1,0 +1,1321 @@
+{
+ "cast": {
+  "nora": "kai",
+  "gpa": "gary",
+  "mia": "mia",
+  "theo": "ben",
+  "skye": "skye"
+ },
+ "beats": [
+  {
+   "set": "water_world",
+   "place": {
+    "mia": [
+     -2.6,
+     -7,
+     0
+    ],
+    "theo": [
+     2.6,
+     -8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "run",
+     "to": [
+      -2.6,
+      2
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "theo",
+     "do": "run",
+     "to": [
+      2.6,
+      1
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "theo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true,
+     "drone": {
+      "dur": 2.0
+     }
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NO LAND",
+     "over": "theo",
+     "show": "w4",
+     "color": "#60a5fa",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "land": "only sea to the horizon"
+   },
+   "text": "In this world, there's no land."
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w0",
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "move": "pull",
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "water": "sea all around"
+   },
+   "text": "Just water."
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "theo": [
+     0,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "happy"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w8",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "theo",
+     "size": 0.7,
+     "height": "chest",
+     "az": -25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "house": "houseboats behind him",
+    "tied": "ropes between the boats",
+    "boat": "houseboats behind him"
+   },
+   "text": "Every house is a boat, and every boat is tied to the next."
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "skye": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "skye",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w3",
+     "face": "terror"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "scream",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "skye",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "kick": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "SNAP",
+     "over": "skye",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "rope": "snap!",
+    "current": "she screams",
+    "breaks": "snap!"
+   },
+   "text": "If your rope breaks, the current takes you."
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "mia": [
+     -2.4,
+     0.5,
+     -10
+    ],
+    "theo": [
+     2.4,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sad",
+     "at": "w1"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "sad",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "theo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "GONE",
+     "over": "mia",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "text": "And nobody ever finds you."
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "wave",
+     "at": "w0",
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "I'm Nora."
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "wide",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "LAST",
+     "over": "nora",
+     "show": "w5",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "line": "the end of the row of boats"
+   },
+   "text": "Our boat is the last one on the line."
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "nora": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "gpa": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "happy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "gpa"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "LAND?",
+     "over": "gpa",
+     "show": "w5",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "land": "grandpa points to the horizon"
+   },
+   "text": "My grandpa says there's land somewhere."
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "mia": [
+     -2.4,
+     0.5,
+     -10
+    ],
+    "theo": [
+     2.4,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "facepalm",
+     "at": "w1",
+     "face": "smug"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w1",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "theo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Nobody believes him."
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "nora": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "gpa": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w2",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "gpa"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "kick": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     1.0
+    ]
+   ],
+   "not_shown": {
+    "storm": "black sky, wind"
+   },
+   "text": "Then the storm came."
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "gpa": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w2",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gpa",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "SNAP",
+     "over": "gpa",
+     "show": "w2",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "sfx": [
+    [
+     "punch_light",
+     "w2",
+     1.0
+    ]
+   ],
+   "not_shown": {
+    "rope": "snap!"
+   },
+   "text": "Our rope snapped."
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "nora": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "gpa": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "terror",
+     "at": "w0"
+    },
+    {
+     "who": "gpa",
+     "do": "face",
+     "face": "sad",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "gpa"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "move": "pull",
+     "amount": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "not_shown": {
+    "drifted": "the camera pulls far away"
+   },
+   "text": "We drifted away."
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w3",
+     "face": "cry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "nora",
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "move": "pull",
+     "amount": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "not_shown": {
+    "town": "the boats behind her",
+    "smaller": "pulling away",
+    "gone": "only sea"
+   },
+   "text": "The town got smaller and smaller, until it was gone."
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "sad",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": 0.7,
+     "height": "high",
+     "az": 20,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "DAY 3",
+     "over": "nora",
+     "show": "w0",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "text": "Three days."
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w0",
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "0 FOOD",
+     "over": "nora",
+     "show": "w0",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "text": "No food."
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "gpa": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w1",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gpa",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Grandpa didn't say a word."
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "nora": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "gpa": [
+     2.6,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "gpa",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "gpa"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "nora",
+     "size": 1.0,
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "DAY 4",
+     "over": "nora",
+     "show": "w2",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "bird",
+     "at": [
+      0.0,
+      -1.6,
+      -20
+     ],
+     "style": "pigeon",
+     "scale": 1.0,
+     "z": 0.6,
+     "show": "w5"
+    }
+   ],
+   "not_shown": {
+    "roof": "it lands on the boat rail",
+    "landed": "the bird pops onto the rail"
+   },
+   "text": "On the fourth day, a bird landed on our roof."
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "gpa": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "face",
+     "face": "happy",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gpa",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Grandpa smiled."
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "gpa": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gpa",
+     "size": 0.7,
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "LAND",
+     "over": "gpa",
+     "show": "w6",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "bird",
+     "at": [
+      3.8,
+      -1.0,
+      -20
+     ],
+     "style": "pigeon",
+     "scale": 1.0,
+     "z": 0.6
+    }
+   ],
+   "not_shown": {
+    "fly": "the bird beside him"
+   },
+   "text": "\"Birds don't fly far from land.\""
+  },
+  {
+   "set": "water_world",
+   "place": {
+    "nora": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "gpa": [
+     2.6,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "gpa"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "followed": "they point after the bird"
+   },
+   "text": "We followed it."
+  },
+  {
+   "set": "park",
+   "place": {
+    "nora": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "gpa": [
+     2.6,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "gpa",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "gpa"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "push",
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "text": "And there it was."
+  },
+  {
+   "set": "park",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "LAND!",
+     "over": "nora",
+     "show": "w0",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "look": "day",
+   "text": "Land."
+  },
+  {
+   "set": "park",
+   "place": {
+    "nora": [
+     -3.4,
+     0.5,
+     -15
+    ],
+    "gpa": [
+     3.4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w1",
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "gpa"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "pull",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "text": "Real, green land."
+  },
+  {
+   "set": "park",
+   "place": {
+    "nora": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "gpa": [
+     2.6,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w3",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "gpa"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "not_shown": {
+    "boat": "they haul in the rope",
+    "beach": "the green shore",
+    "tying": "they haul in the rope"
+   },
+   "text": "Now we're tying our boat to the beach."
+  },
+  {
+   "set": "park",
+   "place": {
+    "nora": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "gpa": [
+     2.6,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "wave",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "gpa",
+     "do": "wave",
+     "at": "w4",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "gpa"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "pull",
+     "amount": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "turkeys": [
+    {
+     "id": "bird",
+     "at": [
+      0.0,
+      -1.0,
+      -20
+     ],
+     "style": "pigeon",
+     "scale": 1.0,
+     "z": 3.0,
+     "z_keys": [
+      [
+       "w2",
+       3
+      ],
+      [
+       "w6",
+       14
+      ]
+     ],
+     "hover": 0.3
+    }
+   ],
+   "not_shown": {
+    "everybody": "they wave the bird off home"
+   },
+   "text": "And we're sending the bird back to bring everybody else."
+  }
+ ],
+ "camera": "lively"
+}

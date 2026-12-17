@@ -1,0 +1,70 @@
+name: Cloud World render (town-story-engine)
+on:
+  push:
+    branches: [main]
+    paths: [trigger_cloud.txt]
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'comma list of segment numbers to render (empty = all)'
+        default: ''
+      groups:
+        description: 'JSON list of runner numbers, one per runner (its length = number of runners)'
+        default: '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]'
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        group: ${{ fromJSON(inputs.groups || '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]') }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: system packages
+        run: |
+          sudo apt-get -qq update
+          sudo apt-get -qq install -y ffmpeg libegl1 libegl-mesa0 libgl1 libgl1-mesa-dri libgles2 libxi6 libxkbcommon0 libsm6 libxrender1 libxxf86vm1 libxfixes3 > /dev/null
+          pip -q install numpy scipy pillow opencv-python-headless soundfile
+      - name: blender
+        run: |
+          cd /tmp && for i in 1 2 3; do wget -q https://download.blender.org/release/Blender5.2/blender-5.2.6-linux-x64.tar.xz -O b.tar.xz && break; sleep 20; done; [ -s b.tar.xz ] \
+            || wget -q https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz -O b.tar.xz
+          mkdir -p /tmp/blender && tar xf b.tar.xz -C /tmp/blender --strip-components=1 && rm b.tar.xz
+          /tmp/blender/blender --version | head -1
+      - name: engine + our files + our cast
+        run: |
+          git clone -q --depth 1 https://github.com/CocajolaOffical/town-story-engine /tmp/tse
+          cp engine_patch/render/blender_render.py /tmp/tse/bounce/render/
+          cp engine_patch/render/proplib.py /tmp/tse/bounce/render/
+          cp engine_patch/core/propinfo.py /tmp/tse/bounce/core/
+          cp engine_patch/core/anim.py /tmp/tse/bounce/core/
+          cp engine_patch/camera/shots.py /tmp/tse/bounce/camera/
+          cp engine_patch/blender/rbx_import.py /tmp/tse/blender/
+          mkdir -p /tmp/tse/assets/textures/fabric && cp textures/fabric/*.jpg /tmp/tse/assets/textures/fabric/
+          cp engine_patch/tools/plan_story.py /tmp/tse/bounce/tools/
+          cp cast/specs/lp_*.json /tmp/tse/avatars_classic/
+          mkdir -p /tmp/tse/bounce/clips/cloud_world && cp clips/cloud_world/* /tmp/tse/bounce/clips/cloud_world/
+          cp engine_patch/render/setlib/*.py engine_patch/render/setlib/*.json /tmp/tse/bounce/render/setlib/
+          cp engine_patch/render/sets.py /tmp/tse/bounce/render/
+          python - <<'EOF'
+          import json, os
+          p = '/tmp/tse/settings.json'
+          s = json.load(open(p)) if os.path.exists(p) else {}
+          s.update(blender='/tmp/blender/blender', render_jobs=2)
+          json.dump(s, open(p, 'w'))
+          EOF
+          cd /tmp/tse && python $GITHUB_WORKSPACE/cast/our_outfits.py | tail -1 && python $GITHUB_WORKSPACE/cast/old_faces.py | tail -1 && GY=0.16 GZ=-0.48 GS=1.15 python $GITHUB_WORKSPACE/brand/make_hero.py | tail -1 && python $GITHUB_WORKSPACE/stories/lie_sinks_cast.py | tail -1 && python $GITHUB_WORKSPACE/cast/teen_faces.py
+      - name: render group ${{ matrix.group }}
+        env:
+          ONLY: ${{ inputs.only }}
+          CLIP: cloud_world
+          NGROUPS: ${{ strategy.job-total }}
+        run: python render_group.py /tmp/tse ${{ matrix.group }} $NGROUPS /tmp/out 2
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cloud-${{ github.run_id }}-${{ matrix.group }}
+          path: /tmp/out
+          retention-days: 3

@@ -1,0 +1,1416 @@
+{
+ "cast": {
+  "dex": "mia",
+  "mom": "mom",
+  "rich": "mayor",
+  "rosa": "rosa",
+  "kai": "kai",
+  "ivy": "ivy",
+  "milo": "milo"
+ },
+ "beats": [
+  {
+   "set": "sun_world",
+   "place": {
+    "kai": [
+     0,
+     -6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      0,
+      1
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "scream",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true,
+     "drone": {
+      "dur": 2.0
+     }
+    },
+    {
+     "at": "w10",
+     "on": "kai",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "punch": "w10"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "10 SEC",
+     "over": "kai",
+     "show": "w9",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "stand": "he cannot stop, he runs",
+    "close": "the giant sun fills the sky"
+   },
+   "text": "In this world, the sun is so close, you can't stand in it for more than ten seconds."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "rich": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rich",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w1",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "rich",
+     "size": 0.7,
+     "height": "ground",
+     "az": 20,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "SHADE > GOLD",
+     "over": "rich",
+     "show": "w5",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "shade": "under his big tree",
+    "gold": "the sign says it"
+   },
+   "text": "So shade is worth more than gold."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "rich": [
+     -28,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rich",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w2",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "rich",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "The rich live under big trees."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "rosa": [
+     -2.4,
+     0.5,
+     -10
+    ],
+    "milo": [
+     2.4,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "rosa",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w2",
+     "face": "pain"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w2",
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "rosa",
+      "milo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "HOT",
+     "over": "milo",
+     "show": "w4",
+     "color": "#f97316",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "poor": "sweating in the open sun"
+   },
+   "text": "The poor live in the sun."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "ivy": [
+     -2.4,
+     -8,
+     0
+    ],
+    "kai": [
+     2.4,
+     -11,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "run",
+     "to": [
+      -2.4,
+      3
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      2.4,
+      1
+     ],
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ivy",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "7",
+     "over": "ivy",
+     "show": "w6",
+     "color": "#ef4444",
+     "size": 1.0
+    }
+   ],
+   "not_shown": {
+    "shadow": "dashing for the next shade",
+    "counting": "the count on screen"
+   },
+   "text": "We run from shadow to shadow, counting to ten."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "dex": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "wave",
+     "at": "w0",
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "I'm Dex."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "dex": [
+     0,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "run",
+     "to": [
+      0,
+      3
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "grin",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "#1",
+     "over": "dex",
+     "show": "w2",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "text": "I'm the fastest runner in the sun."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "soda",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w3",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 0.7,
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "WATER",
+     "over": "mom",
+     "show": "w4",
+     "color": "#60a5fa",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "water": "she holds out a bottle",
+    "market": "stalls behind her"
+   },
+   "text": "My mom sells water at the market."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w2",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 0.7,
+     "height": "ground",
+     "az": 15,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "HOT",
+     "over": "mom",
+     "show": "w4",
+     "color": "#f97316",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "umbrella": "she shields her face",
+    "sun": "the giant sun behind"
+   },
+   "text": "She stands in the sun all day, under one small umbrella."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w6",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "whip": true,
+     "kick": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w4",
+     0.9
+    ]
+   ],
+   "not_shown": {
+    "umbrella": "it is gone",
+    "wind": "it is gone"
+   },
+   "text": "Then a gust of wind took the umbrella."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "fall_back",
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "pain",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "bodyfall",
+     "w2",
+     0.9
+    ]
+   ],
+   "not_shown": {
+    "street": "the market street"
+   },
+   "text": "Mom fell down in the middle of the street."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "fall_back",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "pain",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 0.7,
+     "height": "high",
+     "az": 0,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "over": "mom",
+     "show": "w0",
+     "color": "#facc15",
+     "size": 1.0
+    }
+   ],
+   "text": "One."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "fall_back",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "pain",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 0.7,
+     "height": "high",
+     "az": 30,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "2",
+     "over": "mom",
+     "show": "w0",
+     "color": "#facc15",
+     "size": 1.0
+    }
+   ],
+   "text": "Two."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "fall_back",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "sleep",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 1.0,
+     "height": "high",
+     "az": -20,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "3",
+     "over": "mom",
+     "show": "w0",
+     "color": "#facc15",
+     "size": 1.0
+    }
+   ],
+   "text": "Three."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "rich": [
+     -28,
+     -2,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "rich",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w1",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "rich",
+     "size": 0.7,
+     "height": "chest",
+     "az": 20,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "tree": "in the deep shade"
+   },
+   "text": "The rich man under his tree just watched."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "dex": [
+     0,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "run",
+     "to": [
+      0,
+      2
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "scream",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "I ran to her."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "mom": [
+     -1.8,
+     0.5,
+     -20
+    ],
+    "dex": [
+     1.8,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "fall_back",
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "dex"
+     ],
+     "size": 0.7,
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "4",
+     "over": "dex",
+     "show": "w0",
+     "color": "#facc15",
+     "size": 1.0
+    }
+   ],
+   "text": "Four."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "mom": [
+     -1.8,
+     0.5,
+     -20
+    ],
+    "dex": [
+     1.8,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "fall_back",
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "dex"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 25,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "5",
+     "over": "dex",
+     "show": "w0",
+     "color": "#facc15",
+     "size": 1.0
+    }
+   ],
+   "text": "Five."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "mom": [
+     -3.0,
+     0.5,
+     0
+    ],
+    "dex": [
+     2.6,
+     -0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "fall_back",
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "dex"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "shadow": "arms spread wide over her",
+    "stood": "he stands over her"
+   },
+   "text": "I stood over her and made a shadow."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "dex": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "6",
+     "over": "dex",
+     "show": "w0",
+     "color": "#ef4444",
+     "size": 1.0
+    }
+   ],
+   "text": "Six."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "dex": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "cry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "7",
+     "over": "dex",
+     "show": "w0",
+     "color": "#ef4444",
+     "size": 1.0
+    }
+   ],
+   "text": "Seven."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "dex": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": 0.7,
+     "height": "ground",
+     "az": 0,
+     "kick": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "HOT",
+     "over": "dex",
+     "show": "w3",
+     "color": "#f97316",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "back": "he screams, arms still up"
+   },
+   "text": "My back was burning."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ],
+    "dex": [
+     5.4,
+     -0.5,
+     15
+    ],
+    "rosa": [
+     -5.4,
+     -0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "fall_back",
+     "at": 0
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "rosa",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "rosa",
+      "mom",
+      "dex"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "shadow": "a neighbour shades them"
+   },
+   "text": "Then a shadow fell over both of us."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "dex": [
+     -2.4,
+     0.5,
+     -10
+    ],
+    "milo": [
+     2.4,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "teary"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dex",
+      "milo"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Then another one."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "rosa": [
+     -8.4,
+     0.5,
+     -15
+    ],
+    "ivy": [
+     -2.8,
+     0.5,
+     -5
+    ],
+    "dex": [
+     2.8,
+     0.5,
+     5
+    ],
+    "milo": [
+     8.4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "rosa",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "rosa",
+      "ivy",
+      "dex",
+      "milo"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "not_shown": {
+    "market": "everyone arms up together"
+   },
+   "text": "The whole market was standing with us."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "mom": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "dex": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "dex"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "text": "Mom says the sun is still the same."
+  },
+  {
+   "set": "sun_world",
+   "place": {
+    "rosa": [
+     -8.4,
+     0.5,
+     -15
+    ],
+    "mom": [
+     -2.8,
+     0.5,
+     -5
+    ],
+    "dex": [
+     2.8,
+     0.5,
+     5
+    ],
+    "milo": [
+     8.4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "rosa",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "rosa",
+      "mom",
+      "dex",
+      "milo"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "look": "dusk",
+   "not_shown": {
+    "alone": "together, arms raised"
+   },
+   "text": "But now, nobody stands in it alone."
+  }
+ ],
+ "camera": "lively"
+}

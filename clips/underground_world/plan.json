@@ -1,0 +1,1390 @@
+{
+ "cast": {
+  "tess": "rosa",
+  "guard": "principal",
+  "guard2": "teacher",
+  "dex": "ivy",
+  "nora": "skye",
+  "kids1": "kai",
+  "kids2": "mia"
+ },
+ "beats": [
+  {
+   "set": "underground",
+   "place": {
+    "dex": [
+     0,
+     -9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "run",
+     "to": [
+      0,
+      -1
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "UNDERGROUND",
+     "over": "dex",
+     "show": "w4",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "text": "In this world, we live underground."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "dex": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "nora": [
+     2.6,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w2",
+     "face": "sad"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w2",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dex",
+      "nora"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "100 YEARS",
+     "over": "nora",
+     "show": "w7",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "sky": "only rock above them"
+   },
+   "text": "Nobody has seen the sky in a hundred years."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "move": "pull",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "lamps": "the lamp grid above",
+    "ceiling": "the lamp grid above",
+    "sky": "the lamp grid above"
+   },
+   "text": "Our sky is a ceiling of lamps."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "dex": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w6",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": 0.7,
+     "height": "chest",
+     "az": 15,
+     "kick": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "DARK",
+     "over": "dex",
+     "show": "w7",
+     "color": "#94a3b8",
+     "size": 0.7
+    }
+   ],
+   "look": "hall_night",
+   "sfx": [
+    [
+     "punch_light",
+     "w3",
+     0.8
+    ]
+   ],
+   "not_shown": {
+    "lamp": "the light goes out",
+    "street": "his street",
+    "breaks": "the light goes out"
+   },
+   "text": "When a lamp breaks, that street goes dark forever."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "guard": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "guard",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w1",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "guard",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "The rule is simple."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "guard": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "guard",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "guard",
+     "size": 0.7,
+     "height": "ground",
+     "az": 0,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NEVER DIG UP",
+     "over": "guard",
+     "show": "w0",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "dig": "the rule on screen"
+   },
+   "text": "Never dig up."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "tess": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "wave",
+     "at": "w0",
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "I'm Tess."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "tess": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "scrub",
+     "at": "w1",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": 0.7,
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "shovel": "digging with her hands and tools"
+   },
+   "text": "I dig for a living."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "tess": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "scrub",
+     "at": "w0",
+     "face": "angry"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w2",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": 0.7,
+     "height": "chest",
+     "az": 20,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "DIGGER",
+     "over": "tess",
+     "show": "w1",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "tunnels": "the cave behind her",
+    "wells": "the cave behind her",
+    "rooms": "the cave behind her"
+   },
+   "text": "Tunnels, wells, rooms."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "tess": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "→",
+     "over": "tess",
+     "show": "w1",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "sideways": "she points sideways"
+   },
+   "text": "Always sideways."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "tess": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": 0.7,
+     "height": "high",
+     "az": 0,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "↓",
+     "over": "tess",
+     "show": "w1",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "down": "she points down"
+   },
+   "text": "Always down."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "tess": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "scrub",
+     "at": "w0",
+     "face": "angry"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "kick": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "CLANK",
+     "over": "tess",
+     "show": "w6",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "look": "hall_night",
+   "sfx": [
+    [
+     "punch_light",
+     "w6",
+     1.0
+    ]
+   ],
+   "not_shown": {
+    "shovel": "digging with her hands and tools",
+    "cold": "she freezes"
+   },
+   "text": "Then one day, my shovel hit something cold."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "tess": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "love",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "✦",
+     "over": "tess",
+     "show": "w3",
+     "color": "#60a5fa",
+     "size": 0.7,
+     "z": 7
+    }
+   ],
+   "look": "hall_night",
+   "not_shown": {
+    "light": "a blue spark above her"
+   },
+   "text": "And a tiny light came through."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "tess": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": 0.7,
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "YELLOW",
+     "over": "tess",
+     "show": "w2",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "lamps": "the yellow lamps above"
+   },
+   "text": "It wasn't yellow like our lamps."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "tess": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "love",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "BLUE",
+     "over": "tess",
+     "show": "w2",
+     "color": "#60a5fa",
+     "size": 0.7
+    }
+   ],
+   "look": "hall_night",
+   "text": "It was blue."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "guard": [
+     -3.6,
+     -1.0,
+     -15
+    ],
+    "tess": [
+     0,
+     0.5,
+     0
+    ],
+    "guard2": [
+     3.6,
+     -1.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "guard",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "guard2",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "scream",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "guard",
+      "tess",
+      "guard2"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true,
+     "kick": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "grabbed": "two guards close in on her"
+   },
+   "text": "The guards grabbed me."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "guard": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "guard",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "guard",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "KILLS",
+     "over": "guard",
+     "show": "w6",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "light": "he points up"
+   },
+   "text": "They said the light up there kills."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "tess": [
+     0,
+     -8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "walk",
+     "to": [
+      0,
+      1
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "angry",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "not_shown": {
+    "shovel": "digging with her hands and tools"
+   },
+   "text": "That night, I went back with my shovel."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "tess": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "angry"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "scrub",
+     "at": "w1",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": 0.7,
+     "height": "ground",
+     "az": 0,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "↑",
+     "over": "tess",
+     "show": "w1",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "look": "hall_night",
+   "not_shown": {
+    "dug": "she digs straight up"
+   },
+   "text": "I dug up."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "tess": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "fly",
+     "h": 6,
+     "at": "w0",
+     "dur": 0.8,
+     "bob": 0
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "scrub",
+     "at": "w0",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": 0.7,
+     "height": "chest",
+     "az": 15,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "10 FT",
+     "over": "tess",
+     "show": "w0",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "hall_night",
+   "text": "Ten feet."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "tess": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "fly",
+     "h": 14,
+     "at": "w0",
+     "dur": 0.6,
+     "bob": 0
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "scrub",
+     "at": "w0",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "wide",
+     "height": "chest",
+     "az": -15,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "20 FT",
+     "over": "tess",
+     "show": "w0",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "hall_night",
+   "flying": {
+    "tess": 6
+   },
+   "standing_on": {
+    "tess": 0
+   },
+   "text": "Twenty."
+  },
+  {
+   "set": "park",
+   "place": {
+    "tess": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "jump",
+     "at": "w2"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": 0.7,
+     "height": "ground",
+     "az": 0,
+     "kick": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "BOOM",
+     "over": "tess",
+     "show": "w3",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "look": "day",
+   "sfx": [
+    [
+     "bodyfall",
+     "w3",
+     1.0
+    ]
+   ],
+   "not_shown": {
+    "ground": "she bursts out into daylight",
+    "broke": "she bursts out into daylight"
+   },
+   "text": "Then the ground broke open."
+  },
+  {
+   "set": "park",
+   "place": {
+    "tess": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "face": "love",
+     "at": "w2"
+    },
+    {
+     "who": "tess",
+     "do": "sit",
+     "on": "floor",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "move": "pull",
+     "amount": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "not_shown": {
+    "knees": "she drops down",
+    "fell": "she drops down"
+   },
+   "text": "The sky was so big, I fell on my knees."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "tess": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "day",
+   "not_shown": {
+    "distance": "houses behind her"
+   },
+   "text": "And in the distance, there were houses."
+  },
+  {
+   "set": "park",
+   "place": {
+    "kids1": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "kids2": [
+     2.6,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "kids1",
+     "do": "jump",
+     "at": "w0"
+    },
+    {
+     "who": "kids2",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "kids1",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    },
+    {
+     "who": "kids2",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kids1",
+      "kids2"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "look": "day",
+   "text": "Kids playing."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "tess": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "move": "pull",
+     "amount": 0.6
+    }
+   ],
+   "life": [
+    4,
+    2
+   ],
+   "look": "day",
+   "not_shown": {
+    "town": "a sunny street full of life"
+   },
+   "text": "A whole town in the sun."
+  },
+  {
+   "set": "underground",
+   "place": {
+    "guard": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "guard",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "evil"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "guard",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "DANGER",
+     "over": "guard",
+     "show": "w5",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "sky": "the guard below"
+   },
+   "text": "They told us the sky was dangerous."
+  },
+  {
+   "set": "park",
+   "place": {
+    "tess": [
+     -2.8,
+     0.5,
+     -15
+    ],
+    "kids1": [
+     2.8,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "wave",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "kids1",
+     "do": "wave",
+     "at": "w4",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "tess",
+      "kids1"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "pull",
+     "amount": 0.6
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "look": "day",
+   "not_shown": {
+    "leave": "she stays in the sun"
+   },
+   "text": "They just didn't want us to leave."
+  }
+ ],
+ "camera": "lively"
+}

@@ -1,0 +1,9 @@
+{
+  "use": "volcano world, town on a volcano, lava, ash, glowing red house, the volcano picks",
+  "look": "dusk",
+  "surface": "concrete",
+  "ambience": null,
+  "stage": [-20, -6, 20, 6],
+  "lanes": [[-60, -3.0, 60, -3.0], [-60, 3.5, 60, 3.5]],
+  "spots": [[-12, -4, 20], [12, -4.5, -20]]
+}

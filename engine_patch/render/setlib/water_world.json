@@ -1,0 +1,9 @@
+{
+  "use": "water world, no land, sea, boats, houseboats, raft town, ocean, storm, drifting",
+  "look": "day",
+  "surface": "wood",
+  "ambience": null,
+  "stage": [-20, -6, 20, 6],
+  "lanes": [[-20, -3.0, 20, -3.0], [-20, 3.5, 20, 3.5]],
+  "spots": [[-12, -4, 20], [12, -4.5, -20]]
+}
