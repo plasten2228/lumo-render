@@ -697,3 +697,43 @@ def build(name, parent=None):
     if parent is not None:
         k.root.parent = parent
     return k.root
+
+
+# ------------------------------------------------------------------ Mars World / Ice World (Lumo 2026-12-17)
+
+def campfire(k):
+    """A house fire in the snow: stone ring, crossed logs, glowing flame cones (the light that keeps you alive)."""
+    for a in range(0, 360, 36):
+        k.sphere(0.32, (math.cos(math.radians(a)) * 1.1, math.sin(math.radians(a)) * 1.1, 0.2), "#6b7280", scale=(1, 1, 0.7), rough=0.9)
+    for a in (0, 60, 120):
+        k.cyl(0.16, 1.9, (0, 0, 0.3), "#6b3e1f", rot=(90, 0, a), sides=10, rough=0.9)
+    k.cyl(0.75, 1.6, (0, 0, 1.0), "#ff7a1a", r2=0.05, sides=12, emit=6.0, rough=0.8)
+    k.cyl(0.45, 1.2, (0.15, 0.1, 0.85), "#ffd23f", r2=0.03, sides=10, emit=9.0, rough=0.8)
+    k.sphere(0.4, (0, 0, 0.5), "#ffb347", emit=7.0)
+
+
+def campfire_out(k):
+    """The same fire gone out: black logs, grey ash, no light."""
+    for a in range(0, 360, 36):
+        k.sphere(0.32, (math.cos(math.radians(a)) * 1.1, math.sin(math.radians(a)) * 1.1, 0.2), "#6b7280", scale=(1, 1, 0.7), rough=0.9)
+    for a in (0, 60, 120):
+        k.cyl(0.16, 1.9, (0, 0, 0.3), "#1f1f1f", rot=(90, 0, a), sides=10, rough=0.95)
+    k.cyl(0.8, 0.12, (0, 0, 0.12), "#9ca3af", sides=16, rough=1.0, bevel=0.0)
+
+
+def air_tank(k):
+    """A little blue can of Earth air with a white cap and a green leaf label."""
+    k.cyl(0.22, 0.8, (0, 0, 0.4), "#2f7de1", sides=20, rough=0.3)
+    k.cyl(0.14, 0.14, (0, 0, 0.87), "#f8fafc", sides=16, rough=0.4)
+    k.box((0.24, 0.05, 0.22), (0, 0.21, 0.42), "#22c55e", rough=0.6, bevel=0.0)
+
+
+def ice_block(k):
+    """A tall pale-blue block of ice (a person who let their fire go out)."""
+    k.box((1.9, 1.5, 5.2), (0, 0, 2.6), "#bfe6ff", rough=0.08, bevel=0.15)
+    k.box((1.5, 1.1, 0.6), (0, 0, 5.1), "#e6f6ff", rough=0.1, bevel=0.1)
+    for z in (1.2, 2.6, 3.9):
+        k.box((1.92, 0.04, 0.06), (0, -0.74, z), "#ffffff", rough=0.1, bevel=0.0)
+
+
+BUILDERS.update(campfire=campfire, campfire_out=campfire_out, air_tank=air_tank, ice_block=ice_block)

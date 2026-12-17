@@ -18,6 +18,7 @@ PROPS = {
     "soda":         dict(size=(0.55, 0.55, 1.0), hand=True),
     "toothbrush":   dict(size=(0.18, 1.5, 0.2), hand=True),
     "ticket":       dict(size=(1.0, 0.04, 0.55), hand=True),
+    "air_tank":     dict(size=(0.45, 0.45, 0.95), hand=True),
     "remote":       dict(size=(0.4, 1.3, 0.18), hand=True),
     "cookie":       dict(size=(0.6, 0.6, 0.15), hand=True),
     "pizza_slice":  dict(size=(1.0, 1.4, 0.15), hand=True),
@@ -26,6 +27,9 @@ PROPS = {
     "camera":       dict(size=(1.0, 0.6, 0.65), hand=True),
     # table / floor props
     "lamp":         dict(size=(1.4, 1.4, 3.2)),
+    "campfire":     dict(size=(2.6, 2.6, 1.9)),
+    "campfire_out": dict(size=(2.6, 2.6, 0.5)),
+    "ice_block":    dict(size=(1.9, 1.5, 5.4)),
     "lamp_broken":  dict(size=(3.0, 2.4, 0.6)),
     "mud":          dict(size=(4.5, 3.5, 0.06)),
     "cookie_jar":   dict(size=(1.3, 1.3, 1.7)),

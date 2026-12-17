@@ -1,0 +1,1559 @@
+{
+ "cast": {
+  "nora": "nora",
+  "gma": "grandma",
+  "gary": "gary",
+  "rain": "dad_rain",
+  "ben": "ben",
+  "kai": "kai",
+  "lily": "lily"
+ },
+ "beats": [
+  {
+   "set": "ice_world",
+   "place": {
+    "gary": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "gary",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w4",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gary",
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "push",
+     "amount": 0.4,
+     "still": true,
+     "drone": {
+      "dur": 2.0
+     }
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "FOREVER WINTER",
+     "over": "gary",
+     "show": "w2",
+     "color": "#93c5fd",
+     "size": 0.7
+    }
+   ],
+   "props": [
+    {
+     "prop": "campfire_out",
+     "name": "fire",
+     "pos": [
+      3.2,
+      -1.0,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w4",
+     0.7
+    ]
+   ],
+   "text": "In this world, winter never ends."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "gary": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w0",
+     "face": "terror"
+    },
+    {
+     "who": "gary",
+     "do": "hide",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gary",
+      "prop:fire"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 20,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "FIRE OUT",
+     "over": "gary",
+     "show": "w2",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "props": [
+    {
+     "prop": "campfire_out",
+     "name": "fire",
+     "pos": [
+      3.2,
+      -1.0,
+      0
+     ]
+    }
+   ],
+   "look": "night",
+   "sfx": [
+    [
+     "ui_drop",
+     "w5",
+     0.8
+    ]
+   ],
+   "text": "If your fire goes out, you freeze."
+  },
+  {
+   "set": "ice_world",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:frozen",
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "FOREVER",
+     "pos": [
+      -3.4,
+      -1.5,
+      6.5
+     ],
+     "show": 0,
+     "color": "#ef4444",
+     "size": 1.0
+    }
+   ],
+   "props": [
+    {
+     "prop": "ice_block",
+     "name": "frozen",
+     "pos": [
+      -3.4,
+      -1.5,
+      0
+     ],
+     "yaw": 10
+    },
+    {
+     "prop": "ice_block",
+     "name": "people",
+     "pos": [
+      3.4,
+      -2.5,
+      0
+     ],
+     "yaw": -15
+    }
+   ],
+   "look": "night",
+   "not_shown": {
+    "forever": "the man is a block of ice"
+   },
+   "text": "Forever."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "rain": [
+     -2.2,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "rain",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "rain",
+      "prop:fire"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "props": [
+    {
+     "prop": "campfire",
+     "name": "fire",
+     "pos": [
+      3.2,
+      -1.0,
+      0
+     ]
+    }
+   ],
+   "not_shown": {
+    "house": "the cabin behind him"
+   },
+   "text": "Every house has one fire."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "rain": [
+     -2.2,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "rain",
+     "do": "hold",
+     "item": "map_paper",
+     "at": 0
+    },
+    {
+     "who": "rain",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "rain",
+      "prop:fire"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "EVERY HOUR",
+     "over": "rain",
+     "show": "w2",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "props": [
+    {
+     "prop": "campfire",
+     "name": "fire",
+     "pos": [
+      3.2,
+      -1.0,
+      0
+     ]
+    }
+   ],
+   "look": "night",
+   "not_shown": {
+    "feed": "he feeds paper to the fire"
+   },
+   "text": "You feed it every hour, even at night."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "point",
+     "at": "w5",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": 1.0,
+     "height": "chest",
+     "az": -20,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "text": "The people who forgot are still out there."
+  },
+  {
+   "set": "ice_world",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:frozen",
+      "prop:people"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "orbit"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "ice_block",
+     "name": "frozen",
+     "pos": [
+      -3.4,
+      -1.5,
+      0
+     ],
+     "yaw": 10
+    },
+    {
+     "prop": "ice_block",
+     "name": "people",
+     "pos": [
+      3.4,
+      -2.5,
+      0
+     ],
+     "yaw": -15
+    }
+   ],
+   "look": "night",
+   "text": "Frozen in the snow."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "wave",
+     "at": "w0",
+     "face": "neutral"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "I'm Nora."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "nora": [
+     -2.2,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "hold",
+     "item": "map_paper",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w5",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "prop:fire"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "campfire",
+     "name": "fire",
+     "pos": [
+      3.2,
+      -1.0,
+      0
+     ]
+    }
+   ],
+   "look": "night",
+   "text": "My job is to keep our fire alive at night."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "gma": [
+     -2.4,
+     0.5,
+     -15
+    ],
+    "nora": [
+     2.4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w6",
+     "face": "happy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "love",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gma",
+      "nora"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "SUMMER",
+     "over": "gma",
+     "show": "w8",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "props": [
+    {
+     "prop": "campfire",
+     "name": "fire",
+     "pos": [
+      0,
+      -2.6,
+      0
+     ]
+    }
+   ],
+   "text": "My grandma tells me stories about something called summer."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "sleep",
+     "at": "w3"
+    },
+    {
+     "who": "nora",
+     "do": "nod",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "not_shown": {
+    "fell": "she dozes off"
+   },
+   "text": "Last night, I fell asleep."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "nora": [
+     -2.2,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w6",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "prop:fire"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "whip": true,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "campfire_out",
+     "name": "fire",
+     "pos": [
+      3.2,
+      -1.0,
+      0
+     ]
+    }
+   ],
+   "look": "night",
+   "sfx": [
+    [
+     "ui_drop",
+     "w6",
+     0.8
+    ]
+   ],
+   "text": "When I woke up, our fire was out."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "gma": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "fall_back",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "sleep",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gma",
+     "size": 0.7,
+     "height": "high",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "FREEZING",
+     "over": "gma",
+     "show": "w2",
+     "color": "#93c5fd",
+     "size": 0.7,
+     "z": 2.0
+    }
+   ],
+   "look": "night",
+   "text": "And Grandma wasn't moving."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "nora": [
+     -6,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "run",
+     "to": [
+      6,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "scream",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "wide",
+     "height": "chest",
+     "az": 30,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "not_shown": {
+    "house": "the cabins behind her"
+   },
+   "text": "I ran to every house."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w0",
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": 1.0,
+     "height": "ground",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "sfx": [
+    [
+     "door_close",
+     "w1",
+     0.8
+    ]
+   ],
+   "text": "Nobody opened."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "gary": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "rain": [
+     2.6,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0",
+     "face": "angry"
+    },
+    {
+     "who": "rain",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gary",
+      "rain"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "1 FIRE = 1 HOUSE",
+     "over": "rain",
+     "show": "w1",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "not_shown": {
+    "house": "the cabins behind them"
+   },
+   "text": "\"One fire per house,\" they said."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": 1.0,
+     "height": "chest",
+     "az": 20,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "COLD",
+     "over": "nora",
+     "show": "w3",
+     "color": "#93c5fd",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "text": "My fingers turned blue."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "fall",
+     "at": "w1",
+     "face": "pain"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "wide",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "sfx": [
+    [
+     "bodyfall",
+     "w1",
+     0.7
+    ]
+   ],
+   "text": "Then my feet."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "get_up",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "sus",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "text": "Then I remembered Grandma's story."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "gma": [
+     -2.2,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gma",
+      "prop:fire"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "campfire",
+     "name": "fire",
+     "pos": [
+      3.2,
+      -1.0,
+      0
+     ]
+    }
+   ],
+   "look": "dusk",
+   "not_shown": {
+    "share": "grandma tells the story by the fire"
+   },
+   "text": "\"Fire never gets smaller when you share it.\""
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": 0.7,
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "whip": true,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "SHARE THE FIRE!",
+     "over": "nora",
+     "show": "w6",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "night",
+   "not_shown": {
+    "street": "the village path"
+   },
+   "text": "So I stood in the street and shouted it."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "ben": [
+     0,
+     -6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "walk",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": 0.7,
+     "height": "chest",
+     "az": 15,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "sfx": [
+    [
+     "door_open",
+     "w0",
+     0.9
+    ]
+   ],
+   "not_shown": {
+    "door": "a neighbour steps out of his cabin"
+   },
+   "text": "One door opened."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "lily": [
+     0,
+     -6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "walk",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": 0.7,
+     "height": "chest",
+     "az": -15,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "sfx": [
+    [
+     "door_open",
+     "w0",
+     0.9
+    ]
+   ],
+   "text": "Then another."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "gary": [
+     -5.0,
+     0.5,
+     -10
+    ],
+    "rain": [
+     0,
+     0.5,
+     0
+    ],
+    "ben": [
+     5.0,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "pose",
+     "pose": "carry",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "rain",
+     "do": "pose",
+     "pose": "carry",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": "carry",
+     "at": "w2",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gary",
+      "rain",
+      "ben",
+      "prop:fires"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "campfire",
+     "name": "fires",
+     "pos": [
+      -2.6,
+      -2.4,
+      0
+     ]
+    },
+    {
+     "prop": "campfire",
+     "name": "fire",
+     "pos": [
+      2.6,
+      -2.4,
+      0
+     ]
+    }
+   ],
+   "look": "night",
+   "not_shown": {
+    "carried": "they bring their fires out"
+   },
+   "text": "They carried their fires out, one by one."
+  },
+  {
+   "set": "ice_world",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "prop:fires",
+      "prop:giant",
+      "prop:fire",
+      "prop:fires2"
+     ],
+     "size": 0.7,
+     "height": "high",
+     "az": 0,
+     "world_az": true,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "campfire",
+     "name": "fires",
+     "pos": [
+      -1.6,
+      -1.6,
+      0
+     ]
+    },
+    {
+     "prop": "campfire",
+     "name": "giant",
+     "pos": [
+      1.6,
+      -1.6,
+      0
+     ]
+    },
+    {
+     "prop": "campfire",
+     "name": "fire",
+     "pos": [
+      0,
+      -3.2,
+      0
+     ]
+    },
+    {
+     "prop": "campfire",
+     "name": "fires2",
+     "pos": [
+      0,
+      0.0,
+      0
+     ]
+    }
+   ],
+   "look": "dusk",
+   "text": "Together, the fires turned into one giant fire."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "nora": [
+     -3.6,
+     0.5,
+     -15
+    ],
+    "lily": [
+     3.6,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "lily"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "campfire",
+     "name": "fires",
+     "pos": [
+      -1.6,
+      -1.6,
+      0
+     ]
+    },
+    {
+     "prop": "campfire",
+     "name": "giant",
+     "pos": [
+      1.6,
+      -1.6,
+      0
+     ]
+    },
+    {
+     "prop": "campfire",
+     "name": "fire",
+     "pos": [
+      0,
+      -3.2,
+      0
+     ]
+    },
+    {
+     "prop": "campfire",
+     "name": "fires2",
+     "pos": [
+      0,
+      0.0,
+      0
+     ]
+    }
+   ],
+   "look": "dusk",
+   "not_shown": {
+    "snow": "warm golden light, the snow melting"
+   },
+   "text": "The snow started to melt."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "gma": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "nora": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "get_up",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "happy",
+     "at": "w2"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gma",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "dusk",
+   "text": "Grandma opened her eyes."
+  },
+  {
+   "set": "ice_world",
+   "place": {
+    "gma": [
+     -2.2,
+     0.5,
+     -15
+    ],
+    "nora": [
+     2.2,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "love",
+     "at": "w1"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "tada",
+     "at": "w6",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gma",
+      "nora"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "pull",
+     "amount": 0.6
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "signs": [
+    {
+     "text": "SUMMER",
+     "over": "gma",
+     "show": "w5",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "day",
+   "text": "She smiled and said, \"Nora, this is summer.\""
+  }
+ ],
+ "camera": "lively"
+}
