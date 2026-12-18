@@ -1,0 +1,9 @@
+{
+  "use": "the upstairs hallway of the family home: doors to the kid's room, the bathroom and the parents' room, family photos, waiting outside the bathroom, sneaking down the hall",
+  "look": "room",
+  "surface": "wood",
+  "ambience": null,
+  "stage": [-10, -3, 10, 4],
+  "lanes": [],
+  "spots": []
+}

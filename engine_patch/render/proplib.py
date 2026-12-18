@@ -778,3 +778,71 @@ def street_line(k):
 
 
 BUILDERS.update(street_line=street_line)
+
+
+# ------------------------------------------------------------------ real food (Blox Toons food memes, 2026-12-18)
+# Poly Haven CC0 scanned food (assets/models/<id>), imported and parented to the prop root, metres x scale.
+import os as _os
+_MODELS = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))), "assets", "models")
+
+
+def _model(k, mid, scale, loc=(0, 0, 0), rot=(0, 0, 0), only=None, center=True):
+    before = set(bpy.data.objects)
+    bpy.ops.import_scene.gltf(filepath=_os.path.join(_MODELS, mid, mid + "_1k.gltf"))
+    new = [o for o in bpy.data.objects if o not in before]
+    keep = [o for o in new if o.type == "MESH" and (only is None or o.name.startswith(only))]
+    drop = [o.name for o in new if o not in keep and o.type == "MESH"]
+    empties = [o.name for o in new if o.type != "MESH"]
+    for nm in drop:
+        bpy.data.objects.remove(bpy.data.objects[nm], do_unlink=True)
+    import mathutils
+    pts = [o.matrix_world @ mathutils.Vector(c) for o in keep for c in o.bound_box]
+    cx = (min(p.x for p in pts) + max(p.x for p in pts)) / 2 if center else 0.0
+    cy = (min(p.y for p in pts) + max(p.y for p in pts)) / 2 if center else 0.0
+    z0 = min(p.z for p in pts)
+    piv = bpy.data.objects.new("pv_" + mid, None)
+    bpy.context.scene.collection.objects.link(piv)
+    for o in keep:
+        mw = o.matrix_world.copy()
+        o.parent = piv
+        o.matrix_world = mathutils.Matrix.Translation((-cx, -cy, -z0)) @ mw
+    for nm in empties:
+        o = bpy.data.objects.get(nm)
+        if o is not None and not o.children:
+            bpy.data.objects.remove(o, do_unlink=True)
+    piv.scale = (scale,) * 3
+    piv.rotation_euler = tuple(math.radians(a) for a in rot)
+    piv.location = loc
+    piv.parent = k.root
+    return piv
+
+
+def burger(k):
+    """A big juicy burger: toasted bottom bun, beef patty, melted cheese, lettuce, tomato, scanned sesame top bun."""
+    k.cyl(0.55, 0.18, (0, 0, 0.09), "#d08b45", sides=28, rough=0.7, bevel=0.06)                  # bottom bun
+    k.cyl(0.58, 0.07, (0, 0, 0.21), "#4f8f2f", sides=14, rough=0.8, bevel=0.03)                  # lettuce
+    k.cyl(0.56, 0.2, (0, 0, 0.34), "#4a2a1a", sides=28, rough=0.85, bevel=0.06)                  # patty
+    k.box((1.02, 1.02, 0.05), (0, 0, 0.46), "#f2b318", rot=(0, 0, 45), rough=0.35, bevel=0.02)   # cheese
+    k.cyl(0.48, 0.07, (0, 0, 0.52), "#c8322a", sides=20, rough=0.4, bevel=0.02)                  # tomato
+    _model(k, "hamburger_buns", 10.5, loc=(0, 0, 0.55), only="hamburger_buns_02")                  # top bun
+
+
+def lemon(k):
+    _model(k, "lemon", 10.0, rot=(90, 0, 0))
+
+
+def croissant(k):
+    _model(k, "croissant", 7.0)
+
+
+def apple(k):
+    _model(k, "food_apple_01", 8.5)
+
+
+def cake(k):
+    """A whole strawberry chocolate cake on the table (not held)."""
+    _model(k, "strawberry_chocolate_cake", 11.0)
+
+
+for _n in ("burger", "lemon", "croissant", "apple", "cake"):
+    BUILDERS[_n] = globals()[_n]

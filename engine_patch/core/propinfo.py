@@ -25,6 +25,11 @@ PROPS = {
     "remote":       dict(size=(0.4, 1.3, 0.18), hand=True),
     "cookie":       dict(size=(0.6, 0.6, 0.15), hand=True),
     "pizza_slice":  dict(size=(1.0, 1.4, 0.15), hand=True),
+    "burger":       dict(size=(1.15, 1.15, 0.95), hand=True),   # real food (Poly Haven scans), 2026-12-18
+    "lemon":        dict(size=(0.7, 1.0, 0.7), hand=True),
+    "croissant":    dict(size=(1.4, 0.6, 0.45), hand=True),
+    "apple":        dict(size=(0.85, 0.85, 0.8), hand=True),
+    "cake":         dict(size=(2.6, 2.6, 0.9)),
     "homework":     dict(size=(1.3, 1.7, 0.12), hand=True),
     "phone":        dict(size=(0.55, 0.12, 0.95), hand=True),          # built in blender_render._hand_item
     "camera":       dict(size=(1.0, 0.6, 0.65), hand=True),
@@ -93,6 +98,8 @@ SURFACES = {
     "fam_home": {"dining_table": (-10.0, -8.4, 10.0, -3.6, 3.05)},
     "bedroom": {"desk": (8.7, -0.5, 11.6, 5.3, 3.15), "bed": (-10.4, -8.2, -4.4, 1.8, 2.5)},
     "fam_bedroom": {"desk": (8.7, -0.5, 11.6, 5.3, 3.15), "bed": (-10.4, -8.2, -4.4, 1.8, 2.5)},
+    "fam_bathroom": {"sink": (4.0, -7.4, 9.2, -5.6, 3.1)},
+    "fam_studio": {"table": (-4.2, -0.9, 4.2, 1.3, 3.12)},
     "cafeteria": {"caf_table_l": (-26.0, 3.8, -17.0, 6.2, 3.1), "caf_table_r": (17.0, 3.8, 26.0, 6.2, 3.1)},
     "map_room": {"desk": (-4.0, -4.4, 4.0, -1.6, 3.1)},
 }
@@ -106,6 +113,7 @@ SEATS = {
     "school_front": {"bench": (30.0, 3.9, 0.0, 1.6)},
     "bedroom": {"bed": (-5.9, -3.0, -90.0, 2.5)},
     "fam_bedroom": {"bed": (-7.4, -4.4, 0.0, 2.5)},   # lies along the bed, head on the pillows (y -7)
+    "fam_bathroom": {"toilet": (0.8, -5.8, 0.0, 1.45), "tub": (-6.0, -5.6, 0.0, 1.2)},   # sit on the toilet / sit in the bubbly tub
     "map_room": {"chair": (0.0, -6.4, 0.0, 1.6)},
 }
 SWING_SEATS = ((-2.2, 0.0), (2.2, 0.0))       # seat offsets inside a swing_set prop; seat top 1.66

@@ -1,0 +1,545 @@
+{
+ "cast": {
+  "me": "fam_kid",
+  "sis": "fam_sis",
+  "dad": "fam_dad",
+  "mom": "fam_mom",
+  "gpa": "fam_grandpa",
+  "gma": "fam_grandma"
+ },
+ "camera": "lively",
+ "beats": [
+  {
+   "set": "fam_studio",
+   "place": {
+    "me": [
+     0,
+     -2.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w0",
+     "turn": 30
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w1",
+     "turn": -30
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w2",
+     "turn": 30
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w3",
+     "turn": -30
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": "w0"
+    },
+    {
+     "who": "me",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -2.6,
+      0.2
+     ]
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "grin",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "jump",
+     "at": "w0",
+     "dx": 0.0,
+     "dy": 0.0,
+     "height": 3.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.826,
+     "height": "chest",
+     "az": 0,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "burger",
+     "on": "table",
+     "x": 2.6
+    },
+    {
+     "prop": "lemon",
+     "on": "table",
+     "x": -2.6
+    }
+   ],
+   "sfx": [
+    [
+     "ui_toggle",
+     "w0",
+     0.8
+    ],
+    [
+     "ui_toggle",
+     "w1",
+     0.8
+    ],
+    [
+     "ui_toggle",
+     "w2",
+     0.8
+    ],
+    [
+     "ui_confirm",
+     "w3",
+     1.0
+    ]
+   ],
+   "text": "b0w0 b0w1 b0w2 b0w3 b0w4 b0w5."
+  },
+  {
+   "set": "fam_studio",
+   "place": {
+    "me": [
+     0,
+     -2.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "eat",
+     "item": "lemon",
+     "at": "w0",
+     "until": "w2"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "pain",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w2",
+     "face": "scream"
+    },
+    {
+     "who": "me",
+     "do": "jump",
+     "at": "w2",
+     "dx": 0.0,
+     "dy": 0.0,
+     "height": 2.2
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "burger",
+     "on": "table",
+     "x": 2.6
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft_light",
+     "w1",
+     0.9
+    ],
+    [
+     "ui_error",
+     "w2",
+     1.2
+    ],
+    [
+     "ui_glitch",
+     "w3",
+     1.0
+    ]
+   ],
+   "text": "b1w0 b1w1 b1w2 b1w3 b1w4 b1w5."
+  },
+  {
+   "set": "fam_studio",
+   "place": {
+    "me": [
+     0,
+     -2.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w0",
+     "turn": 30
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w1",
+     "turn": -30
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w2",
+     "turn": 30
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w3",
+     "turn": 30
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": "w0"
+    },
+    {
+     "who": "me",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      2.6,
+      0.2
+     ]
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "grin",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.826,
+     "height": "chest",
+     "az": 0,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cake",
+     "on": "table",
+     "x": 2.6
+    },
+    {
+     "prop": "apple",
+     "on": "table",
+     "x": -2.6
+    }
+   ],
+   "sfx": [
+    [
+     "ui_toggle",
+     "w0",
+     0.8
+    ],
+    [
+     "ui_toggle",
+     "w1",
+     0.8
+    ],
+    [
+     "ui_toggle",
+     "w2",
+     0.8
+    ],
+    [
+     "ui_confirm",
+     "w3",
+     1.0
+    ]
+   ],
+   "text": "b2w0 b2w1 b2w2 b2w3 b2w4 b2w5."
+  },
+  {
+   "set": "fam_studio",
+   "place": {
+    "me": [
+     0,
+     -2.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "love"
+    },
+    {
+     "who": "me",
+     "do": "jump",
+     "at": "w1",
+     "dx": 0.0,
+     "dy": 0.0,
+     "height": 2.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.18,
+     "height": "chest",
+     "az": 0,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cake",
+     "on": "table",
+     "x": 2.6
+    },
+    {
+     "prop": "apple",
+     "on": "table",
+     "x": -2.6
+    }
+   ],
+   "sfx": [
+    [
+     "ui_maximize",
+     "w1",
+     1.0
+    ]
+   ],
+   "text": "b3w0 b3w1 b3w2 b3w3 b3w4 b3w5."
+  },
+  {
+   "set": "fam_studio",
+   "place": {
+    "me": [
+     0,
+     -2.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w0",
+     "turn": 30
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w1",
+     "turn": -30
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w2",
+     "turn": 30
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w3",
+     "turn": -30
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": "w0"
+    },
+    {
+     "who": "me",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -2.6,
+      0.2
+     ]
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "grin",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.826,
+     "height": "chest",
+     "az": 0,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "croissant",
+     "on": "table",
+     "x": 2.6
+    },
+    {
+     "prop": "lemon",
+     "on": "table",
+     "x": -2.6
+    }
+   ],
+   "sfx": [
+    [
+     "ui_toggle",
+     "w0",
+     0.8
+    ],
+    [
+     "ui_toggle",
+     "w1",
+     0.8
+    ],
+    [
+     "ui_toggle",
+     "w2",
+     0.8
+    ],
+    [
+     "ui_confirm",
+     "w3",
+     1.0
+    ]
+   ],
+   "text": "b4w0 b4w1 b4w2 b4w3 b4w4 b4w5."
+  },
+  {
+   "set": "fam_studio",
+   "place": {
+    "me": [
+     0,
+     -2.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "eat",
+     "item": "lemon",
+     "at": "w0",
+     "until": "w2"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sob",
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "facepalm",
+     "at": "w2",
+     "face": "sob"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "croissant",
+     "on": "table",
+     "x": 2.6
+    }
+   ],
+   "sfx": [
+    [
+     "hit_soft_light",
+     "w1",
+     0.9
+    ],
+    [
+     "ui_error",
+     "w2",
+     1.2
+    ]
+   ],
+   "text": "b5w0 b5w1 b5w2 b5w3 b5w4 b5w5."
+  }
+ ]
+}
