@@ -768,7 +768,7 @@
     {
      "at": 0,
      "on": "lily",
-     "size": "wide",
+     "size": 0.7,
      "height": "chest",
      "az": 20,
      "punch": "w1"
@@ -1335,9 +1335,9 @@
     {
      "at": "w4",
      "on": "prop:bike",
-     "size": 0.7,
+     "size": "wide",
      "height": "chest",
-     "az": -15
+     "az": 30
     }
    ],
    "life": [
