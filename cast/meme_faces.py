@@ -70,6 +70,26 @@ class Face:
             return
         if kind == 'dot':                       # classic minimal face: solid black oval eyes
             self.ell(cx + spec.get('look', (0, 0))[0] * 20, cy, w, h, fill=INK)
+            cut = spec.get('cut')               # v4: a heavy brow slices the top off (angry/sad), like the competitors
+            if cut:
+                frac, slope = cut               # frac of the eye height hidden; slope + = inner end lower
+                y0 = cy - h / 2 + frac * h
+                inner = -side                   # direction towards the nose
+                yin, yout = y0 + slope, y0 - slope
+                xin, xout = cx + inner * w, cx - inner * w
+                self.d.polygon([(P(xout), P(yout)), (P(xin), P(yin)), (P(xin), P(cy - h)), (P(xout), P(cy - h))],
+                               fill=(0, 0, 0, 0))
+                self.line([(cx - inner * w * 0.95, yout - 4), (cx + inner * w * 0.95, yin - 4)], width=spec.get('brow_w', 26))
+            return
+        if kind == 'ring':                      # v4: big round white eyes, thick ink ring, brown iris + small pupil
+            r = w / 2
+            self.ell(cx, cy, w, w, fill=WHITE, outline=INK, width=22)
+            lx = cx + spec.get('look', (0, 0))[0] * r * 0.3
+            ly = cy + spec.get('look', (0, 0))[1] * r * 0.3
+            self.ell(lx, ly, w * 0.55, w * 0.55, fill=(120, 70, 40, 255))
+            self.ell(lx, ly, w * 0.28, w * 0.28, fill=INK)
+            self.ell(lx + w * 0.08, ly - w * 0.09, w * 0.1, w * 0.1, fill=WHITE)
+            self.ell(cx, cy, w, w, outline=INK, width=22)
             return
         if kind == 'closed':                    # sleepy / sob: a flat curve
             self.line(self.arc_pts(cx, cy - 10, w * 0.42, h * 0.18, 20, 160), width=15)
@@ -178,6 +198,30 @@ class Face:
             self.line([(cx - 90, cy), (cx + 90, cy + 6)], width=14)
         elif m == 'frown':
             self.line(self.arc_pts(cx, cy + 55, 115, 60, 205, 335), width=15)
+        elif m == 'frown_big':                     # v4: deep thick upside-down U + a small chin crease
+            self.line(self.arc_pts(cx, cy + 70, 120, 95, 195, 345), width=26)
+            self.line(self.arc_pts(cx, cy + 120, 40, 12, 20, 160, 8), width=11)
+        elif m == 'line_wide':                     # v4: long flat mouth (stunned)
+            self.line([(cx - 150, cy), (cx + 150, cy + 4)], width=22)
+        elif m in ('bigD', 'bigD_side'):           # v4: the competitors' huge laugh: flat top, deep black bowl,
+            w, h = 440, 225                         # white top teeth band, pink tongue in the corner
+            tilt = 26 if m == 'bigD_side' else 8
+            y = cy - 125
+            top_l, top_r = (cx - w / 2, y + tilt), (cx + w / 2, y - tilt)
+            bowl = self.arc_pts(cx, y, w / 2, h, 0, 180, 36)
+            shape = [top_r] + bowl[1:-1] + [top_l]
+            self.poly(shape, MOUTH_IN)
+            from PIL import ImageChops
+            inside = Image.new('L', self.im.size, 0)
+            ImageDraw.Draw(inside).polygon([(P(x), P(yy)) for x, yy in shape], fill=255)
+            band = Image.new('L', self.im.size, 0)
+            ImageDraw.Draw(band).polygon([(P(top_l[0] + 40), P(top_l[1] + 22)), (P(top_r[0] - 40), P(top_r[1] + 22)),
+                                          (P(top_r[0] - 60), P(top_r[1] + 82)), (P(top_l[0] + 70), P(top_l[1] + 82))], fill=255)
+            self.im.paste(Image.new('RGBA', self.im.size, TEETH), (0, 0), ImageChops.multiply(inside, band))
+            tg = Image.new('L', self.im.size, 0)
+            ImageDraw.Draw(tg).ellipse([P(cx - 160), P(y + h - 80), P(cx + 10), P(y + h + 40)], fill=255)
+            self.im.paste(Image.new('RGBA', self.im.size, (235, 150, 170, 255)), (0, 0), ImageChops.multiply(inside, tg))
+            self.line(shape + [shape[0]], width=20)
         elif m == 'wavy':
             self.line([(cx - 120 + i * 10, cy + 16 * math.sin(i * 0.75)) for i in range(25)], width=20)
         elif m == 'o':
@@ -317,6 +361,30 @@ FACES = {
     'sleep':    dict(eye='closed', esize=(120, 120), mouth='o', mouth_dy=10, fx=('zz',)),
     'dizzy':    dict(eye='x', mouth='tongue'),
 }
+
+# v4 (owner 12-18, "زيهم بالضبط"): the competitors' exact LOOK (our own drawings): tiny round dot eyes, a huge D laugh,
+# heavy brows that cut the eyes, deep thick frowns, big ringed eyes for shock, thicker ink.
+DOT = dict(eye='dot', esize=(44, 56))
+FACES.update({
+    'neutral':  dict(DOT, mouth='smile', mouth_dy=-20),
+    'talk':     dict(DOT, mouth='talk', mouth_dy=-10),
+    'happy':    dict(DOT, mouth='bigD'),
+    'joy':      dict(DOT, mouth='bigD_side'),
+    'laugh':    dict(eye='happy', esize=(110, 110), mouth='bigD'),
+    'love':     dict(eye='heart', esize=(150, 150), mouth='bigD'),
+    'grin':     dict(DOT, brow=(14, 70), brow_r=(-8, 50), brow_w=18, mouth='grin_side'),
+    'angry':    dict(eye='dot', esize=(70, 84), cut=(0.42, 26), brow_w=28, mouth='frown_big'),
+    'furious':  dict(eye='dot', esize=(70, 84), cut=(0.45, 32), brow_w=30, mouth='gritted_wide', fx=('vein',)),
+    'evil':     dict(eye='dot', esize=(60, 74), cut=(0.4, 24), brow_w=26, mouth='evil'),
+    'sad':      dict(eye='dot', esize=(60, 74), cut=(0.3, -22), brow_w=22, mouth='frown_big'),
+    'teary':    dict(eye='dot', esize=(60, 74), cut=(0.3, -22), brow_w=22, mouth='wobble', fx=('tear1',)),
+    'worried':  dict(eye='dot', esize=(56, 70), cut=(0.25, -20), brow_w=20, mouth='wavy', fx=('sweat',)),
+    'nervous':  dict(eye='dot', esize=(56, 70), cut=(0.25, -20), brow_w=20, mouth='gritted', fx=('sweat',)),
+    'scream':   dict(eye='ring', esize=(170, 170), mouth='scream'),
+    'shock':    dict(eye='ring', esize=(190, 190), mouth='line_wide'),
+    'terror':   dict(eye='ring', esize=(200, 200), mouth='gritted_wide', fx=('sweat',)),
+    'blank':    dict(eye='dot', esize=(40, 44), mouth='line_wide'),
+})
 
 
 def sheet(path, names=None):
