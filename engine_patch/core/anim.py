@@ -317,7 +317,10 @@ class Actor:
         for c in ALL:
             out[c] = self._raw(c, t)
         if self.pitch_legs:
-            k = self.pitch_legs * out["torso.pitch"]
+            tp = out["torso.pitch"]
+            # only for leans: lying, falling and diving keep the legs in line with the body (owner: legs straight in bed)
+            fade = min(1.0, max(0.0, (45.0 - abs(tp)) / 20.0))
+            k = self.pitch_legs * tp * fade
             out["lleg.swing"] += k
             out["rleg.swing"] += k
         for fn in self.layers:
