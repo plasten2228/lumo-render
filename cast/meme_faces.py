@@ -15,8 +15,8 @@ SS = 3                       # supersample
 S = 1024
 INK = (20, 18, 22, 255)
 WHITE = (255, 255, 255, 255)
-MOUTH_IN = (92, 18, 30, 255)
-TONGUE = (238, 98, 120, 255)
+MOUTH_IN = (16, 12, 14, 255)      # classic meme mouths are black inside
+TONGUE = (200, 70, 90, 255)
 TEETH = (250, 250, 246, 255)
 BLUSH = (255, 120, 130, 110)
 TEAR = (110, 190, 255, 255)
@@ -67,6 +67,9 @@ class Face:
         side = -1 if k == 0 else 1
         if kind == 'happy':                     # ^ ^ closed smiling eyes
             self.line(self.arc_pts(cx, cy + 30, w * 0.42, h * 0.32, 200, 340), width=17)
+            return
+        if kind == 'dot':                       # classic minimal face: solid black oval eyes
+            self.ell(cx + spec.get('look', (0, 0))[0] * 20, cy, w, h, fill=INK)
             return
         if kind == 'closed':                    # sleepy / sob: a flat curve
             self.line(self.arc_pts(cx, cy - 10, w * 0.42, h * 0.18, 20, 160), width=15)
@@ -284,34 +287,35 @@ class Face:
 
 # expression name -> spec. "Cheeky" baseline: half lids, a raised brow, a side grin.
 FACES = {
-    # meme style: small half-lidded eyes, short heavy brows, crease lines (nose folds, chin), stressed rings
-    'neutral':  dict(esize=(130, 110), lid=0.45, pupil=0.3, brow=(4, 30), mouth='smirk', fx=('folds',)),
+    # v3 (owner 12-18): closer to the competitors' classic meme faces: mostly small black oval eyes, simple line mouths,
+    # big black open mouths with a white teeth row, V brows; the detailed 'unimpressed' and 'ringed eyes' for punchlines.
+    'neutral':  dict(eye='dot', esize=(46, 74), mouth='smile', mouth_dy=-30),
+    'talk':     dict(eye='dot', esize=(46, 74), mouth='talk', mouth_dy=-20),
+    'happy':    dict(eye='dot', esize=(46, 74), mouth='grin', mouth_dy=-20),
+    'joy':      dict(eye='happy', esize=(120, 120), mouth='grin', fx=('blush',)),
+    'laugh':    dict(eye='happy', esize=(120, 120), mouth='laugh'),
+    'blushing': dict(eye='happy', esize=(120, 120), mouth='smile', fx=('blush',)),
+    'grin':     dict(eye='dot', esize=(46, 74), brow=(14, 70), brow_r=(-8, 50), brow_w=16, mouth='grin_side'),
+    'smug':     dict(esize=(130, 110), lid=0.5, lid_tilt=10, pupil=0.3, brow=(-4, 30), brow_r=(-14, 8), mouth='smirk', fx=('folds', 'chin')),
     'stare':    dict(esize=(130, 110), lid=0.5, pupil=0.3, brow=(0, 34), mouth='wavy', fx=('folds', 'chin')),
-    'blank':    dict(esize=(120, 120), pupil=0.12, brow=(0, 30), mouth='flat', fx=('folds',)),
-    'happy':    dict(eye='happy', esize=(150, 150), brow=(-8, 10), mouth='grin', fx=('folds',)),
-    'joy':      dict(eye='happy', esize=(150, 150), brow=(-12, -6), mouth='laugh', fx=('blush', 'folds')),
-    'laugh':    dict(eye='happy', esize=(150, 150), brow=(-12, -6), mouth='laugh', fx=('folds',)),
-    'grin':     dict(esize=(140, 120), lid=0.45, lid_tilt=-10, pupil=0.3, brow=(14, 28), brow_r=(-10, 6), mouth='grin_side', fx=('folds',)),
-    'smug':     dict(esize=(140, 115), lid=0.55, lid_tilt=10, look=(0.5, 0.2), pupil=0.3, brow=(-4, 30), brow_r=(-14, 8), mouth='smirk', fx=('folds', 'chin')),
-    'evil':     dict(esize=(140, 120), lid=0.45, lid_tilt=-18, pupil=0.2, brow=(26, 34), mouth='evil', fx=('folds',)),
     'sus':      dict(esize=(140, 110), lid=0.55, low=0.2, look=(0.7, 0), pupil=0.3, brow=(16, 34), brow_r=(-12, 10), mouth='flat', fx=('folds',)),
-    'talk':     dict(esize=(140, 130), lid=0.2, pupil=0.3, brow=(-6, 16), mouth='talk', fx=('folds',)),
+    'evil':     dict(eye='dot', esize=(46, 70), brow=(30, 80), brow_w=18, mouth='evil'),
+    'blank':    dict(eye='dot', esize=(40, 40), mouth='flat'),
     'shock':    dict(esize=(200, 210), pupil=0.1, look=(0.3, -0.2), brow=(-14, -20), mouth='o', fx=('rings', 'folds')),
     'terror':   dict(esize=(210, 220), pupil=0.09, brow=(-22, -16), mouth='gritted_wide', fx=('rings', 'sweat', 'folds')),
-    'scream':   dict(esize=(200, 210), pupil=0.09, brow=(-24, -24), mouth='scream', fx=('rings', 'folds')),
-    'worried':  dict(esize=(160, 160), lid=0.1, pupil=0.2, brow=(-20, 4), mouth='wavy', fx=('sweat', 'folds')),
-    'nervous':  dict(esize=(160, 160), lid=0.1, pupil=0.18, look=(0.6, 0), brow=(-18, 6), mouth='gritted', fx=('sweat', 'folds')),
-    'angry':    dict(esize=(140, 120), lid=0.32, lid_tilt=-20, pupil=0.24, brow=(28, 40), mouth='gritted', fx=('wrinkle', 'folds')),
+    'scream':   dict(eye='dot', esize=(46, 74), brow=(-26, 60), brow_w=16, mouth='scream'),
+    'worried':  dict(eye='dot', esize=(46, 74), brow=(-22, 60), brow_w=16, mouth='wavy', fx=('sweat',)),
+    'nervous':  dict(eye='dot', esize=(46, 74), brow=(-20, 60), brow_w=16, mouth='gritted', fx=('sweat',)),
+    'angry':    dict(eye='dot', esize=(46, 70), brow=(32, 80), brow_w=18, mouth='scream'),
     'furious':  dict(esize=(140, 125), lid=0.34, lid_tilt=-26, pupil=0.18, brow=(32, 44), mouth='gritted_wide', fx=('vein', 'wrinkle', 'folds', 'chin')),
-    'sad':      dict(esize=(140, 130), lid=0.32, lid_tilt=14, look=(0, 0.5), pupil=0.3, brow=(-24, 14), mouth='frown', fx=('folds', 'chin')),
-    'teary':    dict(esize=(160, 160), lid=0.1, pupil=0.34, brow=(-24, 6), mouth='wobble', fx=('tear1', 'folds')),
-    'cry':      dict(eye='closed', esize=(150, 150), brow=(-26, 8), mouth='scream', fx=('tears', 'folds')),
-    'sob':      dict(eye='closed', esize=(150, 150), brow=(-28, 6), mouth='laugh', fx=('tears', 'folds')),
-    'pain':     dict(eye='closed', esize=(150, 150), brow=(26, 30), mouth='gritted_wide', fx=('sweat', 'wrinkle', 'folds')),
-    'love':     dict(eye='heart', esize=(170, 170), brow=(-10, 0), mouth='grin', fx=('blush',)),
-    'blushing': dict(esize=(140, 120), lid=0.3, look=(-0.5, 0.3), pupil=0.3, brow=(-14, 14), mouth='smile', fx=('blush',)),
-    'sleep':    dict(eye='closed', esize=(150, 150), brow=(-4, 30), mouth='o', mouth_dy=10, fx=('zz', 'folds')),
-    'dizzy':    dict(eye='x', brow=(-14, 6), mouth='tongue', fx=('folds',)),
+    'sad':      dict(eye='dot', esize=(46, 74), brow=(-26, 60), brow_w=16, mouth='frown'),
+    'teary':    dict(eye='dot', esize=(46, 74), brow=(-26, 60), brow_w=16, mouth='wobble', fx=('tear1',)),
+    'cry':      dict(eye='closed', esize=(120, 120), brow=(-26, 30), mouth='scream', fx=('tears',)),
+    'sob':      dict(eye='closed', esize=(120, 120), brow=(-28, 30), mouth='laugh', fx=('tears',)),
+    'pain':     dict(eye='closed', esize=(120, 120), brow=(26, 40), mouth='gritted_wide', fx=('sweat', 'wrinkle')),
+    'love':     dict(eye='heart', esize=(150, 150), mouth='grin', fx=('blush',)),
+    'sleep':    dict(eye='closed', esize=(120, 120), mouth='o', mouth_dy=10, fx=('zz',)),
+    'dizzy':    dict(eye='x', mouth='tongue'),
 }
 
 

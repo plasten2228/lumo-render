@@ -14,7 +14,7 @@ FAM = {   # name: (base for hair/hats, role, outfit, height)
   'fam_grandpa': ('gary',    'Grandpa',             dict(top=dict(style='suit', color='#6E5A44', inner='#F2F2EE', tie='#7A2E2E', fabric='plaid', c1='#4A3A2A', c2='#A08A6A'), bottom=dict(style='slacks', color='#6A6456', shoes='#2A1A10', sole='#1A100A', belt='#2A1A10', fabric='plaid')), 1.15),
   'fam_grandma': ('grandma', 'Grandma',             dict(top=dict(style='sweater', color='#7FC8C0', trim='#66B0A8', fabric='knit'), bottom=dict(style='slacks', color='#D8B4C8', shoes='#F2E6EA', sole='#C8B8C0', fabric='plaid', c1='#B898AC', c2='#F2E6EA')), 1.1),
 }
-O.SKIN.update({'fam_kid': '#F2CBA6', 'fam_sis': '#F6D5B6', 'fam_mom': '#F4D0B0', 'fam_dad': '#EDC39C', 'fam_grandpa': '#F0CDB0', 'fam_grandma': '#F3D3BA'})
+O.SKIN.update({'fam_kid': '#F2CBA6', 'fam_sis': '#F6D5B6', 'fam_mom': '#F4D0B0', 'fam_dad': '#F2F2F0', 'fam_grandpa': '#F0CDB0', 'fam_grandma': '#F3D3BA'})
 O.LOOK.update({'fam_grandpa': dict(drop=['Hair', 'Cap', 'Hat'])})
 
 if __name__ == '__main__':
