@@ -332,7 +332,7 @@
     {
      "who": "sis",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "hips",
      "at": "w2",
      "face": "angry"
     }
@@ -344,7 +344,7 @@
       "sis",
       "prop:carrot"
      ],
-     "size": 1.0,
+     "size": 0.7,
      "height": "chest",
      "az": 15,
      "world_az": true,
@@ -550,10 +550,9 @@
     },
     {
      "who": "mom",
-     "do": "pose",
-     "pose": "hold_forward",
-     "at": "w4",
-     "face": "hopeful"
+     "do": "face",
+     "face": "hopeful",
+     "at": "w4"
     }
    ],
    "shots": [
@@ -795,15 +794,15 @@
        "x": 0,
        "y": 0.5,
        "box": [
-        2.0,
         3.0,
-        3.0
+        3.0,
+        4.5
        ]
       }
      ],
-     "size": "xclose",
+     "size": 0.7,
      "height": "chest",
-     "az": 0,
+     "az": -20,
      "world_az": true,
      "punch": "w0"
     }
@@ -818,11 +817,11 @@
      "pos": [
       0,
       0.5,
-      3.4
+      3.6
      ],
      "show": "w0",
      "color": "#f97316",
-     "size": 0.8
+     "size": 0.6
     }
    ],
    "props": [
@@ -1028,7 +1027,7 @@
     {
      "who": "me",
      "do": "pose",
-     "pose": "think",
+     "pose": "point",
      "at": "w1",
      "face": "hopeful"
     }
@@ -1326,9 +1325,9 @@
     {
      "at": 0,
      "on": "sis",
-     "size": 1.0,
+     "size": 0.7,
      "height": "chest",
-     "az": 15,
+     "az": 25,
      "whip": true
     }
    ],
@@ -1340,7 +1339,7 @@
     {
      "text": "YUM",
      "over": "sis",
-     "show": "w2",
+     "show": "w3",
      "color": "#4ade80",
      "size": 0.7
     }
@@ -1366,7 +1365,7 @@
     {
      "who": "sis",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "hips",
      "at": "w0",
      "face": "smug"
     }
@@ -1378,7 +1377,7 @@
       "sis",
       "prop:carrot"
      ],
-     "size": 1.0,
+     "size": 0.7,
      "height": "chest",
      "az": -15,
      "world_az": true,
