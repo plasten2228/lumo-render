@@ -1,0 +1,713 @@
+{
+ "cast": {
+  "me": "fam_kid",
+  "sis": "fam_sis",
+  "dad": "fam_dad",
+  "mom": "fam_mom",
+  "gpa": "fam_grandpa",
+  "gma": "fam_grandma",
+  "g1": "kai",
+  "g2": "ivy"
+ },
+ "camera": "lively",
+ "beats": [
+  {
+   "set": "dining_room",
+   "place": {
+    "g1": [
+     -8,
+     -10.0,
+     0
+    ],
+    "me": [
+     0,
+     -10.0,
+     0
+    ],
+    "g2": [
+     8,
+     -10.0,
+     0
+    ],
+    "mom": [
+     -4,
+     -12.6,
+     0
+    ],
+    "dad": [
+     4,
+     -12.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "g1",
+     "do": "sit",
+     "at": 0,
+     "on": "chair1"
+    },
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "g2",
+     "do": "sit",
+     "at": 0,
+     "on": "chair5"
+    },
+    {
+     "who": "g1",
+     "do": "eat",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "g2",
+     "do": "eat",
+     "at": 0,
+     "item": "cookie"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "g1",
+      "me",
+      "g2"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "knife",
+     "pos": [
+      -4,
+      -6.5,
+      3.1
+     ],
+     "path": [
+      [
+       0,
+       -4,
+       -6.5,
+       0,
+       10.0,
+       0
+      ],
+      [
+       0.35,
+       -4,
+       -6.5,
+       90,
+       3.1,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "metal",
+     0.35,
+     0.8
+    ],
+    [
+     "tick",
+     0.3,
+     0.6
+    ],
+    [
+     "tick",
+     1.0,
+     0.6
+    ],
+    [
+     "tick",
+     1.7,
+     0.6
+    ]
+   ],
+   "text": "b0w0 b0w1 b0w2 b0w3 b0w4 b0w5 b0w6."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "g1": [
+     -8,
+     -10.0,
+     0
+    ],
+    "me": [
+     0,
+     -10.0,
+     0
+    ],
+    "g2": [
+     8,
+     -10.0,
+     0
+    ],
+    "mom": [
+     -4,
+     -12.6,
+     0
+    ],
+    "dad": [
+     4,
+     -12.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "g1",
+     "do": "sit",
+     "at": 0,
+     "on": "chair1"
+    },
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "g2",
+     "do": "sit",
+     "at": 0,
+     "on": "chair5"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b1w0 b1w1 b1w2 b1w3 b1w4."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "g1": [
+     -8,
+     -10.0,
+     0
+    ],
+    "me": [
+     0,
+     -10.0,
+     0
+    ],
+    "g2": [
+     8,
+     -10.0,
+     0
+    ],
+    "mom": [
+     -4,
+     -12.6,
+     0
+    ],
+    "dad": [
+     4,
+     -12.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "g1",
+     "do": "sit",
+     "at": 0,
+     "on": "chair1"
+    },
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "g2",
+     "do": "sit",
+     "at": 0,
+     "on": "chair5"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "nervous",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": 10,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "growl",
+     "w0",
+     1.0
+    ]
+   ],
+   "text": "b2w0 b2w1 b2w2 b2w3 b2w4 b2w5."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "g1": [
+     -8,
+     -10.0,
+     0
+    ],
+    "me": [
+     0,
+     -10.0,
+     0
+    ],
+    "g2": [
+     8,
+     -10.0,
+     0
+    ],
+    "mom": [
+     -4,
+     -12.6,
+     0
+    ],
+    "dad": [
+     4,
+     -12.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "g1",
+     "do": "sit",
+     "at": 0,
+     "on": "chair1"
+    },
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "g2",
+     "do": "sit",
+     "at": 0,
+     "on": "chair5"
+    },
+    {
+     "who": "g1",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "g2",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "g1",
+      "mom",
+      "me",
+      "g2"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b3w0 b3w1 b3w2 b3w3 b3w4 b3w5."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "g1": [
+     -8,
+     -10.0,
+     0
+    ],
+    "me": [
+     0,
+     -10.0,
+     0
+    ],
+    "g2": [
+     8,
+     -10.0,
+     0
+    ],
+    "mom": [
+     -4,
+     -12.6,
+     0
+    ],
+    "dad": [
+     4,
+     -12.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "g1",
+     "do": "sit",
+     "at": 0,
+     "on": "chair1"
+    },
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "g2",
+     "do": "sit",
+     "at": 0,
+     "on": "chair5"
+    },
+    {
+     "who": "dad",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -8,
+      -10
+     ],
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b4w0 b4w1 b4w2 b4w3 b4w4 b4w5."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "g1": [
+     -8,
+     -10.0,
+     0
+    ],
+    "me": [
+     0,
+     -10.0,
+     0
+    ],
+    "g2": [
+     8,
+     -10.0,
+     0
+    ],
+    "mom": [
+     -4,
+     -12.6,
+     0
+    ],
+    "dad": [
+     4,
+     -12.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "g1",
+     "do": "sit",
+     "at": 0,
+     "on": "chair1"
+    },
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "g2",
+     "do": "sit",
+     "at": 0,
+     "on": "chair5"
+    },
+    {
+     "who": "g1",
+     "do": "face",
+     "face": "blushing",
+     "at": 0
+    },
+    {
+     "who": "g1",
+     "do": "face",
+     "face": "angry",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "g1",
+     "size": 1.0,
+     "height": "chest",
+     "az": 10,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b5w0 b5w1 b5w2 b5w3 b5w4."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "g1": [
+     -8,
+     -9.4,
+     0
+    ],
+    "me": [
+     0,
+     -10.0,
+     0
+    ],
+    "g2": [
+     8,
+     -9.4,
+     0
+    ],
+    "mom": [
+     -4,
+     -12.6,
+     0
+    ],
+    "dad": [
+     4,
+     -12.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w0"
+    },
+    {
+     "who": "g1",
+     "do": "fall_back",
+     "at": "w2"
+    },
+    {
+     "who": "g2",
+     "do": "fall_back",
+     "at": "w2"
+    },
+    {
+     "who": "g1",
+     "do": "face",
+     "face": "scream",
+     "at": "w1"
+    },
+    {
+     "who": "g2",
+     "do": "face",
+     "face": "scream",
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "g2",
+      "dad"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "growl",
+     "w0",
+     1.6
+    ],
+    [
+     "thud",
+     "w0",
+     0.8
+    ]
+   ],
+   "text": "b6w0 b6w1 b6w2 b6w3 b6w4 b6w5 b6w6 b6w7."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "me": [
+     0,
+     -10.0,
+     0
+    ],
+    "mom": [
+     -4,
+     -12.6,
+     0
+    ],
+    "dad": [
+     4,
+     -12.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "nervous",
+     "at": "w0"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "grin",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": -10,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b7w0 b7w1 b7w2 b7w3 b7w4 b7w5."
+  }
+ ]
+}

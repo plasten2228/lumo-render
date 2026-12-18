@@ -1,0 +1,526 @@
+{
+ "cast": {
+  "me": "fam_kid",
+  "sis": "fam_sis",
+  "dad": "fam_dad",
+  "mom": "fam_mom",
+  "gpa": "fam_grandpa",
+  "gma": "fam_grandma"
+ },
+ "camera": "lively",
+ "beats": [
+  {
+   "set": "dining_room",
+   "place": {
+    "me": [
+     0,
+     -10.0,
+     0
+    ],
+    "gma": [
+     -7.5,
+     -1.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "gma",
+     "do": "hold",
+     "item": "mug",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "jump",
+     "at": 0,
+     "dx": 1.5,
+     "dy": 0.0,
+     "height": 3.5
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gma",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "punch": 0.4
+    },
+    {
+     "at": "w4",
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b0w0 b0w1 b0w2 b0w3 b0w4 b0w5 b0w6 b0w7."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "me": [
+     0,
+     -10.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "me",
+     "do": "eat",
+     "at": "w1",
+     "item": "mug"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b1w0 b1w1 b1w2 b1w3 b1w4 b1w5."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "me": [
+     0,
+     -10.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "scream",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.7,
+     "height": "chest",
+     "az": 10,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "name": "fire0",
+     "pos": [
+      -0.8,
+      -1.5,
+      4.5
+     ],
+     "size": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "color": "#ef4444",
+     "path": [
+      [
+       0,
+       0,
+       -9.3,
+       0,
+       4.7,
+       0
+      ],
+      [
+       0.35,
+       0,
+       -9.3,
+       0,
+       4.7,
+       0
+      ],
+      [
+       0.85,
+       -0.8,
+       -1.5,
+       360,
+       4.5,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "fire1",
+     "pos": [
+      -0.4,
+      -1.2,
+      4.8
+     ],
+     "size": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "color": "#f97316",
+     "path": [
+      [
+       0,
+       0,
+       -9.3,
+       0,
+       4.7,
+       0
+      ],
+      [
+       0.43,
+       0,
+       -9.3,
+       0,
+       4.7,
+       0
+      ],
+      [
+       0.9299999999999999,
+       -0.4,
+       -1.2,
+       360,
+       4.8,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "fire2",
+     "pos": [
+      0.0,
+      -0.9,
+      4.5
+     ],
+     "size": [
+      0.6,
+      0.6,
+      0.6
+     ],
+     "color": "#facc15",
+     "path": [
+      [
+       0,
+       0,
+       -9.3,
+       0,
+       4.7,
+       0
+      ],
+      [
+       0.51,
+       0,
+       -9.3,
+       0,
+       4.7,
+       0
+      ],
+      [
+       1.01,
+       0.0,
+       -0.9,
+       360,
+       4.5,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "fire3",
+     "pos": [
+      0.4,
+      -0.6000000000000001,
+      4.8
+     ],
+     "size": [
+      0.9,
+      0.9,
+      0.9
+     ],
+     "color": "#f97316",
+     "path": [
+      [
+       0,
+       0,
+       -9.3,
+       0,
+       4.7,
+       0
+      ],
+      [
+       0.59,
+       0,
+       -9.3,
+       0,
+       4.7,
+       0
+      ],
+      [
+       1.0899999999999999,
+       0.4,
+       -0.6000000000000001,
+       360,
+       4.8,
+       0
+      ]
+     ]
+    },
+    {
+     "name": "fire4",
+     "pos": [
+      0.8,
+      -0.30000000000000004,
+      4.5
+     ],
+     "size": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#ef4444",
+     "path": [
+      [
+       0,
+       0,
+       -9.3,
+       0,
+       4.7,
+       0
+      ],
+      [
+       0.6699999999999999,
+       0,
+       -9.3,
+       0,
+       4.7,
+       0
+      ],
+      [
+       1.17,
+       0.8,
+       -0.30000000000000004,
+       360,
+       4.5,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "fire",
+     "w1",
+     1.2
+    ]
+   ],
+   "text": "b2w0 b2w1 b2w2 b2w3 b2w4 b2w5 b2w6."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "me": [
+     0,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "run",
+     "to": [
+      0,
+      7
+     ],
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b3w0 b3w1 b3w2 b3w3 b3w4 b3w5 b3w6."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "gma": [
+     -3,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "hold",
+     "item": "mug",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "eat",
+     "at": "w1",
+     "item": "mug"
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "smug",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gma",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b4w0 b4w1 b4w2 b4w3 b4w4 b4w5 b4w6."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "gma": [
+     -3,
+     -1.0,
+     0
+    ],
+    "me": [
+     3,
+     -1.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "gma",
+     "do": "hold",
+     "item": "mug",
+     "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "stare",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gma",
+      "me"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": -10,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b5w0 b5w1 b5w2 b5w3 b5w4 b5w5 b5w6 b5w7 b5w8."
+  }
+ ]
+}

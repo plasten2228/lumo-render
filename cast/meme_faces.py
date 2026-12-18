@@ -81,6 +81,16 @@ class Face:
                                fill=(0, 0, 0, 0))
                 self.line([(cx - inner * w * 0.95, yout - 4), (cx + inner * w * 0.95, yin - 4)], width=spec.get('brow_w', 26))
             return
+        if kind == 'void':                      # v5 (Etemes look): huge black eyes with one tiny white glint
+            self.ell(cx, cy, w, h, fill=INK)
+            gx = cx + spec.get('look', (0, 0))[0] * w * 0.2
+            self.ell(gx - side * w * 0.08, cy - h * 0.05, w * 0.12, w * 0.12, fill=WHITE)
+            return
+        if kind == 'sly':                       # v5: narrow squinted eyes, lower lid curved up, a crease line above
+            self.line(self.arc_pts(cx, cy + 22, w * 0.5, h * 0.35, 200, 340), width=16)
+            self.line(self.arc_pts(cx, cy + 34, w * 0.42, h * 0.12, 200, 340), width=10)
+            self.line([(cx - side * w * 0.55, cy - 40), (cx + side * w * 0.45, cy - 62)], width=12)
+            return
         if kind == 'ring':                      # v4: big round white eyes, thick ink ring, brown iris + small pupil
             r = w / 2
             self.ell(cx, cy, w, w, fill=WHITE, outline=INK, width=22)
@@ -201,6 +211,15 @@ class Face:
         elif m == 'frown_big':                     # v4: deep thick upside-down U + a small chin crease
             self.line(self.arc_pts(cx, cy + 70, 120, 95, 195, 345), width=26)
             self.line(self.arc_pts(cx, cy + 120, 40, 12, 20, 160, 8), width=11)
+        elif m == 'wide_smile':                    # v5: long closed smile, curled corners
+            self.line(self.arc_pts(cx, cy - 70, 175, 75, 20, 160, 30), width=18)
+            for sd in (-1, 1):
+                self.line(self.arc_pts(cx + sd * 175, cy - 50, 22, 22, 90 - sd * 60, 90 + sd * 10, 6), width=12)
+        elif m == 'small_D':                        # v5: a small open grin under the void eyes
+            shape = [(cx + 85, cy - 40)] + self.arc_pts(cx, cy - 40, 85, 70, 0, 180, 18)[1:-1] + [(cx - 85, cy - 30)]
+            self.poly(shape, MOUTH_IN)
+            self.poly([(cx - 70, cy - 30), (cx + 72, cy - 38), (cx + 62, cy - 12), (cx - 60, cy - 6)], (200, 200, 205, 255))
+            self.line(shape + [shape[0]], width=14)
         elif m == 'line_wide':                     # v4: long flat mouth (stunned)
             self.line([(cx - 150, cy), (cx + 150, cy + 4)], width=22)
         elif m in ('bigD', 'bigD_side'):           # v4: the competitors' huge laugh: flat top, deep black bowl,
@@ -384,6 +403,15 @@ FACES.update({
     'shock':    dict(eye='ring', esize=(190, 190), mouth='line_wide'),
     'terror':   dict(eye='ring', esize=(200, 200), mouth='gritted_wide', fx=('sweat',)),
     'blank':    dict(eye='dot', esize=(40, 44), mouth='line_wide'),
+})
+
+# v5 (owner 12-18: "خد تعبيرهم برضه", Etemes): void eyes, lazy heavy-lid laugh, sly squint smile. Our own drawings.
+FACES.update({
+    'stare':    dict(eye='void', esize=(230, 260), mouth='small_D'),
+    'smug':     dict(eye='sly', esize=(200, 120), mouth='wide_smile'),
+    'sus':      dict(eye='sly', esize=(200, 120), mouth='flat'),
+    'grin':     dict(esize=(150, 120), lid=0.55, lid_tilt=8, pupil=0.3, bags=True, mouth='bigD'),
+    'evil':     dict(eye='sly', esize=(200, 120), mouth='evil'),
 })
 
 

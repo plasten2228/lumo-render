@@ -1,0 +1,476 @@
+{
+ "cast": {
+  "me": "fam_kid",
+  "sis": "fam_sis",
+  "dad": "fam_dad",
+  "mom": "fam_mom",
+  "gpa": "fam_grandpa",
+  "gma": "fam_grandma"
+ },
+ "camera": "lively",
+ "beats": [
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0,
+     -7,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      0,
+      0
+     ],
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "nervous",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "night",
+   "text": "b0w0 b0w1 b0w2 b0w3 b0w4 b0w5 b0w6."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "me": [
+     3,
+     -2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      3,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "nervous",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "sfx": [
+    [
+     "creak",
+     "w1",
+     0.7
+    ],
+    [
+     "creak",
+     "w4",
+     0.9
+    ]
+   ],
+   "text": "b1w0 b1w1 b1w2 b1w3 b1w4 b1w5 b1w6."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "me": [
+     3,
+     -1.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "me",
+     "do": "shock",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": -10,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "sfx": [
+    [
+     "creak",
+     "w0",
+     1.6
+    ]
+   ],
+   "text": "b2w0 b2w1 b2w2 b2w3 b2w4."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "gpa": [
+     -8,
+     -12.0,
+     0
+    ],
+    "gma": [
+     -4,
+     -12.0,
+     0
+    ],
+    "dad": [
+     0,
+     -12.0,
+     0
+    ],
+    "mom": [
+     4,
+     -12.0,
+     0
+    ],
+    "sis": [
+     8,
+     -12.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0",
+     "face": "angry"
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0",
+     "face": "angry"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0",
+     "face": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0",
+     "face": "angry"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gpa",
+      "gma",
+      "dad",
+      "mom",
+      "sis"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_toggle",
+     "w0",
+     1.2
+    ]
+   ],
+   "text": "b3w0 b3w1 b3w2 b3w3 b3w4 b3w5 b3w6."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "gpa": [
+     -8,
+     -12.0,
+     0
+    ],
+    "gma": [
+     -4,
+     -12.0,
+     0
+    ],
+    "dad": [
+     0,
+     -12.0,
+     0
+    ],
+    "mom": [
+     4,
+     -12.0,
+     0
+    ],
+    "sis": [
+     8,
+     -12.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "furious",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b4w0 b4w1 b4w2 b4w3 b4w4."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "me": [
+     3,
+     -1.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "wave",
+     "at": "w1",
+     "face": "nervous"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b5w0 b5w1 b5w2 b5w3 b5w4 b5w5."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "gpa": [
+     -8,
+     -12.0,
+     0
+    ],
+    "gma": [
+     -4,
+     -12.0,
+     0
+    ],
+    "dad": [
+     0,
+     -12.0,
+     0
+    ],
+    "mom": [
+     4,
+     -12.0,
+     0
+    ],
+    "sis": [
+     8,
+     -12.0,
+     0
+    ],
+    "me": [
+     3,
+     -1.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "run",
+     "to": [
+      3,
+      9
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "scream",
+     "at": "w0"
+    },
+    {
+     "who": "gpa",
+     "do": "face",
+     "face": "furious",
+     "at": "w2"
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "furious",
+     "at": "w2"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "furious",
+     "at": "w2"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "furious",
+     "at": "w2"
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "furious",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gpa",
+      "gma",
+      "dad",
+      "mom",
+      "sis"
+     ],
+     "size": 0.7,
+     "height": "high",
+     "az": 0,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b6w0 b6w1 b6w2 b6w3 b6w4 b6w5 b6w6 b6w7."
+  }
+ ]
+}

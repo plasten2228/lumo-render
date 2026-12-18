@@ -1,0 +1,491 @@
+{
+ "cast": {
+  "me": "fam_kid",
+  "sis": "fam_sis",
+  "dad": "fam_dad",
+  "mom": "fam_mom",
+  "gpa": "fam_grandpa",
+  "gma": "fam_grandma"
+ },
+ "camera": "lively",
+ "beats": [
+  {
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -1.0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "controller",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "jump",
+     "at": "w0",
+     "dx": 2.0,
+     "dy": 0.0,
+     "height": 3.8
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "smug",
+     "at": "w0"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "talk",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "nod",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.7,
+     "height": "chest",
+     "az": 15,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b0w0 b0w1 b0w2 b0w3 b0w4 b0w5 b0w6."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "furious",
+     "at": "w2"
+    },
+    {
+     "who": "mom",
+     "do": "shock",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b1w0 b1w1 b1w2 b1w3 b1w4 b1w5."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -14,
+      -1
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 0.7,
+     "height": "chest",
+     "az": 20,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "name": "slipper",
+     "pos": [
+      -16,
+      -1,
+      5.0
+     ],
+     "size": [
+      0.55,
+      1.2,
+      0.28
+     ],
+     "color": "#f472b6",
+     "path": [
+      [
+       0,
+       -0.9,
+       -0.6,
+       0,
+       4.4,
+       0
+      ],
+      [
+       0.45,
+       -0.9,
+       -0.6,
+       0,
+       4.4,
+       0
+      ],
+      [
+       1.0,
+       -16,
+       -1,
+       0,
+       5.0,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     1.0
+    ]
+   ],
+   "text": "b2w0 b2w1 b2w2 b2w3 b2w4 b2w5."
+  },
+  {
+   "set": "dining_room",
+   "place": {},
+   "do": [],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -1
+     },
+     "size": 0.7,
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "name": "slipper",
+     "pos": [
+      -16,
+      -2,
+      4.6
+     ],
+     "size": [
+      0.55,
+      1.2,
+      0.28
+     ],
+     "color": "#f472b6",
+     "path": [
+      [
+       0,
+       16,
+       0,
+       0,
+       5.0,
+       0
+      ],
+      [
+       0.1,
+       16,
+       0,
+       0,
+       5.0,
+       0
+      ],
+      [
+       1.1,
+       -16,
+       -2,
+       720,
+       4.6,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     1.2
+    ]
+   ],
+   "text": "b3w0 b3w1 b3w2 b3w3."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -1.0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "controller",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "laugh",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.7,
+     "height": "chest",
+     "az": -25,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "name": "slipper",
+     "pos": [
+      -0.6,
+      -1.0,
+      5.2
+     ],
+     "size": [
+      0.55,
+      1.2,
+      0.28
+     ],
+     "color": "#f472b6",
+     "path": [
+      [
+       0,
+       15,
+       2,
+       0,
+       5.0,
+       0
+      ],
+      [
+       1.0,
+       15,
+       2,
+       0,
+       5.0,
+       0
+      ],
+      [
+       1.75,
+       -0.6,
+       -1.0,
+       540,
+       5.2,
+       0
+      ]
+     ]
+    }
+   ],
+   "text": "b4w0 b4w1 b4w2 b4w3 b4w4 b4w5 b4w6."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -1.0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "fall_back",
+     "at": "w0"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.7,
+     "height": "ground",
+     "az": 10,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "name": "slipper",
+     "pos": [
+      1.5,
+      0.5,
+      0.15
+     ],
+     "size": [
+      0.55,
+      1.2,
+      0.28
+     ],
+     "color": "#f472b6",
+     "path": [
+      [
+       0,
+       -0.6,
+       -1.0,
+       0,
+       5.2,
+       0
+      ],
+      [
+       0.0,
+       -0.6,
+       -1.0,
+       0,
+       5.2,
+       0
+      ],
+      [
+       0.6,
+       1.5,
+       0.5,
+       0,
+       0.15,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     "w0",
+     1.2
+    ]
+   ],
+   "text": "b5w0 b5w1 b5w2 b5w3 b5w4 b5w5."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w0",
+     "face": "smug"
+    },
+    {
+     "who": "mom",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 1.0,
+     "height": "chest",
+     "az": -10,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b6w0 b6w1 b6w2 b6w3 b6w4 b6w5 b6w6."
+  }
+ ]
+}
