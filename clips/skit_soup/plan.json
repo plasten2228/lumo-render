@@ -10,7 +10,7 @@
  "camera": "lively",
  "beats": [
   {
-   "set": "dining_room",
+   "set": "fam_home",
    "place": {
     "me": [
      0,
@@ -61,7 +61,7 @@
     {
      "at": 0,
      "on": "gma",
-     "size": "wide",
+     "size": "medium",
      "height": "chest",
      "az": 0,
      "punch": 0.4
@@ -69,7 +69,7 @@
     {
      "at": "w4",
      "on": "me",
-     "size": 1.0,
+     "size": 1.18,
      "height": "chest",
      "az": 0,
      "punch": "w4"
@@ -82,7 +82,7 @@
    "text": "b0w0 b0w1 b0w2 b0w3 b0w4 b0w5 b0w6 b0w7."
   },
   {
-   "set": "dining_room",
+   "set": "fam_home",
    "place": {
     "me": [
      0,
@@ -114,7 +114,7 @@
     {
      "at": 0,
      "on": "me",
-     "size": 1.0,
+     "size": 1.18,
      "height": "chest",
      "az": 0,
      "move": "push",
@@ -128,7 +128,7 @@
    "text": "b1w0 b1w1 b1w2 b1w3 b1w4 b1w5."
   },
   {
-   "set": "dining_room",
+   "set": "fam_home",
    "place": {
     "me": [
      0,
@@ -154,7 +154,7 @@
     {
      "at": 0,
      "on": "me",
-     "size": 0.7,
+     "size": 0.826,
      "height": "chest",
      "az": 10,
      "punch": "w1"
@@ -376,7 +376,7 @@
    "text": "b2w0 b2w1 b2w2 b2w3 b2w4 b2w5 b2w6."
   },
   {
-   "set": "dining_room",
+   "set": "fam_home",
    "place": {
     "me": [
      0,
@@ -405,7 +405,7 @@
     {
      "at": 0,
      "on": "me",
-     "size": 0.7,
+     "size": 0.826,
      "height": "chest",
      "az": 0,
      "follow": true
@@ -418,7 +418,7 @@
    "text": "b3w0 b3w1 b3w2 b3w3 b3w4 b3w5 b3w6."
   },
   {
-   "set": "dining_room",
+   "set": "fam_home",
    "place": {
     "gma": [
      -3,
@@ -450,7 +450,7 @@
     {
      "at": 0,
      "on": "gma",
-     "size": 1.0,
+     "size": 1.18,
      "height": "chest",
      "az": 0,
      "punch": "w1"
@@ -463,7 +463,7 @@
    "text": "b4w0 b4w1 b4w2 b4w3 b4w4 b4w5 b4w6."
   },
   {
-   "set": "dining_room",
+   "set": "fam_home",
    "place": {
     "gma": [
      -3,
@@ -503,14 +503,14 @@
       "gma",
       "me"
      ],
-     "size": 0.7,
+     "size": 0.826,
      "height": "chest",
      "az": 0
     },
     {
      "at": "w3",
      "on": "me",
-     "size": 1.0,
+     "size": 1.18,
      "height": "chest",
      "az": -10,
      "punch": "w3"

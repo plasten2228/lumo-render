@@ -55,7 +55,7 @@
     {
      "at": 0,
      "on": "me",
-     "size": 0.7,
+     "size": "medium",
      "height": "chest",
      "az": 15,
      "punch": "w0"
@@ -68,7 +68,7 @@
    "text": "b0w0 b0w1 b0w2 b0w3 b0w4 b0w5 b0w6."
   },
   {
-   "set": "dining_room",
+   "set": "fam_home",
    "place": {
     "mom": [
      0,
@@ -99,7 +99,7 @@
     {
      "at": 0,
      "on": "mom",
-     "size": 1.0,
+     "size": 1.18,
      "height": "chest",
      "az": 0,
      "punch": "w2"
@@ -112,7 +112,7 @@
    "text": "b1w0 b1w1 b1w2 b1w3 b1w4 b1w5."
   },
   {
-   "set": "dining_room",
+   "set": "fam_home",
    "place": {
     "mom": [
      0,
@@ -141,7 +141,7 @@
     {
      "at": 0,
      "on": "mom",
-     "size": 0.7,
+     "size": 0.826,
      "height": "chest",
      "az": 20,
      "punch": "w1"
@@ -203,7 +203,7 @@
    "text": "b2w0 b2w1 b2w2 b2w3 b2w4 b2w5."
   },
   {
-   "set": "dining_room",
+   "set": "fam_home",
    "place": {},
    "do": [],
    "shots": [
@@ -213,7 +213,7 @@
       "x": 0,
       "y": -1
      },
-     "size": 0.7,
+     "size": 0.826,
      "height": "chest",
      "az": 0
     }
@@ -306,7 +306,7 @@
     {
      "at": 0,
      "on": "me",
-     "size": 0.7,
+     "size": 0.826,
      "height": "chest",
      "az": -25,
      "punch": "w3"
@@ -386,7 +386,7 @@
     {
      "at": 0,
      "on": "me",
-     "size": 0.7,
+     "size": "medium",
      "height": "ground",
      "az": 10,
      "punch": "w0"
@@ -448,7 +448,7 @@
    "text": "b5w0 b5w1 b5w2 b5w3 b5w4 b5w5."
   },
   {
-   "set": "dining_room",
+   "set": "fam_home",
    "place": {
     "mom": [
      0,
@@ -474,7 +474,7 @@
     {
      "at": 0,
      "on": "mom",
-     "size": 1.0,
+     "size": 1.18,
      "height": "chest",
      "az": -10,
      "move": "push",

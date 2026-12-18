@@ -146,7 +146,7 @@ def fabric(kind, base, u, v, S=None, spec=None):
         out[a > 0.45] = cols[1]; out[b2 > 0.7] = cols[2]; out[(a < -0.8)] = cols[3]
         return out
     if kind == 'knit':                       # ribbed knit (sweaters, beanies)
-        k = 1.0 + 0.07 * np.sin(u * 2 * np.pi * 9) + 0.03 * np.sin(v * 2 * np.pi * 22)
+        k = 1.0 + 0.16 * np.sin(u * 2 * np.pi * 9) + 0.05 * np.sin(v * 2 * np.pi * 22)   # deep ribs (12-18)
         return np.clip(base[None, :] * k[:, None], 0, 1)
     if kind == 'fleece':                     # soft hoodie cotton: gentle mottling
         k = 1.0 + 0.035 * _noise(u, v, 14, 2)
@@ -277,6 +277,39 @@ def detail_bottom(part, x, y, z, nz, ny, S):
     return _apply_fabric(out, b.get('fabric', 'denim' if style == 'jeans' else 'fleece'), base, x, y, z, nz, ny, b)
 
 
+FOLD = float(os.environ.get('FOLD', '2.0'))     # owner 12-18: competitors' clothes have deep baked shading
+
+
+def wrinkles(part, pos, nz, lo, hi):
+    """Roblox-clothing style baked shading (v2, 12-18): darker edges (ambient occlusion), diagonal sleeve and
+    armpit wrinkles, bunched waist and knee wrinkles, a soft top light. Multiplier per texel."""
+    x, y, z = pos[:, 0], pos[:, 1], pos[:, 2]
+    span = np.maximum(hi - lo, 1e-6)
+    ux = (x - lo[0]) / span[0]; uy = (y - lo[1]) / span[1]; uz = (z - lo[2]) / span[2]
+    side = np.abs(nz) <= 0.5
+    a = np.where(side, uz, ux)                      # across the face
+    e = np.minimum(np.minimum(a, 1 - a), np.minimum(uy, 1 - uy))
+    k = 1.0 - 0.16 * np.exp(-e / 0.06)               # edge occlusion
+    k += 0.06 * (uy - 0.5)                           # light from above
+    if part in ('left_arm', 'right_arm'):
+        for c in (0.18, 0.42, 0.66):                 # diagonal sleeve creases
+            d = (uy - c) + 0.35 * (a - 0.5)
+            k -= 0.07 * np.exp(-(d / 0.025) ** 2) * (uy > 0.12)
+        k -= 0.10 * np.exp(-((uy - 0.9) / 0.05) ** 2) * side   # armpit
+    elif part == 'torso':
+        for c, w in ((0.12, 0.03), (0.2, 0.025)):     # waist bunching
+            k -= 0.08 * np.exp(-((uy - c) / w) ** 2) * (1 - 0.6 * np.abs(a - 0.5) * 2)
+        for sgn in (-1, 1):                           # pull lines from the armpits
+            d = (uy - 0.72) - sgn * 0.6 * (a - (0.5 + sgn * 0.5))
+            k -= 0.06 * np.exp(-(d / 0.03) ** 2) * (np.abs(a - (0.5 + sgn * 0.5)) < 0.3)
+    else:
+        for c in (0.42, 0.5, 0.58):                  # knee wrinkles
+            d = (uy - c) + 0.05 * np.sin(a * 6.0)
+            k -= 0.035 * np.exp(-(d / 0.02) ** 2)
+        k -= 0.08 * np.exp(-((uy - 0.08) / 0.05) ** 2)   # stacked hem
+    return 1.0 + (k - 1.0) * FOLD
+
+
 def folds(part, pos, nz):
     """Soft fabric creases so clothes don't look flat: elbow/knee bands and a waist line (multiplier)."""
     x, y = pos[:, 0], pos[:, 1]
@@ -293,12 +326,13 @@ def folds(part, pos, nz):
     return k
 
 
-def paint(av, S, scale=3):
+def paint(av, S, scale=4):
     W, H = outfit.ATLAS_W * scale, outfit.ATLAS_H * scale
     img = np.zeros((H, W, 3)); filled = np.zeros((H, W), bool)
     for pname, part in PMAP.items():
         p = av['parts'][pname]; V, N, T = np.array(p['verts'], float), np.array(p['normals'], float), np.array(p['uvs'], float)
         P = T * np.array([W, H]); fn = detail_top if part in ('torso', 'left_arm', 'right_arm') else detail_bottom
+        lo, hi = V.min(axis=0), V.max(axis=0)
         for f in p['faces']:
             (x0, y0), (x1, y1), (x2, y2) = P[f[0]], P[f[1]], P[f[2]]
             area = (x1 - x0) * (y2 - y0) - (x2 - x0) * (y1 - y0)
@@ -312,7 +346,8 @@ def paint(av, S, scale=3):
             b0, b1, b2 = w0[m][:, None], w1[m][:, None], w2[m][:, None]
             pos = b0 * V[f[0]] + b1 * V[f[1]] + b2 * V[f[2]]; nrm = N[f[0]]
             col = fn(part, pos[:, 0], pos[:, 1], pos[:, 2], np.full(len(pos), nrm[2]), np.full(len(pos), nrm[1]), S)
-            k = (1.0 - 0.10 * (1 - (pos[:, 1] + 1) / 2) - (0.05 if abs(nrm[0]) > 0.5 else 0.0)) * folds(part, pos, np.full(len(pos), nrm[2]))
+            k = (1.0 - 0.10 * (1 - (pos[:, 1] + 1) / 2) - (0.05 if abs(nrm[0]) > 0.5 else 0.0)) * folds(part, pos, np.full(len(pos), nrm[2])) * np.where(np.abs(col - outfit.rgb(S.get('skin', '#F2CBA6'))[None, :]).max(axis=1) < 0.07, 1.0,
+                                                                     wrinkles(part, pos, np.full(len(pos), nrm[2]), lo, hi))
             yy, xx = np.nonzero(m); img[yy + ya, xx + xa] = col * k[:, None]; filled[yy + ya, xx + xa] = True
     img += np.random.RandomState(7).normal(0, 0.006, img.shape[:2])[:, :, None] * filled[:, :, None]
     for _ in range(10):

@@ -1,0 +1,25 @@
+{
+  "use": "family home, kitchen, dining table, living room, everyday family skit",
+  "look": "room",
+  "surface": "wood",
+  "ambience": null,
+  "stage": [
+    -10,
+    -2,
+    10,
+    6
+  ],
+  "lanes": [],
+  "spots": [
+    [
+      -12,
+      4,
+      140
+    ],
+    [
+      12.5,
+      6,
+      200
+    ]
+  ]
+}

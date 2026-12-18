@@ -39,7 +39,7 @@
     {
      "at": 0,
      "on": "me",
-     "size": 0.7,
+     "size": 0.826,
      "height": "chest",
      "az": 0,
      "follow": true
@@ -53,7 +53,7 @@
    "text": "b0w0 b0w1 b0w2 b0w3 b0w4 b0w5 b0w6."
   },
   {
-   "set": "dining_room",
+   "set": "fam_home",
    "place": {
     "me": [
      3,
@@ -82,7 +82,7 @@
     {
      "at": 0,
      "on": "me",
-     "size": 1.0,
+     "size": 1.18,
      "height": "chest",
      "az": 0,
      "follow": true
@@ -108,7 +108,7 @@
    "text": "b1w0 b1w1 b1w2 b1w3 b1w4 b1w5 b1w6."
   },
   {
-   "set": "dining_room",
+   "set": "fam_home",
    "place": {
     "me": [
      3,
@@ -133,7 +133,7 @@
     {
      "at": 0,
      "on": "me",
-     "size": 1.0,
+     "size": 1.18,
      "height": "chest",
      "az": -10,
      "punch": "w0"
@@ -154,7 +154,7 @@
    "text": "b2w0 b2w1 b2w2 b2w3 b2w4."
   },
   {
-   "set": "dining_room",
+   "set": "fam_home",
    "place": {
     "gpa": [
      -8,
@@ -229,7 +229,7 @@
       "mom",
       "sis"
      ],
-     "size": 0.7,
+     "size": 0.826,
      "height": "chest",
      "az": 0,
      "punch": "w0"
@@ -249,7 +249,7 @@
    "text": "b3w0 b3w1 b3w2 b3w3 b3w4 b3w5 b3w6."
   },
   {
-   "set": "dining_room",
+   "set": "fam_home",
    "place": {
     "gpa": [
      -8,
@@ -324,7 +324,7 @@
     {
      "at": 0,
      "on": "mom",
-     "size": 1.0,
+     "size": 1.18,
      "height": "chest",
      "az": 0,
      "punch": "w1"
@@ -337,7 +337,7 @@
    "text": "b4w0 b4w1 b4w2 b4w3 b4w4."
   },
   {
-   "set": "dining_room",
+   "set": "fam_home",
    "place": {
     "me": [
      3,
@@ -357,7 +357,7 @@
     {
      "at": 0,
      "on": "me",
-     "size": 1.0,
+     "size": 1.18,
      "height": "chest",
      "az": 0,
      "punch": "w1"
@@ -370,7 +370,7 @@
    "text": "b5w0 b5w1 b5w2 b5w3 b5w4 b5w5."
   },
   {
-   "set": "dining_room",
+   "set": "fam_home",
    "place": {
     "gpa": [
      -8,
@@ -460,7 +460,7 @@
       "mom",
       "sis"
      ],
-     "size": 0.7,
+     "size": 0.826,
      "height": "high",
      "az": 0,
      "punch": "w1"
