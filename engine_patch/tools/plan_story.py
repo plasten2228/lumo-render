@@ -838,8 +838,14 @@ def build_beat(plan, i):
         # simple boxes: {"pos": [x, y, z_bottom], "size": [...], "color"}
         nm = pr.get("name")
         said = bool(nm) and any(re.search(r"\b%s" % re.escape(w), b["text"].lower()) for w in nm.lower().split())
-        S.props.append(dict(kind="box", pos=tuple(pr["pos"]), size=tuple(pr["size"]), color=pr.get("color", "#a3a2a5"),
-                            yaw=pr.get("yaw", 0), name=nm, said=said))
+        bx = dict(kind="box", pos=tuple(pr["pos"]), size=tuple(pr["size"]), color=pr.get("color", "#a3a2a5"),
+                  yaw=pr.get("yaw", 0), name=nm, said=said)
+        if pr.get("show") is not None or pr.get("hide") is not None:      # {"show": "w3", "hide": "w9"}
+            sh0 = at(pr["show"]) if pr.get("show") is not None else 0.0
+            bx["vis"] = [[0.0, sh0 <= 0.0]] + ([[sh0, True]] if sh0 > 0 else [])
+            if pr.get("hide") is not None:
+                bx["vis"].append([at(pr["hide"]), False])
+        S.props.append(bx)
     # extras
     info = setinfo.get(S.set)
     life = b.get("life", [4, 2] if info.get("lanes") else [0, 0])

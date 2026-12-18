@@ -1,0 +1,1287 @@
+{
+ "cast": {
+  "me": "hero_volt",
+  "finn": "ben",
+  "cap": "jax",
+  "cap2": "red",
+  "kai": "kai",
+  "ivy": "ivy",
+  "mia": "mia",
+  "skye": "skye"
+ },
+ "beats": [
+  {
+   "set": "playground",
+   "place": {
+    "cap": [
+     -5.0,
+     0.5,
+     -20
+    ],
+    "kai": [
+     0,
+     -4.0,
+     0
+    ],
+    "cap2": [
+     5.0,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "cap",
+     "do": "point",
+     "xy": [
+      0,
+      -4
+     ],
+     "at": "w0",
+     "face": "smug"
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "scream",
+     "at": "w0"
+    },
+    {
+     "who": "kai",
+     "do": "vanish",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "cap",
+      "kai",
+      "cap2"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "LAST",
+     "over": "cap2",
+     "show": "w6",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "team": "captains picking",
+    "disappears": "poof, the kid is gone",
+    "picked": "the captain points"
+   },
+   "text": "In this world, the last kid picked for a team disappears."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "ivy": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "mia": [
+     2.6,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w1",
+     "face": "terror"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w2",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ivy",
+      "mia"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "GYM",
+     "over": "ivy",
+     "show": "w1",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "class": "the schoolyard"
+   },
+   "text": "So gym class is the scariest class."
+  },
+  {
+   "set": "park",
+   "place": {
+    "kai": [
+     -3.0,
+     -6.0,
+     0
+    ],
+    "skye": [
+     3.0,
+     -8.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      -3.0,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "skye",
+     "do": "run",
+     "to": [
+      3.0,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "angry",
+     "at": "w0"
+    },
+    {
+     "who": "skye",
+     "do": "face",
+     "face": "angry",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "skye"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "SUMMER",
+     "over": "kai",
+     "show": "w3",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "train": "they sprint laps"
+   },
+   "text": "Kids train all summer."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "mia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NOT LAST",
+     "over": "mia",
+     "show": "w4",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "wants": "pleading hands"
+   },
+   "text": "Nobody wants to be last."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w1",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.7,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "#2 LAST",
+     "over": "me",
+     "show": "w3",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "second": "the #2 LAST sign",
+    "last": "the #2 LAST sign"
+   },
+   "text": "I'm always second to last."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "me": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "finn": [
+     2.6,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sad",
+     "at": "w0"
+    },
+    {
+     "who": "finn",
+     "do": "wave",
+     "at": "w5",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "finn"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "FINN",
+     "over": "finn",
+     "show": "w5",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "text": "The kid after me is Finn."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "finn": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "finn",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "shock"
+    },
+    {
+     "who": "finn",
+     "do": "fall_back",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "finn",
+     "size": 0.7,
+     "height": "chest",
+     "az": 15,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "bodyfall",
+     "w2",
+     0.7
+    ]
+   ],
+   "not_shown": {
+    "catch": "he misses and falls over"
+   },
+   "text": "He can't catch."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "finn": [
+     0,
+     -5.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "finn",
+     "do": "run",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "finn",
+     "do": "fall",
+     "at": "w2",
+     "face": "dizzy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "finn",
+     "size": "wide",
+     "height": "chest",
+     "az": -15,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "bodyfall",
+     "w2",
+     0.7
+    ]
+   ],
+   "not_shown": {
+    "run": "he trips while running"
+   },
+   "text": "He can't run."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "cap": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "cap2": [
+     2.6,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "cap",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w2",
+     "face": "smug"
+    },
+    {
+     "who": "cap2",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w2",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "cap",
+      "cap2"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "CAPTAIN",
+     "over": "cap",
+     "show": "w2",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "picked": "two captains ready"
+   },
+   "text": "Today, the captains picked."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "cap": [
+     -5.0,
+     0.5,
+     -20
+    ],
+    "ivy": [
+     0,
+     0.5,
+     0
+    ],
+    "mia": [
+     4.6,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "cap",
+     "do": "point",
+     "xy": [
+      0,
+      0.5
+     ],
+     "at": "w0",
+     "face": "smug"
+    },
+    {
+     "who": "ivy",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    },
+    {
+     "who": "ivy",
+     "do": "vanish",
+     "at": "w2"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "cap",
+      "ivy",
+      "mia"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "one": "kids leave as they are picked"
+   },
+   "text": "One by one."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "me": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "finn": [
+     2.6,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w2"
+    },
+    {
+     "who": "finn",
+     "do": "face",
+     "face": "terror",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "finn"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "just": "the two of us alone"
+   },
+   "text": "Until it was just me and Finn."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "cap": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "me": [
+     2.6,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "cap",
+     "do": "point",
+     "xy": [
+      2.6,
+      0.5
+     ],
+     "at": "w2",
+     "face": "smug"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "cap",
+      "me"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "The captain pointed at me."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "finn": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "finn",
+     "do": "sink",
+     "to": 2.2,
+     "dur": 1.0,
+     "at": "w1"
+    },
+    {
+     "who": "finn",
+     "do": "face",
+     "face": "cry",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "finn",
+     "size": 0.7,
+     "height": "ground",
+     "az": 15,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "fade": "he sinks into the ground"
+   },
+   "text": "Finn started to fade."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "That's when I realized."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "think",
+     "at": "w1",
+     "face": "hopeful"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "PICKED LAST",
+     "over": "me",
+     "show": "w6",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "disappear": "the PICKED LAST sign"
+   },
+   "text": "You only disappear if you're picked last."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "PICKER",
+     "over": "me",
+     "show": "w3",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "text": "Not if you pick."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "cap": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "me": [
+     2.6,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3",
+     "face": "angry"
+    },
+    {
+     "who": "cap",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "cap",
+      "me"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NOT PLAYING",
+     "over": "me",
+     "show": "w4",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "text": "So I said, I'm not playing."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w1",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "CAPTAIN",
+     "over": "me",
+     "show": "w2",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "text": "I'm a captain."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "me": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "finn": [
+     2.6,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "finn",
+     "do": "sink",
+     "to": 2.2,
+     "dur": 0.01,
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "point",
+     "xy": [
+      2.6,
+      0.5
+     ],
+     "at": "w2",
+     "face": "grin"
+    },
+    {
+     "who": "finn",
+     "do": "pop",
+     "at": "w3",
+     "dur": 0.6
+    },
+    {
+     "who": "finn",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "finn"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "pick": "I point at Finn"
+   },
+   "text": "And I pick Finn."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "finn": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "finn",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "finn",
+     "do": "hop",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "finn",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "STILL HERE",
+     "over": "finn",
+     "show": "w2",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "text": "Finn didn't disappear."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "finn": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "finn",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "finn",
+     "do": "fall_back",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "finn",
+     "size": 0.7,
+     "height": "chest",
+     "az": 15,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "bodyfall",
+     "w3",
+     0.7
+    ]
+   ],
+   "not_shown": {
+    "catch": "he misses again"
+   },
+   "text": "He still can't catch."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "me": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "finn": [
+     2.6,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "finn",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "finn"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "TEAM",
+     "over": "me",
+     "show": "w4",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "text": "But he's on my team."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "me": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "finn": [
+     2.6,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "grin",
+     "at": "w0"
+    },
+    {
+     "who": "finn",
+     "do": "face",
+     "face": "love",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "finn"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "FOREVER",
+     "over": "finn",
+     "show": "w0",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "text": "Forever."
+  }
+ ],
+ "camera": "lively"
+}

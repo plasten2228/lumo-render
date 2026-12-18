@@ -1326,8 +1326,15 @@ def prop(p, fps=24):
     if p.get("kind", "box") == "box":
         sx, sy, sz = p["size"]
         x, y, z = p["pos"]
-        return box(p.get("name") or "prop", (x, y, z + sz / 2), (sx, sy, sz), mat("prop", p.get("color", "#a3a2a5")),
-                   p.get("yaw", 0), bevel=p.get("bevel", 0.05))
+        o = box(p.get("name") or "prop", (x, y, z + sz / 2), (sx, sy, sz), mat("prop", p.get("color", "#a3a2a5")),
+                p.get("yaw", 0), bevel=p.get("bevel", 0.05))
+        if p.get("vis"):                              # timed show / hide (Lumo: a box carrot that appears on a word)
+            o.hide_render = not p["vis"][0][1]
+            o.keyframe_insert("hide_render", frame=0)
+            for t, v in p["vis"]:
+                o.hide_render = not v
+                o.keyframe_insert("hide_render", frame=int(round(t * fps)) + 1)
+        return o
 
 
 # ------------------------------------------------------------------ effects
