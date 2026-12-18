@@ -1,0 +1,1314 @@
+{
+ "cast": {
+  "me": "hero_volt",
+  "rosa": "rosa",
+  "mom": "mom",
+  "teacher": "teacher",
+  "kai": "kai",
+  "jax": "jax"
+ },
+ "beats": [
+  {
+   "set": "school_hall",
+   "place": {
+    "kai": [
+     -2.4,
+     0.5,
+     -10
+    ],
+    "teacher": [
+     2.6,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "point",
+     "at": "w0",
+     "face": "smug"
+    },
+    {
+     "who": "kai",
+     "do": "sink",
+     "to": 2.0,
+     "dur": 0.6,
+     "at": "w4"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "teacher"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "-1 INCH",
+     "over": "kai",
+     "show": "w6",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "tattle": "he points and tells the teacher",
+    "shrink": "he drops lower",
+    "inch": "the -1 INCH sign"
+   },
+   "text": "In this world, every time you tattle, you shrink one inch."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "kai": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "jax": [
+     2.6,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w1",
+     "face": "worried"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w1",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "jax"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "SHHH",
+     "over": "jax",
+     "show": "w2",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "tells": "hands over mouths"
+   },
+   "text": "So nobody tells on anyone."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w1",
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "over": "teacher",
+     "show": "w2",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "text": "Teachers never know anything."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w1",
+     "face": "dizzy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "???",
+     "over": "mom",
+     "show": "w3",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "text": "Moms are always confused."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "me": [
+     -2.4,
+     0.5,
+     -10
+    ],
+    "rosa": [
+     1.6,
+     -0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sus",
+     "at": "w0"
+    },
+    {
+     "who": "rosa",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "rosa",
+     "do": "face",
+     "face": "smug",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "rosa"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "ROSA",
+     "over": "rosa",
+     "show": "w4",
+     "color": "#f472b6",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "rosa": 0.55
+   },
+   "text": "Except my little sister Rosa."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "rosa": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rosa",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "rosa",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "TELLING!",
+     "over": "rosa",
+     "show": "w2",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "rosa": 0.45
+   },
+   "text": "She tattles on everything."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "me": [
+     -2.0,
+     0.5,
+     -10
+    ],
+    "rosa": [
+     1.2,
+     -0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "mug",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "rosa",
+     "do": "face",
+     "face": "smug",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "rosa"
+     ],
+     "size": 0.7,
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "CUP SIZE",
+     "over": "rosa",
+     "show": "w5",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "rosa": 0.3
+   },
+   "not_shown": {
+    "cup": "next to the mug in my hand"
+   },
+   "text": "She's now the size of a cup."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0.0,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "fly",
+     "h": 9.6,
+     "at": 0,
+     "dur": 0.01,
+     "bob": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w4",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      {
+       "x": 0.0,
+       "y": -3.0,
+       "box": [
+        8.0,
+        3.0,
+        15.0
+       ]
+      }
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "name": "roof",
+     "pos": [
+      0.0,
+      -3.0,
+      0
+     ],
+     "size": [
+      7.0,
+      5.0,
+      9.0
+     ],
+     "color": "#b45309"
+    },
+    {
+     "name": "roof top",
+     "pos": [
+      0.0,
+      -3.0,
+      9.0
+     ],
+     "size": [
+      7.6,
+      5.6,
+      0.6
+     ],
+     "color": "#7f1d1d"
+    }
+   ],
+   "not_shown": {
+    "stuck": "he is up on the roof, scared"
+   },
+   "text": "Then one day, I got stuck on the roof."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0.0,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "fly",
+     "h": 9.6,
+     "at": 0,
+     "dur": 0.01,
+     "bob": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "cry",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      {
+       "x": 0.0,
+       "y": -2.0,
+       "box": [
+        3.0,
+        3.0,
+        15.0
+       ]
+      }
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NO MOM",
+     "over": "me",
+     "show": "w1",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "props": [
+    {
+     "name": "roof",
+     "pos": [
+      0.0,
+      -3.0,
+      0
+     ],
+     "size": [
+      7.0,
+      5.0,
+      9.0
+     ],
+     "color": "#b45309"
+    },
+    {
+     "name": "roof top",
+     "pos": [
+      0.0,
+      -3.0,
+      9.0
+     ],
+     "size": [
+      7.6,
+      5.6,
+      0.6
+     ],
+     "color": "#7f1d1d"
+    }
+   ],
+   "not_shown": {
+    "home": "the driveway is empty"
+   },
+   "text": "Mom wasn't home."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     0.0,
+     -2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "fly",
+     "h": 9.6,
+     "at": 0,
+     "dur": 0.01,
+     "bob": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      {
+       "x": 0.0,
+       "y": -3.0,
+       "box": [
+        8.0,
+        3.0,
+        15.0
+       ]
+      }
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "name": "roof",
+     "pos": [
+      0.0,
+      -3.0,
+      0
+     ],
+     "size": [
+      7.0,
+      5.0,
+      9.0
+     ],
+     "color": "#b45309"
+    },
+    {
+     "name": "roof top",
+     "pos": [
+      0.0,
+      -3.0,
+      9.0
+     ],
+     "size": [
+      7.6,
+      5.6,
+      0.6
+     ],
+     "color": "#7f1d1d"
+    }
+   ],
+   "not_shown": {
+    "saw": "no one around"
+   },
+   "text": "Nobody saw me."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "rosa": [
+     3.0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rosa",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "rosa",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sizes": {
+    "rosa": 0.3
+   },
+   "props": [
+    {
+     "name": "roof",
+     "pos": [
+      0.0,
+      -3.0,
+      0
+     ],
+     "size": [
+      7.0,
+      5.0,
+      9.0
+     ],
+     "color": "#b45309"
+    },
+    {
+     "name": "roof top",
+     "pos": [
+      0.0,
+      -3.0,
+      9.0
+     ],
+     "size": [
+      7.6,
+      5.6,
+      0.6
+     ],
+     "color": "#7f1d1d"
+    }
+   ],
+   "text": "Only Rosa."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "rosa": [
+     3.0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rosa",
+     "do": "look",
+     "turn": -30,
+     "at": "w1"
+    },
+    {
+     "who": "rosa",
+     "do": "face",
+     "face": "worried",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "rosa",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sizes": {
+    "rosa": 0.3
+   },
+   "props": [
+    {
+     "name": "roof",
+     "pos": [
+      0.0,
+      -3.0,
+      0
+     ],
+     "size": [
+      7.0,
+      5.0,
+      9.0
+     ],
+     "color": "#b45309"
+    },
+    {
+     "name": "roof top",
+     "pos": [
+      0.0,
+      -3.0,
+      9.0
+     ],
+     "size": [
+      7.6,
+      5.6,
+      0.6
+     ],
+     "color": "#7f1d1d"
+    }
+   ],
+   "text": "She looked at me."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "rosa": [
+     3.0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rosa",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "rosa",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "rosa",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sizes": {
+    "rosa": 0.3
+   },
+   "props": [
+    {
+     "name": "roof",
+     "pos": [
+      0.0,
+      -3.0,
+      0
+     ],
+     "size": [
+      7.0,
+      5.0,
+      9.0
+     ],
+     "color": "#b45309"
+    },
+    {
+     "name": "roof top",
+     "pos": [
+      0.0,
+      -3.0,
+      9.0
+     ],
+     "size": [
+      7.6,
+      5.6,
+      0.6
+     ],
+     "color": "#7f1d1d"
+    }
+   ],
+   "text": "She looked at the phone."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "rosa": [
+     3.0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rosa",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "rosa",
+     "do": "face",
+     "face": "teary",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "rosa",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "1 MORE = GONE",
+     "over": "rosa",
+     "show": "w5",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "rosa": 0.3
+   },
+   "props": [
+    {
+     "name": "roof",
+     "pos": [
+      0.0,
+      -3.0,
+      0
+     ],
+     "size": [
+      7.0,
+      5.0,
+      9.0
+     ],
+     "color": "#b45309"
+    },
+    {
+     "name": "roof top",
+     "pos": [
+      0.0,
+      -3.0,
+      9.0
+     ],
+     "size": [
+      7.6,
+      5.6,
+      0.6
+     ],
+     "color": "#7f1d1d"
+    }
+   ],
+   "not_shown": {
+    "disappear": "the 1 MORE = GONE sign"
+   },
+   "text": "She knew one more tattle could make her disappear."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "rosa": [
+     3.0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rosa",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "rosa",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w1",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "rosa",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "MOM!",
+     "over": "rosa",
+     "show": "w2",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "rosa": 0.3
+   },
+   "props": [
+    {
+     "name": "roof",
+     "pos": [
+      0.0,
+      -3.0,
+      0
+     ],
+     "size": [
+      7.0,
+      5.0,
+      9.0
+     ],
+     "color": "#b45309"
+    },
+    {
+     "name": "roof top",
+     "pos": [
+      0.0,
+      -3.0,
+      9.0
+     ],
+     "size": [
+      7.6,
+      5.6,
+      0.6
+     ],
+     "color": "#7f1d1d"
+    }
+   ],
+   "not_shown": {
+    "called": "phone up to talk"
+   },
+   "text": "She called Mom anyway."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "ROOF?!",
+     "over": "mom",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "told": "Mom hears it on the phone"
+   },
+   "text": "She told her everything."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "rosa": [
+     3.0,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "rosa",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "rosa",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "rosa",
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "+1 INCH",
+     "over": "rosa",
+     "show": "w2",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "rosa": 0.8
+   },
+   "props": [
+    {
+     "name": "roof",
+     "pos": [
+      0.0,
+      -3.0,
+      0
+     ],
+     "size": [
+      7.0,
+      5.0,
+      9.0
+     ],
+     "color": "#b45309"
+    },
+    {
+     "name": "roof top",
+     "pos": [
+      0.0,
+      -3.0,
+      9.0
+     ],
+     "size": [
+      7.6,
+      5.6,
+      0.6
+     ],
+     "color": "#7f1d1d"
+    }
+   ],
+   "not_shown": {
+    "grew": "she is big again"
+   },
+   "text": "And she grew."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "rosa": [
+     2.4,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w1",
+     "face": "love"
+    },
+    {
+     "who": "rosa",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w3",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "rosa"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "HELPING",
+     "over": "rosa",
+     "show": "w3",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "rosa": 0.8
+   },
+   "not_shown": {
+    "telling": "the HELPING sign",
+    "tattling": "the HELPING sign"
+   },
+   "text": "Because telling to help someone isn't tattling."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "me": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "rosa": [
+     2.2,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "rosa",
+     "do": "face",
+     "face": "grin",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "rosa"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sizes": {
+    "rosa": 0.8
+   },
+   "not_shown": {
+    "telling": "they are safe and happy"
+   },
+   "text": "It's just telling."
+  }
+ ],
+ "camera": "lively"
+}

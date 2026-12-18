@@ -1,0 +1,1176 @@
+{
+ "cast": {
+  "me": "hero_volt",
+  "ava": "mia",
+  "teacher": "teacher",
+  "kai": "kai",
+  "ivy": "ivy",
+  "jax": "jax"
+ },
+ "beats": [
+  {
+   "set": "cafeteria",
+   "place": {
+    "kai": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "ivy": [
+     2.6,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "terror"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "kai",
+     "do": "sink",
+     "to": 7.0,
+     "dur": 1.2,
+     "at": "w2"
+    },
+    {
+     "who": "kai",
+     "do": "vanish",
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ivy",
+      {
+       "x": -2.6,
+       "y": 0.5,
+       "box": [
+        2.5,
+        3.0,
+        5.0
+       ]
+      }
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "INVISIBLE",
+     "over": "kai",
+     "show": "w9",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "class": "the classroom",
+    "never": "his hand stays down",
+    "invisible": "he fades out with a poof"
+   },
+   "text": "In this world, kids who never raise their hand in class turn invisible."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "kai": [
+     -5.6,
+     0.5,
+     -15
+    ],
+    "ivy": [
+     0,
+     0.5,
+     0
+    ],
+    "jax": [
+     5.6,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "happy"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "ivy",
+      "jax"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "ALWAYS",
+     "over": "ivy",
+     "show": "w4",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "text": "So every hand is always up."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "talk"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "WHY?",
+     "over": "jax",
+     "show": "w1",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "text": "Kids ask everything."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "pose",
+     "pose": "facepalm",
+     "at": "w2",
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "TIRED",
+     "over": "teacher",
+     "show": "w4",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "text": "Even the teacher is tired."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "blushing",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.7,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "QUIET",
+     "over": "me",
+     "show": "w3",
+     "color": "#60a5fa",
+     "size": 0.7
+    }
+   ],
+   "text": "I'm the quiet kid."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "me": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "ivy": [
+     2.6,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w1",
+     "face": "worried"
+    },
+    {
+     "who": "ivy",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "ivy"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "raised": "his arms stay crossed"
+   },
+   "text": "I never raised my hand."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sad",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "me",
+     "show": "w1",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "text": "Not once."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sink",
+     "to": 1.2,
+     "dur": 0.5,
+     "at": "w2"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.7,
+     "height": "ground",
+     "az": 15,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "MONDAY",
+     "over": "me",
+     "show": "w0",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "invisible": "the part of him that is gone is under the floor line",
+    "feet": "his feet are gone below the floor",
+    "gone": "feet gone"
+   },
+   "text": "Monday, my feet were gone."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sink",
+     "to": 1.2,
+     "dur": 0.01,
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "sink",
+     "to": 2.6,
+     "dur": 0.4,
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.7,
+     "height": "ground",
+     "az": -15,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "TUESDAY",
+     "over": "me",
+     "show": "w0",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "invisible": "the part of him that is gone is under the floor line",
+    "legs": "his legs are gone"
+   },
+   "text": "Tuesday, my legs."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sink",
+     "to": 2.6,
+     "dur": 0.01,
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "sink",
+     "to": 4.2,
+     "dur": 0.5,
+     "at": "w2"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "cry",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.7,
+     "height": "ground",
+     "az": 0,
+     "punch": "w5"
+    },
+    {
+     "at": "w3",
+     "on": [
+      {
+       "x": 0,
+       "y": 0.5,
+       "box": [
+        3.0,
+        3.0,
+        1.8
+       ]
+      }
+     ],
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "FRIDAY",
+     "over": "me",
+     "show": "w1",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "invisible": "the part of him that is gone is under the floor line",
+    "head": "only his head is above the floor"
+   },
+   "text": "By Friday, only my head was left."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "ava": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "teacher": [
+     2.6,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "ava",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "worried"
+    },
+    {
+     "who": "ava",
+     "do": "point",
+     "xy": [
+      0,
+      -4
+     ],
+     "at": "w7",
+     "face": "talk"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ava",
+      "teacher"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "AVA",
+     "over": "ava",
+     "show": "w2",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "call": "she points at my seat"
+   },
+   "text": "My friend Ava asked the teacher to call on me."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "teacher": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "me": [
+     2.6,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sink",
+     "to": 7.0,
+     "dur": 0.01,
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "sus",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "teacher",
+      "me"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "?",
+     "over": "me",
+     "show": "w2",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "see": "my seat looks empty",
+    "me": "an empty spot with a ? over it"
+   },
+   "text": "But nobody could see me."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sink",
+     "to": 4.2,
+     "dur": 0.01,
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      {
+       "x": 0,
+       "y": 0.5,
+       "box": [
+        3.0,
+        3.0,
+        1.8
+       ]
+      }
+     ],
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "invisible": "the part of him that is gone is under the floor line"
+   },
+   "text": "Then I realized."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sink",
+     "to": 4.2,
+     "dur": 0.01,
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "think",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      {
+       "x": 0,
+       "y": 0.5,
+       "box": [
+        3.0,
+        3.0,
+        1.8
+       ]
+      }
+     ],
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "world_az": true,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "SMART?",
+     "over": "me",
+     "show": "w4",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "invisible": "the part of him that is gone is under the floor line",
+    "question": "the SMART? sign"
+   },
+   "text": "I don't need a smart question."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sink",
+     "to": 4.2,
+     "dur": 0.01,
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "hopeful",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      {
+       "x": 0,
+       "y": 0.5,
+       "box": [
+        3.0,
+        3.0,
+        1.8
+       ]
+      }
+     ],
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "1 QUESTION",
+     "over": "me",
+     "show": "w2",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "invisible": "the part of him that is gone is under the floor line"
+   },
+   "text": "I need one question."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sink",
+     "to": 2.6,
+     "dur": 0.01,
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "angry"
+    },
+    {
+     "who": "me",
+     "do": "pop",
+     "at": "w7",
+     "dur": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "invisible": "the part of him that is gone is under the floor line",
+    "see": "he rises as his hand goes up",
+    "through": "he rises as his hand goes up"
+   },
+   "text": "So I raised my see-through hand as high as I could."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "me": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "teacher": [
+     2.6,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "talk"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "teacher"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "And I asked it."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "blushing"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "BATHROOM?",
+     "over": "me",
+     "show": "w4",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "bathroom": "the BATHROOM? sign",
+    "go": "he asks with his hand up"
+   },
+   "text": "Can I go to the bathroom?"
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "kai": [
+     -4.6,
+     0.5,
+     -15
+    ],
+    "ava": [
+     0,
+     0.5,
+     0
+    ],
+    "jax": [
+     4.6,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    },
+    {
+     "who": "ava",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    },
+    {
+     "who": "jax",
+     "do": "hop",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "ava",
+      "jax"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "HAHA",
+     "over": "ava",
+     "show": "w1",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "text": "Everyone laughed."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "ava": [
+     -2.6,
+     0.5,
+     -10
+    ],
+    "me": [
+     2.4,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "grin"
+    },
+    {
+     "who": "ava",
+     "do": "face",
+     "face": "love",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ava",
+      "me"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "SEEN",
+     "over": "me",
+     "show": "w3",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "text": "But everyone could see me."
+  }
+ ],
+ "camera": "lively"
+}

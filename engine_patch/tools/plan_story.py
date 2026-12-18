@@ -596,6 +596,11 @@ def build_beat(plan, i):
                 A.pose(a, t, {"rarm.swing": 88, "rarm.raise": -4}, face=d.get("face"))
                 if t_end < dur - 0.2:
                     A.pose(a, t_end, {"rarm.swing": 0, "rarm.raise": 0})
+        elif verb == "flash":                        # lightning: a white (or tinted) flash over the frame + thunder
+            S.effect(t, "flash", color=d.get("color", "#eef4ff"), half=d.get("half", 2.5), peak=d.get("peak", 0.8),
+                     frames=d.get("frames", 7))
+            if d.get("sound", True):
+                S.effect(t, "sfx", name="thunder", gain=d.get("gain", 0.9))
         elif verb == "selfie":                       # arm up, flash, click, sinks a notch
             A.pose(a, t - 0.25, {"rarm.swing": 150, "rarm.raise": -12, "head.nod": -12, "larm.swing": 0},
                    face=d.get("face", "smug"))

@@ -1,0 +1,1269 @@
+{
+ "cast": {
+  "me": "hero_volt",
+  "big": "remy",
+  "kai": "kai",
+  "ivy": "ivy",
+  "jax": "jax",
+  "mia": "mia"
+ },
+ "beats": [
+  {
+   "set": "playground",
+   "place": {
+    "kai": [
+     -5.0,
+     -5.0,
+     0
+    ],
+    "jax": [
+     5.0,
+     -5.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      -2.6,
+      0.5
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      2.6,
+      0.5
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "angry"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "angry"
+    },
+    {
+     "who": "kai",
+     "do": "fall_back",
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "jax"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "ROCK",
+     "over": "kai",
+     "show": "w6",
+     "color": "#ffffff",
+     "size": 0.7
+    },
+    {
+     "text": "PAPER",
+     "over": "jax",
+     "show": "w8",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "bodyfall",
+     "w5",
+     0.8
+    ]
+   ],
+   "not_shown": {
+    "fight": "two kids face off",
+    "scissors": "the signs over their hands"
+   },
+   "text": "In this world, every fight ends with rock, paper, scissors."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "lie",
+     "x": 0,
+     "y": 0.5,
+     "z": 0.0,
+     "yaw": 0,
+     "face": "dizzy",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": 0.7,
+     "height": "high",
+     "az": 15,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "LOSER",
+     "over": "kai",
+     "show": "w1",
+     "color": "#ef4444",
+     "size": 0.7,
+     "z": 2
+    }
+   ],
+   "not_shown": {
+    "turns": "flat as paper on the ground",
+    "beat": "the paper won"
+   },
+   "text": "And the loser turns into what beat them."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "ivy": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "lie",
+     "x": 0,
+     "y": 0.5,
+     "z": 0.0,
+     "yaw": 0,
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ivy",
+     "size": 0.7,
+     "height": "high",
+     "az": -15,
+     "punch": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "7 DAYS",
+     "over": "ivy",
+     "show": "w5",
+     "color": "#ffffff",
+     "size": 0.7,
+     "z": 2
+    }
+   ],
+   "not_shown": {
+    "paper": "flat like paper",
+    "flat": "lying flat",
+    "week": "the 7 DAYS sign"
+   },
+   "text": "Lose to paper, you're flat for a week."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "blank"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "still": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "STONE",
+     "over": "jax",
+     "show": "w2",
+     "color": "#9ca3af",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "rock": "frozen like a statue",
+    "move": "he stays frozen"
+   },
+   "text": "Lose to rock, you can't move."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w1",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.7,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NEVER LOST",
+     "over": "me",
+     "show": "w2",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "text": "I've never lost."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w0",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Not once."
+  },
+  {
+   "set": "playground",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "200 WINS",
+     "over": "me",
+     "show": "w2",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "text": "Two hundred wins."
+  },
+  {
+   "set": "park",
+   "place": {
+    "me": [
+     -2.4,
+     0.5,
+     -15
+    ],
+    "big": [
+     2.4,
+     -6.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "big",
+     "do": "walk",
+     "to": [
+      2.8,
+      0.5
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "big",
+     "do": "pose",
+     "pose": "point",
+     "at": "w6",
+     "face": "angry"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "big"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "BIGGEST",
+     "over": "big",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "big": 1.35
+   },
+   "not_shown": {
+    "school": "the schoolyard",
+    "challenged": "he points at me"
+   },
+   "text": "Then the biggest kid in school challenged me."
+  },
+  {
+   "set": "park",
+   "place": {
+    "big": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "big",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w1",
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "big",
+     "size": 1.0,
+     "height": "chest",
+     "az": -15,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NEVER LOST",
+     "over": "big",
+     "show": "w2",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "big": 1.35
+   },
+   "text": "He's never lost either."
+  },
+  {
+   "set": "park",
+   "place": {
+    "me": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "big": [
+     2.8,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "angry"
+    },
+    {
+     "who": "big",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "big"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "3...2...1",
+     "over": "me",
+     "show": "w0",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "big": 1.35
+   },
+   "not_shown": {
+    "rock": "they shake their fists",
+    "paper": "they shake their fists",
+    "scissors": "they shake their fists"
+   },
+   "text": "Rock, paper, scissors."
+  },
+  {
+   "set": "park",
+   "place": {
+    "me": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "big": [
+     2.8,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "angry"
+    },
+    {
+     "who": "big",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "big"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "ROCK",
+     "over": "me",
+     "show": "w0",
+     "color": "#9ca3af",
+     "size": 0.7
+    },
+    {
+     "text": "ROCK",
+     "over": "big",
+     "show": "w2",
+     "color": "#9ca3af",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "big": 1.35
+   },
+   "not_shown": {
+    "rock": "the ROCK signs"
+   },
+   "text": "Rock and rock."
+  },
+  {
+   "set": "park",
+   "place": {
+    "big": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "big",
+     "do": "face",
+     "face": "furious",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "big",
+     "size": "xclose",
+     "height": "chest",
+     "az": 15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "AGAIN",
+     "over": "big",
+     "show": "w0",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "big": 1.35
+   },
+   "text": "Again."
+  },
+  {
+   "set": "park",
+   "place": {
+    "me": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "big": [
+     2.8,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "worried"
+    },
+    {
+     "who": "big",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "big"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "PAPER",
+     "over": "me",
+     "show": "w0",
+     "color": "#ffffff",
+     "size": 0.7
+    },
+    {
+     "text": "PAPER",
+     "over": "big",
+     "show": "w2",
+     "color": "#ffffff",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "big": 1.35
+   },
+   "not_shown": {
+    "paper": "the PAPER signs"
+   },
+   "text": "Paper and paper."
+  },
+  {
+   "set": "park",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "angry",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "xclose",
+     "height": "chest",
+     "az": -15,
+     "whip": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "AGAIN",
+     "over": "me",
+     "show": "w0",
+     "color": "#ef4444",
+     "size": 0.7
+    }
+   ],
+   "text": "Again."
+  },
+  {
+   "set": "park",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": 0,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "That's when I realized."
+  },
+  {
+   "set": "park",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "think",
+     "at": "w1",
+     "face": "hopeful"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NO LOSER",
+     "over": "me",
+     "show": "w4",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "not_shown": {
+    "changes": "the NO LOSER sign"
+   },
+   "text": "If nobody loses, nobody changes."
+  },
+  {
+   "set": "park",
+   "place": {
+    "me": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "big": [
+     2.8,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "smug"
+    },
+    {
+     "who": "big",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w2",
+     "face": "furious"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "big"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "SAME",
+     "over": "me",
+     "show": "w4",
+     "color": "#4ade80",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "big": 1.35
+   },
+   "not_shown": {
+    "picking": "same throw every time",
+    "picked": "same throw every time"
+   },
+   "text": "So I kept picking what he picked."
+  },
+  {
+   "set": "park",
+   "place": {
+    "me": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "big": [
+     2.8,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "grin"
+    },
+    {
+     "who": "big",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "big"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": -15,
+     "world_az": true,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "50 TIES",
+     "over": "me",
+     "show": "w0",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "big": 1.35
+   },
+   "text": "Fifty ties."
+  },
+  {
+   "set": "park",
+   "place": {
+    "me": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "big": [
+     2.8,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "big",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "big"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 15,
+     "world_az": true,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "100 TIES",
+     "over": "big",
+     "show": "w1",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "big": 1.35
+   },
+   "look": "dusk",
+   "not_shown": {
+    "hundred": "the 100 TIES sign, now evening"
+   },
+   "text": "A hundred ties."
+  },
+  {
+   "set": "park",
+   "place": {
+    "me": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NOT OVER",
+     "over": "me",
+     "show": "w5",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "look": "dusk",
+   "not_shown": {
+    "rule": "he explains, pointing",
+    "game": "the NOT OVER sign",
+    "loses": "the NOT OVER sign"
+   },
+   "text": "The rule says the game isn't over until someone loses."
+  },
+  {
+   "set": "park",
+   "place": {
+    "me": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "big": [
+     2.8,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "big",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3",
+     "face": "love"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "big"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "BFF",
+     "over": "big",
+     "show": "w4",
+     "color": "#f472b6",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "big": 1.35
+   },
+   "look": "dusk",
+   "text": "So now we're best friends."
+  },
+  {
+   "set": "park",
+   "place": {
+    "me": [
+     -2.6,
+     0.5,
+     -15
+    ],
+    "big": [
+     2.8,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "big",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w0",
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "big"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "TIE #9,999",
+     "over": "me",
+     "show": "w1",
+     "color": "#facc15",
+     "size": 0.7
+    }
+   ],
+   "sizes": {
+    "big": 1.35
+   },
+   "look": "night",
+   "not_shown": {
+    "playing": "still throwing at night"
+   },
+   "text": "Still playing."
+  }
+ ],
+ "camera": "lively"
+}
