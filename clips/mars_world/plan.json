@@ -115,9 +115,9 @@
     {
      "at": 0,
      "on": "dex",
-     "size": 1.0,
+     "size": 0.7,
      "height": "chest",
-     "az": 20,
+     "az": -25,
      "whip": true
     }
    ],
@@ -185,7 +185,7 @@
   {
    "set": "mars",
    "place": {
-    "milo": [
+    "dex": [
      0,
      0.5,
      0
@@ -193,15 +193,15 @@
    },
    "do": [
     {
-     "who": "milo",
+     "who": "dex",
      "do": "hold",
      "item": "air_tank",
      "at": 0
     },
     {
-     "who": "milo",
+     "who": "dex",
      "do": "pose",
-     "pose": "hands_on_face",
+     "pose": "both_arms_up",
      "at": "w6",
      "face": "love"
     }
@@ -209,12 +209,12 @@
    "shots": [
     {
      "at": 0,
-     "on": "milo",
-     "size": 1.0,
+     "on": "dex",
+     "size": 0.7,
      "height": "chest",
      "az": 15,
      "move": "push",
-     "amount": 0.5
+     "amount": 0.3
     }
    ],
    "life": [
@@ -244,10 +244,9 @@
    "do": [
     {
      "who": "rosa",
-     "do": "pose",
-     "pose": "think",
-     "at": "w2",
-     "face": "happy"
+     "do": "face",
+     "face": "happy",
+     "at": "w2"
     }
    ],
    "shots": [
@@ -324,8 +323,8 @@
       "dex",
       "milo"
      ],
-     "size": 0.7,
-     "height": "chest",
+     "size": "wide",
+     "height": "high",
      "az": 0,
      "world_az": true
     }
@@ -1200,7 +1199,7 @@
     {
      "who": "zoe",
      "do": "pose",
-     "pose": "hands_on_face",
+     "pose": "both_arms_up",
      "at": "w1",
      "face": "love"
     }
