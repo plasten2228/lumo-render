@@ -623,7 +623,7 @@
    "place": {
     "remy": [
      0,
-     -6,
+     -4.5,
      0
     ]
    },
@@ -633,7 +633,7 @@
      "do": "walk",
      "to": [
       0,
-      -1.0
+      -2.0
      ],
      "at": 0
     },
@@ -647,6 +647,15 @@
    "shots": [
     {
      "at": 0,
+     "on": "remy",
+     "size": 0.7,
+     "height": "chest",
+     "az": 15,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w4",
      "on": [
       "remy",
       "prop:line"
@@ -815,10 +824,7 @@
    "shots": [
     {
      "at": 0,
-     "on": [
-      "remy",
-      "prop:line"
-     ],
+     "on": "remy",
      "size": 0.7,
      "height": "ground",
      "az": 20,
