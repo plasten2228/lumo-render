@@ -70,6 +70,41 @@ def soft(name, center, size, material, bevel=0.3, subdiv=2, wrinkle=0.0, seed=0)
     return ob
 
 
+
+def photo(name, img, center, w, h, facing="+y"):
+    """A framed photo print: an image plane (UV-mapped) facing +x/-x/+y/-y, centred on center."""
+    cx, cy, cz = center
+    a, b = w / 2, h / 2
+    if facing in ("+y", "-y"):
+        sg = 1 if facing == "+y" else -1
+        v = [(cx - a * sg, cy, cz - b), (cx + a * sg, cy, cz - b), (cx + a * sg, cy, cz + b), (cx - a * sg, cy, cz + b)]
+    else:
+        sg = 1 if facing == "+x" else -1
+        v = [(cx, cy + a * sg, cz - b), (cx, cy - a * sg, cz - b), (cx, cy - a * sg, cz + b), (cx, cy + a * sg, cz + b)]
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(v, [], [(0, 1, 2, 3)])
+    uv = me.uv_layers.new(name="UVMap")
+    im = bpy.data.images.load(os.path.join(TEX, "photos", img + "_col.jpg"), check_existing=True)
+    iw, ih = im.size[0] or 1, im.size[1] or 1
+    r = (w / h) / (iw / ih)                       # crop the image to the frame's shape (no stretching)
+    su, sv = (1.0, 1.0 / r) if r > 1 else (r, 1.0)
+    u0, v0 = (1 - su) / 2, (1 - sv) * 0.8         # keep the top (faces) when cropping height
+    for i, c in enumerate(((u0, v0), (u0 + su, v0), (u0 + su, v0 + sv), (u0, v0 + sv))):
+        uv.data[i].uv = c
+    m = bpy.data.materials.new(name + "_m")
+    m.use_nodes = True
+    nt = m.node_tree
+    bs = nt.nodes["Principled BSDF"]
+    bs.inputs["Roughness"].default_value = 0.35
+    tx = nt.nodes.new("ShaderNodeTexImage")
+    tx.image = im
+    nt.links.new(tx.outputs["Color"], bs.inputs["Base Color"])
+    me.materials.append(m)
+    ob = bpy.data.objects.new(name, me)
+    bpy.context.scene.collection.objects.link(ob)
+    return ob
+
+
 def tmat(name, kind, tile=8.0, tint=None, tint_mix=0.0, rough=0.7, normal=0.5, bright=0.0, metal=0.0):
     """Image texture in world space with box projection (works on floors AND walls of merged batches)."""
     m = bpy.data.materials.new(name)
@@ -185,6 +220,10 @@ def build(rng, lk):
         B.box((X0 + 0.35, 2.0, 6.5), (0.15, 7.0, 4.0), frame)            # big picture over the sofa
         B.box((X0 + 0.45, 2.0, 6.5), (0.1, 6.4, 3.4), arts[1])
 
+    for k, (x, z, w, h), who in zip(range(4), ((-3.0, 7.0, 2.2, 2.8), (0.0, 7.4, 2.6, 2.0), (3.0, 7.0, 2.2, 2.8), (0.0, 5.3, 1.6, 1.2)),
+                                    ("dad", "family", "grandpa", "mom")):
+        cutaway([photo("fh_photo%d" % k, who, (x, Y0 + 0.52, z), w - 0.15, h - 0.15, "+y")], (0, Y0, 0), (0, 1, 0))
+    cutaway([photo("fh_photo_big", "family", (X0 + 0.52, 2.0, 6.5), 6.3, 3.3, "+x")], (X0, 0, 0), (1, 0, 0))
     wall_group("fh_back", (0, Y0 - 0.25), (X1 - X0, 0.5), (0, Y0, 0), (0, 1, 0), wall, back)
     wall_group("fh_front", (0, Y1 + 0.25), (X1 - X0, 0.5), (0, Y1, 0), (0, -1, 0), wall)
     wall_group("fh_left", (X0 - 0.25, (Y0 + Y1) / 2), (0.5, Y1 - Y0), (X0, 0, 0), (1, 0, 0), accent, left)
@@ -243,7 +282,7 @@ def build(rng, lk):
     TVB.box((X0 + 1.92, -8.4, 1.0), (0.04, 6.8, 0.05), frame)
     TVB.box((X0 + 0.45, -8.4, 5.4), (0.15, 6.6, 3.8), mat("fh_tvpanel", "#0b0c0f", 0.25))
     TVB.box((X0 + 0.54, -8.4, 5.4), (0.02, 6.4, 3.6), emit_mat("fh_tvscreen", "#2b4f8f", 0.9))
-    TVB.build()
+    cutaway(TVB.build(), (X0, 0, 0), (1, 0, 0))   # hidden when the camera is behind the left wall
     ph("gaming_console", (X0 + 1.2, -6.6), yaw=90, scale=4.0, z=1.8)
     ph("potted_plant_04", (X0 + 1.2, -10.6), scale=4.0, z=1.8)
     ph("potted_plant_02", (X1 - 1.8, 8.6), scale=3.8)

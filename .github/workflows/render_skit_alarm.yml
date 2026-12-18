@@ -45,6 +45,7 @@ jobs:
           mkdir -p /tmp/tse/assets/textures/fabric && cp textures/fabric/*.jpg /tmp/tse/assets/textures/fabric/
           cp textures/home/*.jpg /tmp/tse/assets/textures/
           mkdir -p /tmp/tse/assets/models && cp -r models/* /tmp/tse/assets/models/
+          mkdir -p /tmp/tse/assets/textures/photos && cp textures/photos/*.jpg /tmp/tse/assets/textures/photos/
           cp engine_patch/tools/plan_story.py /tmp/tse/bounce/tools/
           cp cast/specs/lp_*.json /tmp/tse/avatars_classic/
           mkdir -p /tmp/tse/bounce/clips/skit_alarm && cp clips/skit_alarm/* /tmp/tse/bounce/clips/skit_alarm/

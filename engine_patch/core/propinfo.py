@@ -105,7 +105,7 @@ SEATS = {
     "park": {"bench%d" % (i + 1): (x, -4.6, 0.0, 1.45) for i, x in enumerate((-22.0, -6.0, 10.0, 34.0))},
     "school_front": {"bench": (30.0, 3.9, 0.0, 1.6)},
     "bedroom": {"bed": (-5.9, -3.0, -90.0, 2.5)},
-    "fam_bedroom": {"bed": (-5.9, -3.0, -90.0, 2.5)},
+    "fam_bedroom": {"bed": (-8.4, -4.2, 0.0, 2.5)},   # lies along the bed, head on the pillows (y -7)
     "map_room": {"chair": (0.0, -6.4, 0.0, 1.6)},
 }
 SWING_SEATS = ((-2.2, 0.0), (2.2, 0.0))       # seat offsets inside a swing_set prop; seat top 1.66

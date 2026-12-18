@@ -16,7 +16,7 @@ from sets import Batch, mat, emit_mat, plane, cutaway
 _spec = importlib.util.spec_from_file_location("setlib_fam_home_helpers", os.path.join(os.path.dirname(os.path.abspath(__file__)), "fam_home.py"))
 _fh = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(_fh)
-tmat, ph, soft = _fh.tmat, _fh.ph, _fh.soft
+tmat, ph, soft, photo = _fh.tmat, _fh.ph, _fh.soft, _fh.photo
 
 
 def build(rng, lk):
@@ -76,6 +76,10 @@ def build(rng, lk):
         B.box((-6.0, Y - 0.3, 3.9), (3.8, 0.2, 7.8), walnut)
         B.box((-4.7, Y - 0.45, 3.8), (0.25, 0.2, 0.25), mat("fb_knob", "#c9a227", 0.3))
 
+    cutaway([photo("fb_photo0", "kid", (-7.6, -Y + 0.52, 8.0), 2.05, 2.45, "+y"),
+             photo("fb_photo1", "kid2", (-2.4, -Y + 0.52, 8.0), 2.05, 2.45, "+y")], (0, -Y, 0), (0, 1, 0))
+    cutaway([photo("fb_photo2", "family", (-X + 0.52, -3.0, 6.6), 4.7, 2.3, "+x")], (-X, 0, 0), (1, 0, 0))
+    cutaway([photo("fb_photo3", "sis", (X - 0.52, 2.4, 7.0), 2.0, 2.6, "-x")], (X, 0, 0), (-1, 0, 0))
     wall_group("fb_back", (0, -Y - 0.25), (2 * X, 0.5), (0, -Y, 0), (0, 1, 0), wall, back)
     wall_group("fb_front", (0, Y + 0.25), (2 * X, 0.5), (0, Y, 0), (0, -1, 0), wall, front)
     wall_group("fb_left", (-X - 0.25, 0), (0.5, 2 * Y), (-X, 0, 0), (1, 0, 0), accent, left)
@@ -97,14 +101,14 @@ def build(rng, lk):
     bb.build()
     sheet = mat("fb_sheet", "#f3f1ec", 0.85)
     soft("fb_mattress", (bx, by, 1.45), (6.2, 10.2, 1.1), sheet, bevel=0.35)
-    duvet = tmat("fb_duvet", "sofa", tile=3.0, tint="#6e7f9e", tint_mix=1.0, rough=0.95, normal=0.6)
+    duvet = mat("fb_duvet", "#34445e", 0.95)
     soft("fb_duvet", (bx, by + 1.6, 2.15), (6.6, 7.2, 0.55), duvet, bevel=0.25, wrinkle=0.18)
     soft("fb_fold", (bx, by - 2.2, 2.25), (6.5, 0.9, 0.5), sheet, bevel=0.25, wrinkle=0.08)
     pil = mat("fb_pillow", "#efebe3", 0.9)
     for k, px in enumerate((bx - 1.55, bx + 1.55)):
         soft("fb_pillow%d" % k, (px, by - 4.0, 2.35), (2.7, 1.5, 0.75), pil, bevel=0.35, subdiv=3)
-    soft("fb_cushion", (bx, by - 3.2, 2.45), (1.6, 0.9, 0.9), tmat("fb_cush", "sofa", tile=2.0, tint="#b08a5a", tint_mix=1.0, rough=0.95, normal=0.6), bevel=0.3, subdiv=3)
-    head = tmat("fb_head", "sofa", tile=3.0, tint="#a3a7ad", tint_mix=1.0, rough=0.95, normal=0.7)
+    soft("fb_cushion", (bx, by - 3.2, 2.45), (1.6, 0.9, 0.9), mat("fb_cush", "#c49a3c", 0.9), bevel=0.3, subdiv=3)
+    head = mat("fb_head", "#9a9ea5", 0.95)
     soft("fb_headboard", (bx, -8.5, 3.1), (7.0, 0.7, 5.4), head, bevel=0.35)
     soft("fb_throw", (bx, by + 4.4, 2.3), (6.7, 1.4, 0.35), tmat("fb_throwt", "rug", tile=2.0, tint="#c9b79a", tint_mix=1.0, rough=1.0, normal=0.6), bevel=0.15, wrinkle=0.1)
     ph("painted_wooden_nightstand", (-X + 1.4, -9.0 + 0.2), yaw=180, scale=3.6)   # left of the headboard
