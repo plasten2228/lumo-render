@@ -636,7 +636,7 @@
      },
      "size": "medium",
      "height": "chest",
-     "az": 0,
+     "az": 25,
      "world_az": true,
      "still": true,
      "kick": "w3"
@@ -662,7 +662,7 @@
     {
      "id": "g",
      "at": [
-      -26,
+      -12,
       4,
       0
      ],
@@ -671,7 +671,7 @@
      "scale": 3.2,
      "walk": [
       [
-       "w1",
+       "w0",
        0,
        4
       ]
@@ -699,17 +699,16 @@
    "do": [
     {
      "who": "ben",
-     "do": "pose",
-     "pose": "hands_on_face",
-     "at": "w3",
-     "face": "worried"
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
     }
    ],
    "shots": [
     {
      "at": 0,
      "on": "ben",
-     "size": "xclose",
+     "size": 1.0,
      "height": "chest",
      "az": 15,
      "move": "push",
