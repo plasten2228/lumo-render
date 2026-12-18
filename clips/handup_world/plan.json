@@ -75,15 +75,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "INVISIBLE",
-     "over": "kai",
-     "show": "w9",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "class": "the classroom",
     "never": "his hand stays down",
@@ -152,15 +143,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "ALWAYS",
-     "over": "ivy",
-     "show": "w4",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "text": "So every hand is always up."
   },
   {
@@ -194,15 +176,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "WHY?",
-     "over": "jax",
-     "show": "w1",
-     "color": "#ffffff",
-     "size": 0.7
-    }
    ],
    "text": "Kids ask everything."
   },
@@ -239,15 +212,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "TIRED",
-     "over": "teacher",
-     "show": "w4",
-     "color": "#ffffff",
-     "size": 0.7
-    }
-   ],
    "text": "Even the teacher is tired."
   },
   {
@@ -281,15 +245,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "QUIET",
-     "over": "me",
-     "show": "w3",
-     "color": "#60a5fa",
-     "size": 0.7
-    }
    ],
    "text": "I'm the quiet kid."
   },
@@ -377,15 +332,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "0",
-     "over": "me",
-     "show": "w1",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "text": "Not once."
   },
   {
@@ -425,15 +371,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "MONDAY",
-     "over": "me",
-     "show": "w0",
-     "color": "#ffffff",
-     "size": 0.7
-    }
    ],
    "not_shown": {
     "invisible": "the part of him that is gone is under the floor line",
@@ -486,15 +423,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "TUESDAY",
-     "over": "me",
-     "show": "w0",
-     "color": "#ffffff",
-     "size": 0.7
-    }
    ],
    "not_shown": {
     "invisible": "the part of him that is gone is under the floor line",
@@ -565,15 +493,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "FRIDAY",
-     "over": "me",
-     "show": "w1",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "invisible": "the part of him that is gone is under the floor line",
     "head": "only his head is above the floor"
@@ -631,15 +550,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "AVA",
-     "over": "ava",
-     "show": "w2",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "call": "she points at my seat"
    },
@@ -691,15 +601,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "?",
-     "over": "me",
-     "show": "w2",
-     "color": "#ffffff",
-     "size": 0.7
-    }
    ],
    "not_shown": {
     "see": "my seat looks empty",
@@ -811,15 +712,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "SMART?",
-     "over": "me",
-     "show": "w4",
-     "color": "#ffffff",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "invisible": "the part of him that is gone is under the floor line",
     "question": "the SMART? sign"
@@ -874,15 +766,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "1 QUESTION",
-     "over": "me",
-     "show": "w2",
-     "color": "#4ade80",
-     "size": 0.7
-    }
    ],
    "not_shown": {
     "invisible": "the part of him that is gone is under the floor line"
@@ -1023,15 +906,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "BATHROOM?",
-     "over": "me",
-     "show": "w4",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "bathroom": "the BATHROOM? sign",
     "go": "he asks with his hand up"
@@ -1101,15 +975,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "HAHA",
-     "over": "ava",
-     "show": "w1",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "text": "Everyone laughed."
   },
   {
@@ -1159,15 +1024,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "SEEN",
-     "over": "me",
-     "show": "w3",
-     "color": "#4ade80",
-     "size": 0.7
-    }
    ],
    "text": "But everyone could see me."
   }

@@ -57,15 +57,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "WIND",
-     "over": "ben",
-     "show": "w5",
-     "color": "#93c5fd",
-     "size": 0.7
-    }
-   ],
    "sfx": [
     [
      "whoosh",
@@ -127,15 +118,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "GONE",
-     "over": "mia",
-     "show": "w6",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "sfx": [
     [
      "whoosh",
@@ -192,15 +174,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "BYE",
-     "over": "dex",
-     "show": "w2",
-     "color": "#ffffff",
-     "size": 0.7
-    }
    ],
    "props": [
     {
@@ -274,15 +247,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "1 HOUSE",
-     "over": "dex",
-     "show": "w3",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "house": "he points at the empty lot"
    },
@@ -318,15 +282,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "50 KG BOOTS",
-     "over": "mia",
-     "show": "w4",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "not_shown": {
     "boots": "heavy boots"
@@ -490,15 +445,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "19 KG",
-     "over": "jax",
-     "show": "w3",
-     "color": "#93c5fd",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "jax": 0.85
    },
@@ -538,15 +484,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "#1 HEAVY",
-     "over": "lily",
-     "show": "w6",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "lily": 1.15
@@ -722,15 +659,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "?!",
-     "over": "jax",
-     "show": "w8",
-     "color": "#ffffff",
-     "size": 0.7
-    }
    ],
    "look": "night",
    "sizes": {
@@ -964,15 +892,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "GONE",
-     "over": "teacher",
-     "show": "w4",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "look": "dusk",
    "text": "Everyone said she was gone."
   },
@@ -1047,15 +966,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "19 KG",
-     "over": "jax",
-     "show": "w3",
-     "color": "#93c5fd",
-     "size": 0.7
-    }
    ],
    "look": "dusk",
    "sizes": {

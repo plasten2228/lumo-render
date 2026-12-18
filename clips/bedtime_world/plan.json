@@ -83,15 +83,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "9:00",
-     "over": "kai",
-     "show": "w0",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "look": "night",
    "sizes": {
     "bigk": 1.2
@@ -132,15 +123,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "8:00",
-     "over": "ivy",
-     "show": "w2",
-     "color": "#4ade80",
-     "size": 0.7
-    }
    ],
    "look": "night",
    "sizes": {
@@ -199,15 +181,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "SHHH",
-     "over": "ivy",
-     "show": "w2",
-     "color": "#ffffff",
-     "size": 0.7
-    }
-   ],
    "look": "night",
    "not_shown": {
     "sleepovers": "two kids in pajama-dark bedroom",
@@ -252,15 +225,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "NO MOVIES",
-     "over": "kai",
-     "show": "w2",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "look": "night",
    "text": "Nobody watches movies at night."
@@ -312,15 +276,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "FAKE",
-     "over": "ben",
-     "show": "w7",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "text": "My best friend Ben said the rule is fake."
   },
   {
@@ -366,15 +321,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "12:00",
-     "over": "ben",
-     "show": "w4",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "look": "night",
    "not_shown": {
@@ -437,15 +383,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "BEN?!",
-     "over": "bigben",
-     "show": "w4",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "bigben": 1.2
    },
@@ -486,15 +423,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "TIE",
-     "over": "bigben",
-     "show": "w0",
-     "color": "#ffffff",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "bigben": 1.2
@@ -541,15 +469,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "JOB",
-     "over": "bigben",
-     "show": "w2",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "bigben": 1.2
@@ -659,15 +578,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "MEETING",
-     "over": "bigben",
-     "show": "w2",
-     "color": "#ffffff",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "bigben": 1.2
    },
@@ -709,15 +619,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "COFFEE",
-     "over": "bigben",
-     "show": "w2",
-     "color": "#a16207",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "bigben": 1.2
@@ -763,15 +664,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "TIRED",
-     "over": "bigben",
-     "show": "w3",
-     "color": "#ffffff",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "bigben": 1.2
    },
@@ -816,15 +708,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "RULE",
-     "over": "me",
-     "show": "w4",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "read": "the rule paper in his hands"
    },
@@ -867,15 +750,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "NAPS?",
-     "over": "me",
-     "show": "w4",
-     "color": "#4ade80",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "says": "the rule paper"
    },
@@ -912,15 +786,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "TINY BEDTIME",
-     "over": "me",
-     "show": "w4",
-     "color": "#4ade80",
-     "size": 0.7
-    }
    ],
    "not_shown": {
     "nap": "the TINY BEDTIME sign",
@@ -1042,15 +907,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "LA LA",
-     "over": "me",
-     "show": "w0",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "sang": "LA LA over him"
    },
@@ -1099,16 +955,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "ZZZ",
-     "over": "bigben",
-     "show": "w0",
-     "color": "#ffffff",
-     "size": 0.7,
-     "z": 3
-    }
    ],
    "sizes": {
     "bigben": 1.2
@@ -1185,15 +1031,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "KID!",
-     "over": "ben",
-     "show": "w4",
-     "color": "#4ade80",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "woke": "he jumps up a kid"
    },
@@ -1243,16 +1080,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "ZZZ",
-     "over": "ben",
-     "show": "w3",
-     "color": "#ffffff",
-     "size": 0.7,
-     "z": 3
-    }
-   ],
    "not_shown": {
     "class": "in the classroom",
     "naps": "asleep on the floor"
@@ -1295,15 +1122,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "OK",
-     "over": "teacher",
-     "show": "w3",
-     "color": "#4ade80",
-     "size": 0.7
-    }
    ],
    "text": "The teacher lets him."
   }

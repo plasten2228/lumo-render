@@ -65,15 +65,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "NO!",
-     "over": "kai",
-     "show": "w0",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "props": [
     {
      "name": "carrot",
@@ -157,15 +148,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "YUM",
-     "over": "ivy",
-     "show": "w3",
-     "color": "#4ade80",
-     "size": 0.7
-    }
-   ],
    "text": "So everybody eats everything."
   },
   {
@@ -199,15 +181,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "BROCCOLI PLS",
-     "over": "ivy",
-     "show": "w2",
-     "color": "#4ade80",
-     "size": 0.7
-    }
    ],
    "not_shown": {
     "broccoli": "the BROCCOLI PLS sign",
@@ -246,15 +219,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "NO YUCK",
-     "over": "kai",
-     "show": "w3",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "text": "Nobody says yuck."
   },
@@ -305,15 +269,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "MIA",
-     "over": "sis",
-     "show": "w4",
-     "color": "#f472b6",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "sis": 0.8
    },
@@ -354,15 +309,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "NO",
-     "over": "sis",
-     "show": "w2",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "sis": 0.8
@@ -521,15 +467,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "MAD",
-     "over": "mom",
-     "show": "w3",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "text": "Mom was so mad."
   },
   {
@@ -580,15 +517,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "PIZZA",
-     "over": "mom",
-     "show": "w5",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "props": [
     {
@@ -655,19 +583,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "NO MOUTH",
-     "pos": [
-      0,
-      0.5,
-      6.2
-     ],
-     "show": "w2",
-     "color": "#ef4444",
-     "size": 0.9
-    }
    ],
    "props": [
     {
@@ -811,19 +726,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "ORANGE",
-     "pos": [
-      0,
-      0.5,
-      3.6
-     ],
-     "show": "w0",
-     "color": "#f97316",
-     "size": 0.6
-    }
-   ],
    "props": [
     {
      "name": "carrot",
@@ -885,19 +787,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "SAD",
-     "pos": [
-      0,
-      0.5,
-      3.4
-     ],
-     "show": "w1",
-     "color": "#60a5fa",
-     "size": 0.8
-    }
    ],
    "props": [
     {
@@ -1000,15 +889,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "BOTH WAYS",
-     "over": "me",
-     "show": "w3",
-     "color": "#4ade80",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "rule": "the BOTH WAYS sign"
    },
@@ -1046,15 +926,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "NO = BECOME",
-     "over": "me",
-     "show": "w6",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "not_shown": {
     "refuse": "the NO = BECOME sign",
@@ -1174,15 +1045,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "I REFUSE",
-     "over": "me",
-     "show": "w3",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "eat": "arms crossed: no",
     "sister": "the carrot next to me"
@@ -1252,15 +1114,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "GIRL!",
-     "over": "sis",
-     "show": "w3",
-     "color": "#f472b6",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "sis": 0.8
@@ -1335,15 +1188,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "YUM",
-     "over": "sis",
-     "show": "w3",
-     "color": "#4ade80",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "sis": 0.8
    },
@@ -1388,15 +1232,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "NOPE",
-     "over": "sis",
-     "show": "w1",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "sis": 0.8

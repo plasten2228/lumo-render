@@ -80,15 +80,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "LAST",
-     "over": "cap2",
-     "show": "w6",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "team": "captains picking",
     "disappears": "poof, the kid is gone",
@@ -143,15 +134,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "GYM",
-     "over": "ivy",
-     "show": "w1",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "not_shown": {
     "class": "the schoolyard"
@@ -222,15 +204,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "SUMMER",
-     "over": "kai",
-     "show": "w3",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "train": "they sprint laps"
    },
@@ -267,15 +240,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "NOT LAST",
-     "over": "mia",
-     "show": "w4",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "not_shown": {
     "wants": "pleading hands"
@@ -314,15 +278,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "#2 LAST",
-     "over": "me",
-     "show": "w3",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "not_shown": {
     "second": "the #2 LAST sign",
@@ -375,15 +330,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "FINN",
-     "over": "finn",
-     "show": "w5",
-     "color": "#4ade80",
-     "size": 0.7
-    }
    ],
    "text": "The kid after me is Finn."
   },
@@ -536,15 +482,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "CAPTAIN",
-     "over": "cap",
-     "show": "w2",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "not_shown": {
     "picked": "two captains ready"
@@ -842,15 +779,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "PICKED LAST",
-     "over": "me",
-     "show": "w6",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "disappear": "the PICKED LAST sign"
    },
@@ -887,15 +815,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "PICKER",
-     "over": "me",
-     "show": "w3",
-     "color": "#4ade80",
-     "size": 0.7
-    }
    ],
    "text": "Not if you pick."
   },
@@ -946,15 +865,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "NOT PLAYING",
-     "over": "me",
-     "show": "w4",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "text": "So I said, I'm not playing."
   },
   {
@@ -988,15 +898,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "CAPTAIN",
-     "over": "me",
-     "show": "w2",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "text": "I'm a captain."
   },
@@ -1105,15 +1006,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "STILL HERE",
-     "over": "finn",
-     "show": "w2",
-     "color": "#4ade80",
-     "size": 0.7
-    }
-   ],
    "text": "Finn didn't disappear."
   },
   {
@@ -1213,15 +1105,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "TEAM",
-     "over": "me",
-     "show": "w4",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "text": "But he's on my team."
   },
   {
@@ -1270,15 +1153,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "FOREVER",
-     "over": "finn",
-     "show": "w0",
-     "color": "#4ade80",
-     "size": 0.7
-    }
    ],
    "text": "Forever."
   }

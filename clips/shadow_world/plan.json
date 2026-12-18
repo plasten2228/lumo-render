@@ -70,15 +70,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "13",
-     "over": "kai",
-     "show": "w5",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "look": "dusk",
    "not_shown": {
     "birthday": "the 13 over his head",
@@ -117,15 +108,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "NO VOICE",
-     "over": "kai",
-     "show": "w3",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "look": "dusk",
    "not_shown": {
@@ -179,15 +161,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "...",
-     "over": "mom",
-     "show": "w3",
-     "color": "#ffffff",
-     "size": 0.7
-    }
    ],
    "not_shown": {
     "talk": "silent faces"
@@ -350,15 +323,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "13",
-     "over": "me",
-     "show": "w3",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "look": "night",
    "text": "Tomorrow, I turn thirteen."
   },
@@ -498,15 +462,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "LA LA LA",
-     "over": "me",
-     "show": "w5",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "look": "night",
    "sizes": {
     "sis": 0.78
@@ -568,15 +523,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "12:00",
-     "over": "me",
-     "show": "w1",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "look": "night",
    "not_shown": {
@@ -798,15 +744,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "...",
-     "over": "mom",
-     "show": "w3",
-     "color": "#ffffff",
-     "size": 0.7
-    }
-   ],
    "look": "night",
    "not_shown": {
     "scream": "mouth open, no sound"
@@ -899,15 +836,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "LIGHT",
-     "over": "sh",
-     "show": "w6",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "look": "night",
    "props": [
@@ -1201,15 +1129,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "LA LA",
-     "over": "sis",
-     "show": "w4",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "look": "night",
    "sizes": {

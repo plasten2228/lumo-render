@@ -73,15 +73,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "HIC!",
-     "over": "kai",
-     "show": "w0",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "sfx": [
     [
      "ui_pop",
@@ -138,15 +129,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "NO SODA",
-     "over": "kai",
-     "show": "w3",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "text": "So nobody drinks soda."
   },
   {
@@ -196,15 +178,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "SEATBELT",
-     "over": "baby",
-     "show": "w2",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "sam": 0.6,
     "baby": 0.5
@@ -250,15 +223,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "SLOWLY",
-     "over": "gpa",
-     "show": "w4",
-     "color": "#ffffff",
-     "size": 0.7
-    }
    ],
    "text": "Grandpas eat very, very slowly."
   },
@@ -313,15 +277,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "SAM",
-     "over": "sam",
-     "show": "w3",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "sam": 0.6,
     "baby": 0.5
@@ -372,15 +327,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "HIC!",
-     "over": "sam",
-     "show": "w0",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "sam": 0.6,
@@ -433,15 +379,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "1 FT",
-     "over": "sam",
-     "show": "w0",
-     "color": "#ffffff",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "sam": 0.6,
     "baby": 0.5
@@ -493,15 +430,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "HIC!",
-     "over": "sam",
-     "show": "w0",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "sam": 0.6,
@@ -569,15 +497,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "2 FT",
-     "over": "sam",
-     "show": "w0",
-     "color": "#ffffff",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "sam": 0.6,
     "baby": 0.5
@@ -629,15 +548,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "HIC!",
-     "over": "sam",
-     "show": "w0",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "sam": 0.6,
@@ -748,15 +658,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "WATER",
-     "over": "mom",
-     "show": "w3",
-     "color": "#60a5fa",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "water": "a drink in her hand",
     "gave": "she holds the drink out to him"
@@ -824,15 +725,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "HIC!",
-     "over": "sam",
-     "show": "w0",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "sam": 0.6,
     "baby": 0.5
@@ -878,15 +770,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "HOLD IT",
-     "over": "dad",
-     "show": "w2",
-     "color": "#ffffff",
-     "size": 0.7
-    }
    ],
    "not_shown": {
     "breath": "hand over his mouth, red face"
@@ -960,15 +843,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "HIC!",
-     "over": "sam",
-     "show": "w0",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "sam": 0.6,
@@ -1044,15 +918,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "SAM!",
-     "over": "mom",
-     "show": "w3",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "sam": 0.6,
     "baby": 0.5
@@ -1096,15 +961,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "CURE",
-     "over": "me",
-     "show": "w5",
-     "color": "#4ade80",
-     "size": 0.7
-    }
-   ],
    "text": "Then I remembered the only cure that always works."
   },
   {
@@ -1138,15 +994,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "A SCARE",
-     "over": "me",
-     "show": "w1",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "text": "A scare."
   },
@@ -1426,15 +1273,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "BOO!",
-     "over": "me",
-     "show": "w6",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "props": [
     {
      "name": "tree",
@@ -1535,15 +1373,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "...",
-     "over": "sam",
-     "show": "w2",
-     "color": "#ffffff",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "sam": 0.6,
@@ -1746,15 +1575,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "FOREVER",
-     "over": "sam",
-     "show": "w0",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "sam": 0.6,

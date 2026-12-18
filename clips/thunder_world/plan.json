@@ -107,15 +107,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "TALLEST",
-     "over": "dad",
-     "show": "w5",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "look": "dusk",
    "sizes": {
     "dad": 1.25
@@ -174,15 +165,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "STAY SMALL",
-     "over": "ivy",
-     "show": "w2",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "look": "dusk",
    "sizes": {
     "kai": 0.8,
@@ -221,15 +203,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "NO HATS",
-     "over": "kai",
-     "show": "w1",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "look": "dusk",
    "not_shown": {
@@ -345,15 +318,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "SHORTEST",
-     "over": "me",
-     "show": "w2",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "look": "day",
    "sizes": {
     "me": 0.85,
@@ -450,15 +414,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "TALLEST",
-     "over": "jax",
-     "show": "w5",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "look": "day",
    "sizes": {
     "me": 0.85,
@@ -498,15 +453,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "365 DAYS",
-     "over": "jax",
-     "show": "w6",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "me": 0.85,
@@ -853,15 +799,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "1",
-     "over": "jax",
-     "show": "w2",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "look": "dusk",
    "sizes": {
     "me": 0.85,
@@ -922,15 +859,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "1 MORE",
-     "over": "jax",
-     "show": "w1",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "look": "dusk",
    "sizes": {
     "me": 0.85,
@@ -978,15 +906,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "10 STEPS",
-     "over": "jax",
-     "show": "w4",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "look": "dusk",
    "sizes": {
@@ -1148,15 +1067,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "TALLEST",
-     "over": "me",
-     "show": "w3",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "look": "dusk",
    "sizes": {
     "me": 0.85,
@@ -1271,15 +1181,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "2",
-     "over": "me",
-     "show": "w2",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "look": "dusk",
    "sizes": {

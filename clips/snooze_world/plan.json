@@ -74,22 +74,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "SNOOZE",
-     "over": "dad",
-     "show": "w4",
-     "color": "#ef4444",
-     "size": 0.7
-    },
-    {
-     "text": "-1 YEAR",
-     "over": "kai",
-     "show": "w8",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "props": [
     {
      "prop": "night_light",
@@ -152,15 +136,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "NO SNOOZE",
-     "over": "kai",
-     "show": "w2",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "props": [
     {
@@ -274,15 +249,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "7:00",
-     "over": "gpa",
-     "show": "w2",
-     "color": "#ffffff",
-     "size": 0.7
-    }
-   ],
    "text": "Grandpas run to school."
   },
   {
@@ -332,15 +298,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "MAX",
-     "over": "max",
-     "show": "w3",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "max": 1.15
    },
@@ -378,16 +335,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "16",
-     "over": "max",
-     "show": "w1",
-     "color": "#facc15",
-     "size": 0.7,
-     "z": 3
-    }
-   ],
    "sizes": {
     "max": 1.15
    },
@@ -423,16 +370,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "SNOOZE",
-     "over": "max",
-     "show": "w2",
-     "color": "#ef4444",
-     "size": 0.7,
-     "z": 3
-    }
    ],
    "sizes": {
     "max": 1.15
@@ -494,23 +431,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "MONDAY",
-     "over": "max",
-     "show": "w0",
-     "color": "#ffffff",
-     "size": 0.7
-    },
-    {
-     "text": "15",
-     "over": "max",
-     "show": "w1",
-     "color": "#facc15",
-     "size": 0.7,
-     "z": 3
-    }
-   ],
    "sizes": {
     "max": 1.05
    },
@@ -546,23 +466,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "TUESDAY",
-     "over": "max",
-     "show": "w0",
-     "color": "#ffffff",
-     "size": 0.7
-    },
-    {
-     "text": "14",
-     "over": "max",
-     "show": "w1",
-     "color": "#facc15",
-     "size": 0.7,
-     "z": 3
-    }
    ],
    "sizes": {
     "max": 0.95
@@ -609,15 +512,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "WEDNESDAY",
-     "over": "max",
-     "show": "w0",
-     "color": "#ffffff",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "max": 0.6
@@ -693,22 +587,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "FRIDAY",
-     "over": "me",
-     "show": "w1",
-     "color": "#ffffff",
-     "size": 0.7
-    },
-    {
-     "text": "BABY",
-     "over": "maxb",
-     "show": "w6",
-     "color": "#f472b6",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "maxb": 0.45
    },
@@ -748,15 +626,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "RING RING",
-     "over": "maxb",
-     "show": "w2",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "maxb": 0.45
@@ -816,15 +685,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "1 MORE = GONE",
-     "over": "mom",
-     "show": "w5",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "snooze": "the 1 MORE = GONE sign",
     "gone": "the 1 MORE = GONE sign"
@@ -862,15 +722,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "IDEA",
-     "over": "me",
-     "show": "w5",
-     "color": "#4ade80",
-     "size": 0.7
-    }
    ],
    "text": "That's when I had an idea."
   },
@@ -1075,16 +926,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "16",
-     "over": "max",
-     "show": "w2",
-     "color": "#facc15",
-     "size": 0.7,
-     "z": 3
-    }
-   ],
    "sizes": {
     "max": 1.15
    },
@@ -1119,16 +960,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "12:00",
-     "over": "max",
-     "show": "w3",
-     "color": "#ffffff",
-     "size": 0.7,
-     "z": 3
-    }
    ],
    "sizes": {
     "max": 1.15
@@ -1192,15 +1023,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "WAKE UP!",
-     "over": "me",
-     "show": "w3",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "max": 1.15

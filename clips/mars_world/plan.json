@@ -76,15 +76,6 @@
     3,
     1
    ],
-   "signs": [
-    {
-     "text": "MARS",
-     "over": "astro",
-     "show": "w5",
-     "color": "#f97316",
-     "size": 0.7
-    }
-   ],
    "text": "In this world, we live on Mars."
   },
   {
@@ -124,15 +115,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "1 BREATH / YEAR",
-     "over": "dex",
-     "show": "w4",
-     "color": "#60a5fa",
-     "size": 0.7
-    }
    ],
    "not_shown": {
     "air": "the blue can of Earth air"
@@ -221,15 +203,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "HAPPY BIRTHDAY",
-     "over": "milo",
-     "show": "w1",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "text": "On your birthday, you open it, and you breathe."
   },
   {
@@ -261,15 +234,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "RAIN?",
-     "over": "rosa",
-     "show": "w5",
-     "color": "#60a5fa",
-     "size": 0.7
-    }
    ],
    "text": "They say it smells like rain."
   },
@@ -400,15 +364,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "10",
-     "over": "theo",
-     "show": "w3",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "text": "Tomorrow, I turn ten."
   },
   {
@@ -490,15 +445,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "0 BREATHS",
-     "over": "zoe",
-     "show": "w4",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "ran": "the cans ran out"
    },
@@ -541,15 +487,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "LAST CAN",
-     "over": "boss",
-     "show": "w2",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "text": "There's one can left in the whole colony."
   },
@@ -604,15 +541,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "THEO",
-     "over": "boss",
-     "show": "w5",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "text": "And it has my name on it."
   },
@@ -799,16 +727,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "NO AIR",
-     "over": "zoe",
-     "show": "w2",
-     "color": "#ef4444",
-     "size": 0.7,
-     "z": 2.0
-    }
    ],
    "look": "night",
    "text": "She couldn't breathe."
@@ -1085,16 +1003,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "1 BREATH",
-     "over": "zoe",
-     "show": "w1",
-     "color": "#60a5fa",
-     "size": 0.7,
-     "z": 2.0
-    }
-   ],
    "look": "night",
    "text": "One breath."
   },
@@ -1217,15 +1125,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "RAIN",
-     "over": "zoe",
-     "show": "w4",
-     "color": "#60a5fa",
-     "size": 0.7
-    }
-   ],
    "look": "dusk",
    "text": "\"Theo, it smells like rain.\""
   },
@@ -1259,15 +1158,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "11",
-     "over": "theo",
-     "show": "w2",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "text": "I'm eleven now."
   },

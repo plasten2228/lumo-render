@@ -51,15 +51,6 @@
     2,
     1
    ],
-   "signs": [
-    {
-     "text": "-1 INCH",
-     "over": "dex",
-     "show": "w6",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "dex": 0.75
    },
@@ -105,15 +96,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "FOREVER",
-     "over": "dex",
-     "show": "w0",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "dex": 0.75
@@ -162,15 +144,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "MAYOR",
-     "over": "mayor",
-     "show": "w1",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "mayor": 0.22
@@ -284,15 +257,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "0 LIES",
-     "over": "tall",
-     "show": "w5",
-     "color": "#4ade80",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "tall": 3.2
    },
@@ -405,15 +369,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "100%",
-     "over": "zoe",
-     "show": "w2",
-     "color": "#4ade80",
-     "size": 0.7
-    }
-   ],
    "text": "I'm normal size."
   },
   {
@@ -447,15 +402,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "99%",
-     "over": "zoe",
-     "show": "w0",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "text": "Mostly."
   },
@@ -504,15 +450,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "-1 INCH",
-     "over": "theo",
-     "show": "w5",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "theo": 0.7
@@ -564,15 +501,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "-1 INCH",
-     "over": "theo",
-     "show": "w3",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "theo": 0.55
    },
@@ -618,15 +546,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "WHY?",
-     "over": "zoe",
-     "show": "w3",
-     "color": "#ffffff",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "theo": 0.55
    },
@@ -664,15 +583,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "I'M FINE",
-     "over": "theo",
-     "show": "w2",
-     "color": "#ffffff",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "theo": 0.55
    },
@@ -708,15 +618,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "-1 INCH",
-     "over": "theo",
-     "show": "w3",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "theo": 0.45
@@ -956,15 +857,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "I FOUND IT",
-     "over": "theo",
-     "show": "w0",
-     "color": "#ffffff",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "theo": 0.45
    },
@@ -1006,15 +898,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "-1 INCH",
-     "over": "theo",
-     "show": "w0",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "theo": 0.35
@@ -1209,15 +1092,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "THUMB",
-     "over": "theo",
-     "show": "w6",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "theo": 0.18
    },
@@ -1271,15 +1145,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "TRUTH",
-     "over": "zoe",
-     "show": "w6",
-     "color": "#4ade80",
-     "size": 0.7
-    }
    ],
    "text": "So I told the old lady the truth."
   },
@@ -1421,15 +1286,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "+1 INCH",
-     "over": "theo",
-     "show": "w6",
-     "color": "#4ade80",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "theo": 0.5
    },
@@ -1501,15 +1357,6 @@
    "life": [
     2,
     1
-   ],
-   "signs": [
-    {
-     "text": "THANK YOU",
-     "over": "granny",
-     "show": "w3",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "theo": 0.6

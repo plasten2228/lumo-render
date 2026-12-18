@@ -72,15 +72,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "0 GRAVITY",
-     "over": "skye",
-     "show": "w5",
-     "color": "#a78bfa",
-     "size": 0.7
-    }
-   ],
    "look": "night",
    "text": "In this world, gravity turns off every night."
   },
@@ -122,15 +113,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "FOREVER",
-     "over": "rosa",
-     "show": "w7",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "look": "night",
    "not_shown": {
@@ -208,15 +190,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "KNOT",
-     "over": "kai",
-     "show": "w4",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "look": "hall_night",
    "not_shown": {
     "knots": "a proud knot-tier"
@@ -267,15 +240,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "3 GONE",
-     "over": "gary",
-     "show": "w4",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "look": "dusk",
    "not_shown": {
@@ -403,15 +367,6 @@
     2,
     1
    ],
-   "signs": [
-    {
-     "text": "#1 KNOTS",
-     "over": "kai",
-     "show": "w4",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "look": "dusk",
    "not_shown": {
     "knots": "the street champ",
@@ -509,15 +464,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "NO ROPE",
-     "over": "dad",
-     "show": "w6",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "look": "hall_night",
    "not_shown": {
     "work": "so tired he flops on the bed",
@@ -563,15 +509,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "SNAP",
-     "over": "kai",
-     "show": "w5",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "look": "hall_night",
    "sfx": [
@@ -828,16 +765,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "OOOH",
-     "over": "kai",
-     "show": "w1",
-     "color": "#ffffff",
-     "size": 0.7,
-     "z": 4
-    }
-   ],
    "look": "night",
    "flying": {
     "kai": 30
@@ -1091,15 +1018,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "100s",
-     "over": "gary",
-     "show": "w1",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "look": "night",
    "flying": {
@@ -1486,15 +1404,6 @@
    "life": [
     2,
     1
-   ],
-   "signs": [
-    {
-     "text": "KNOT!",
-     "over": "dad",
-     "show": "w6",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "look": "day",
    "text": "And Dad finally learned to tie a knot."

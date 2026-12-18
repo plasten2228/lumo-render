@@ -62,15 +62,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "-1 INCH",
-     "over": "kai",
-     "show": "w6",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "tattle": "he points and tells the teacher",
     "shrink": "he drops lower",
@@ -126,15 +117,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "SHHH",
-     "over": "jax",
-     "show": "w2",
-     "color": "#ffffff",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "tells": "hands over mouths"
    },
@@ -172,15 +154,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "???",
-     "over": "teacher",
-     "show": "w2",
-     "color": "#ffffff",
-     "size": 0.7
-    }
-   ],
    "text": "Teachers never know anything."
   },
   {
@@ -215,15 +188,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "???",
-     "over": "mom",
-     "show": "w3",
-     "color": "#ffffff",
-     "size": 0.7
-    }
    ],
    "text": "Moms are always confused."
   },
@@ -278,15 +242,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "ROSA",
-     "over": "rosa",
-     "show": "w4",
-     "color": "#f472b6",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "rosa": 0.55
    },
@@ -323,15 +278,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "TELLING!",
-     "over": "rosa",
-     "show": "w2",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "rosa": 0.45
@@ -390,15 +336,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "CUP SIZE",
-     "over": "rosa",
-     "show": "w5",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "rosa": 0.3
@@ -542,15 +479,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "NO MOM",
-     "over": "me",
-     "show": "w1",
-     "color": "#ef4444",
-     "size": 0.7
-    }
    ],
    "props": [
     {
@@ -920,15 +848,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "1 MORE = GONE",
-     "over": "rosa",
-     "show": "w5",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "sizes": {
     "rosa": 0.3
    },
@@ -1004,15 +923,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "MOM!",
-     "over": "rosa",
-     "show": "w2",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "rosa": 0.3
@@ -1090,15 +1000,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "ROOF?!",
-     "over": "mom",
-     "show": "w3",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "not_shown": {
     "told": "Mom hears it on the phone"
    },
@@ -1139,15 +1040,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "+1 INCH",
-     "over": "rosa",
-     "show": "w2",
-     "color": "#4ade80",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "rosa": 0.8
@@ -1234,15 +1126,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "HELPING",
-     "over": "rosa",
-     "show": "w3",
-     "color": "#4ade80",
-     "size": 0.7
-    }
    ],
    "sizes": {
     "rosa": 0.8

@@ -53,15 +53,6 @@
     2,
     1
    ],
-   "signs": [
-    {
-     "text": "FOREVER WINTER",
-     "over": "gary",
-     "show": "w2",
-     "color": "#93c5fd",
-     "size": 0.7
-    }
-   ],
    "props": [
     {
      "prop": "campfire_out",
@@ -122,15 +113,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "FIRE OUT",
-     "over": "gary",
-     "show": "w2",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "props": [
     {
      "prop": "campfire_out",
@@ -170,19 +152,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "FOREVER",
-     "pos": [
-      -3.4,
-      -1.5,
-      6.5
-     ],
-     "show": 0,
-     "color": "#ef4444",
-     "size": 1.0
-    }
    ],
    "props": [
     {
@@ -302,15 +271,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "EVERY HOUR",
-     "over": "rain",
-     "show": "w2",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "props": [
     {
@@ -545,15 +505,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "SUMMER",
-     "over": "gma",
-     "show": "w8",
-     "color": "#facc15",
-     "size": 0.7
-    }
-   ],
    "look": "night",
    "props": [
     {
@@ -710,16 +661,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "FREEZING",
-     "over": "gma",
-     "show": "w2",
-     "color": "#93c5fd",
-     "size": 0.7,
-     "z": 2.0
-    }
-   ],
    "look": "night",
    "text": "And Grandma wasn't moving."
   },
@@ -857,15 +798,6 @@
     0,
     0
    ],
-   "signs": [
-    {
-     "text": "1 FIRE = 1 HOUSE",
-     "over": "rain",
-     "show": "w1",
-     "color": "#ef4444",
-     "size": 0.7
-    }
-   ],
    "look": "night",
    "not_shown": {
     "house": "the cabins behind them"
@@ -903,15 +835,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "COLD",
-     "over": "nora",
-     "show": "w3",
-     "color": "#93c5fd",
-     "size": 0.7
-    }
    ],
    "look": "night",
    "text": "My fingers turned blue."
@@ -1087,15 +1010,6 @@
    "life": [
     0,
     0
-   ],
-   "signs": [
-    {
-     "text": "SHARE THE FIRE!",
-     "over": "nora",
-     "show": "w6",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "look": "night",
    "not_shown": {
@@ -1547,15 +1461,6 @@
    "life": [
     3,
     2
-   ],
-   "signs": [
-    {
-     "text": "SUMMER",
-     "over": "gma",
-     "show": "w5",
-     "color": "#facc15",
-     "size": 0.7
-    }
    ],
    "look": "day",
    "text": "She smiled and said, \"Nora, this is summer.\""
