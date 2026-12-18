@@ -22,6 +22,7 @@ BLUSH = (255, 120, 130, 110)
 TEAR = (110, 190, 255, 255)
 EYE_X, EYE_Y = (335, 689), 455
 MOUTH_Y = 745
+ZOOM = 1.3
 OUT_W = 13                   # outline width (at 1024)
 
 
@@ -274,7 +275,11 @@ class Face:
             self.brow(k, spec)
         self.mouth(spec)
         self.extras(spec)
-        return self.im.resize((S, S), Image.LANCZOS)
+        im = self.im.resize((S, S), Image.LANCZOS)
+        z = ZOOM                               # in-engine the features read small on the head: blow them up around the face centre
+        big = im.resize((int(S * z), int(S * z)), Image.LANCZOS)
+        cx, cy = int(512 * z), int(560 * z)
+        return big.crop((cx - 512, cy - 560, cx + 512, cy + 464))
 
 
 # expression name -> spec. "Cheeky" baseline: half lids, a raised brow, a side grin.
