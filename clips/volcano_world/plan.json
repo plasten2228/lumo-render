@@ -1,12 +1,12 @@
 {
  "cast": {
-  "ben": "ben",
+  "ben": "hero_volt",
   "dad": "dad",
   "mom": "mom",
   "sis": "ivy",
   "mayor": "mayor",
   "rosa": "rosa",
-  "theo": "kai"
+  "theo": "ben"
  },
  "beats": [
   {
