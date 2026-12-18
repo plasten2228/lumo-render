@@ -869,7 +869,7 @@ def build_beat(plan, i):
             on = sh.get("on")
             if isinstance(on, dict) and "box" in on:  # frame a big box (e.g. a scale-3.2 giant): {"x","y","box":[w,d,h]}
                 bw, bd, bh = on["box"]
-                subj = dict(pos=(on["x"], on["y"], 0.0), size=(bw, bd, bh), yaw=on.get("yaw", 0))
+                subj = dict(pos=(on["x"], on["y"], on.get("z", 0.0)), size=(bw, bd, bh), yaw=on.get("yaw", 0))
             elif isinstance(on, dict):                 # frame a spot (e.g. a turkey): invisible stand-in actor there
                 px = S.actor("_spot%d" % len(S.actors), avatar="red", x=on["x"], y=on["y"], yaw=on.get("yaw", 0))
                 px.visible = [(0.0, False)]
@@ -882,7 +882,7 @@ def build_beat(plan, i):
             else:
                 def _res(n):                          # "prop:<name>" frames a prop (pos + size) like an actor
                     if isinstance(n, dict) and "box" in n:
-                        return dict(pos=(n["x"], n["y"], 0.0), size=tuple(n["box"]), yaw=n.get("yaw", 0))
+                        return dict(pos=(n["x"], n["y"], n.get("z", 0.0)), size=tuple(n["box"]), yaw=n.get("yaw", 0))
                     if isinstance(n, str) and n.startswith("prop:"):
                         pn = n[5:].lower()
                         for pr in S.props:
