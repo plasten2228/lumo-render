@@ -1,0 +1,479 @@
+{
+ "cast": {
+  "me": "fam_kid",
+  "sis": "fam_sis",
+  "dad": "fam_dad",
+  "mom": "fam_mom",
+  "gpa": "fam_grandpa",
+  "gma": "fam_grandma"
+ },
+ "camera": "lively",
+ "beats": [
+  {
+   "set": "fam_home",
+   "place": {
+    "me": [
+     2.0,
+     -4.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "walk",
+     "to": [
+      2.0,
+      0.4
+     ],
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "nervous",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.826,
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "name": "brick",
+     "pos": [
+      2.0,
+      1.2,
+      0.18
+     ],
+     "size": [
+      0.6,
+      0.6,
+      0.35
+     ],
+     "color": "#ef4444",
+     "path": [
+      [
+       0,
+       2.0,
+       1.2,
+       0,
+       9.0,
+       0
+      ],
+      [
+       0.0,
+       2.0,
+       1.2,
+       0,
+       9.0,
+       0
+      ],
+      [
+       0.35,
+       2.0,
+       1.2,
+       0,
+       0.18,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     0.35,
+     0.8
+    ],
+    [
+     "step_wood",
+     0.6,
+     0.5
+    ],
+    [
+     "step_wood",
+     1.2,
+     0.5
+    ]
+   ],
+   "text": "b0w0 b0w1 b0w2 b0w3 b0w4 b0w5 b0w6 b0w7."
+  },
+  {
+   "set": "fam_home",
+   "place": {
+    "me": [
+     2.0,
+     0.4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "nervous",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 2.0,
+      "y": 1.2
+     },
+     "size": 1.18,
+     "height": "ground",
+     "az": 0,
+     "move": "push",
+     "amount": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "name": "brick",
+     "pos": [
+      2.0,
+      1.2,
+      0.18
+     ],
+     "size": [
+      0.6,
+      0.6,
+      0.35
+     ],
+     "color": "#ef4444",
+     "yaw": 0
+    }
+   ],
+   "text": "b1w0 b1w1 b1w2 b1w3 b1w4."
+  },
+  {
+   "set": "fam_home",
+   "place": {
+    "me": [
+     2.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "face",
+     "face": "pain",
+     "at": "w0"
+    },
+    {
+     "who": "me",
+     "do": "shock",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.18,
+     "height": "chest",
+     "az": 0,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "name": "brick",
+     "pos": [
+      2.0,
+      1.2,
+      0.18
+     ],
+     "size": [
+      0.6,
+      0.6,
+      0.35
+     ],
+     "color": "#ef4444",
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "punch",
+     "w0",
+     1.2
+    ]
+   ],
+   "text": "b2w0 b2w1 b2w2 b2w3 b2w4."
+  },
+  {
+   "set": "fam_home",
+   "place": {
+    "me": [
+     2.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w0"
+    },
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "me",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.826,
+     "height": "ground",
+     "az": 15,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "props": [
+    {
+     "name": "brick",
+     "pos": [
+      2.0,
+      1.2,
+      0.18
+     ],
+     "size": [
+      0.6,
+      0.6,
+      0.35
+     ],
+     "color": "#ef4444",
+     "yaw": 0
+    }
+   ],
+   "text": "b3w0 b3w1 b3w2 b3w3 b3w4 b3w5 b3w6."
+  },
+  {
+   "set": "fam_home",
+   "place": {
+    "gpa": [
+     -8,
+     -12.0,
+     0
+    ],
+    "gma": [
+     -4,
+     -12.0,
+     0
+    ],
+    "dad": [
+     0,
+     -12.0,
+     0
+    ],
+    "mom": [
+     4,
+     -12.0,
+     0
+    ],
+    "sis": [
+     8,
+     -12.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "gma",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gpa",
+      "gma",
+      "dad",
+      "mom",
+      "sis"
+     ],
+     "size": 0.826,
+     "height": "chest",
+     "az": 0,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_toggle",
+     "w0",
+     1.0
+    ]
+   ],
+   "text": "b4w0 b4w1 b4w2 b4w3 b4w4 b4w5."
+  },
+  {
+   "set": "fam_home",
+   "place": {
+    "me": [
+     2.0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "fall_back",
+     "at": "w0"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sob",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "name": "brick",
+     "pos": [
+      2.0,
+      1.2,
+      0.18
+     ],
+     "size": [
+      0.6,
+      0.6,
+      0.35
+     ],
+     "color": "#ef4444",
+     "yaw": 0
+    }
+   ],
+   "text": "b5w0 b5w1 b5w2 b5w3 b5w4 b5w5."
+  },
+  {
+   "set": "fam_home",
+   "place": {
+    "mom": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0",
+     "face": "stare"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 1.18,
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b6w0 b6w1 b6w2 b6w3 b6w4 b6w5 b6w6."
+  }
+ ]
+}

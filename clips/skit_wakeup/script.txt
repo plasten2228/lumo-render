@@ -1,0 +1,7 @@
+b0w0 b0w1 b0w2 b0w3 b0w4 b0w5 b0w6.
+b1w0 b1w1 b1w2 b1w3 b1w4 b1w5 b1w6.
+b2w0 b2w1 b2w2 b2w3 b2w4.
+b3w0 b3w1 b3w2 b3w3 b3w4 b3w5.
+b4w0 b4w1 b4w2 b4w3 b4w4 b4w5.
+b5w0 b5w1 b5w2 b5w3 b5w4 b5w5.
+b6w0 b6w1 b6w2 b6w3 b6w4 b6w5 b6w6.

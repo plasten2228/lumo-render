@@ -1,0 +1,331 @@
+{
+ "cast": {
+  "me": "fam_kid",
+  "sis": "fam_sis",
+  "dad": "fam_dad",
+  "mom": "fam_mom",
+  "gpa": "fam_grandpa",
+  "gma": "fam_grandma"
+ },
+ "camera": "lively",
+ "beats": [
+  {
+   "set": "fam_home",
+   "place": {
+    "me": [
+     0,
+     -7.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "remote",
+     "at": 0,
+     "arm": "down"
+    },
+    {
+     "who": "me",
+     "do": "run",
+     "to": [
+      0,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.826,
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b0w0 b0w1 b0w2 b0w3 b0w4 b0w5 b0w6."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "me": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "remote",
+     "at": 0,
+     "arm": "down"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w0",
+     "turn": 60
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "at": "w3",
+     "turn": -60
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.826,
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b1w0 b1w1 b1w2 b1w3 b1w4 b1w5 b1w6."
+  },
+  {
+   "set": "fam_home",
+   "place": {
+    "me": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "remote",
+     "at": 0,
+     "arm": "down"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w1",
+     "face": "teary"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.18,
+     "height": "chest",
+     "az": 0,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b2w0 b2w1 b2w2 b2w3 b2w4 b2w5 b2w6."
+  },
+  {
+   "set": "fam_home",
+   "place": {
+    "mom": [
+     -3,
+     -3.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "furious",
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      0,
+      5
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 1.18,
+     "height": "chest",
+     "az": 0,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b3w0 b3w1 b3w2 b3w3 b3w4 b3w5 b3w6 b3w7."
+  },
+  {
+   "set": "fam_home",
+   "place": {
+    "me": [
+     1.5,
+     -1.0,
+     -20
+    ],
+    "mom": [
+     -3.0,
+     -1.2,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "remote",
+     "at": 0,
+     "arm": "down"
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      1.8,
+      -1.0
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "stare",
+     "at": "w2"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "me"
+     ],
+     "size": 0.826,
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "me",
+     "size": 1.18,
+     "height": "chest",
+     "az": 0,
+     "punch": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b4w0 b4w1 b4w2 b4w3 b4w4 b4w5 b4w6 b4w7 b4w8."
+  },
+  {
+   "set": "fam_home",
+   "place": {
+    "me": [
+     1.5,
+     -1.0,
+     -20
+    ],
+    "mom": [
+     -3.0,
+     -1.2,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "hold",
+     "item": "remote",
+     "at": 0,
+     "arm": "down"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "nervous",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "grin",
+     "at": "w2"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0,
+     "face": "stare"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.18,
+     "height": "chest",
+     "az": -10,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b5w0 b5w1 b5w2 b5w3 b5w4 b5w5 b5w6."
+  }
+ ]
+}

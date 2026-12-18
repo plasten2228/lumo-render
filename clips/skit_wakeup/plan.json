@@ -1,0 +1,372 @@
+{
+ "cast": {
+  "me": "fam_kid",
+  "sis": "fam_sis",
+  "dad": "fam_dad",
+  "mom": "fam_mom",
+  "gpa": "fam_grandpa",
+  "gma": "fam_grandma"
+ },
+ "camera": "lively",
+ "beats": [
+  {
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -5.9,
+     -3.0,
+     -90
+    ],
+    "mom": [
+     1.5,
+     -0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sleep",
+     "on": "bed",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "jump",
+     "at": "w0",
+     "dx": -0.6,
+     "dy": 0.0,
+     "height": 3.8
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "high",
+     "az": 15,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b0w0 b0w1 b0w2 b0w3 b0w4 b0w5 b0w6."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -5.9,
+     -3.0,
+     -90
+    ],
+    "mom": [
+     -2.0,
+     -1.0,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sleep",
+     "on": "bed",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "wave",
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "love",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": 1.18,
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b1w0 b1w1 b1w2 b1w3 b1w4 b1w5 b1w6."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -3.0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "happy"
+    },
+    {
+     "who": "me",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 1.18,
+     "height": "chest",
+     "az": 0,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b2w0 b2w1 b2w2 b2w3 b2w4."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -5.9,
+     -3.0,
+     -90
+    ],
+    "dad": [
+     1.5,
+     -0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sleep",
+     "on": "bed",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "sleep",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "jump",
+     "at": "w0",
+     "dx": -0.6,
+     "dy": 0.0,
+     "height": 3.8
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "evil",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": "medium",
+     "height": "high",
+     "az": 15,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b3w0 b3w1 b3w2 b3w3 b3w4 b3w5."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -5.9,
+     -3.0,
+     -90
+    ],
+    "dad": [
+     0.9,
+     -0.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "sleep",
+     "on": "bed",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "jump",
+     "at": "w0",
+     "dx": -5.0,
+     "dy": -2.0,
+     "height": 6.0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "dad",
+      "me"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": -30,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     1.2
+    ]
+   ],
+   "text": "b4w0 b4w1 b4w2 b4w3 b4w4 b4w5."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "me": [
+     -1.5,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "drop",
+     "at": "w0",
+     "height": 6
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": -1.5,
+      "y": 1.0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b5w0 b5w1 b5w2 b5w3 b5w4 b5w5."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "dad": [
+     -2.0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w0",
+     "face": "smug"
+    },
+    {
+     "who": "dad",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": 1.18,
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b6w0 b6w1 b6w2 b6w3 b6w4 b6w5 b6w6."
+  }
+ ]
+}

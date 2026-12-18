@@ -1,0 +1,375 @@
+{
+ "cast": {
+  "me": "fam_kid",
+  "sis": "fam_sis",
+  "dad": "fam_dad",
+  "mom": "fam_mom",
+  "gpa": "fam_grandpa",
+  "gma": "fam_grandma"
+ },
+ "camera": "lively",
+ "beats": [
+  {
+   "set": "fam_home",
+   "place": {
+    "me": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "jump",
+     "at": "w0",
+     "dx": 0.0,
+     "dy": 0.0,
+     "height": 3.8
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "me",
+     "size": 0.826,
+     "height": "chest",
+     "az": 0,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w0",
+     1.0
+    ]
+   ],
+   "text": "b0w0 b0w1 b0w2 b0w3 b0w4 b0w5."
+  },
+  {
+   "set": "fam_home",
+   "place": {
+    "me": [
+     0,
+     -1.0,
+     0
+    ],
+    "sis": [
+     4,
+     -2.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "jump",
+     "at": "w1",
+     "dx": 0.0,
+     "dy": 0.0,
+     "height": 5.5
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "face",
+     "face": "laugh",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "me",
+      "sis"
+     ],
+     "size": 0.826,
+     "height": "chest",
+     "az": 0,
+     "punch": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w1",
+     1.2
+    ]
+   ],
+   "text": "b1w0 b1w1 b1w2 b1w3 b1w4 b1w5."
+  },
+  {
+   "set": "fam_home",
+   "place": {
+    "me": [
+     0,
+     -1.0,
+     0
+    ],
+    "gpa": [
+     -4.8,
+     -6.2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "walk",
+     "to": [
+      -4.4,
+      -2.8
+     ],
+     "at": 0
+    },
+    {
+     "who": "gpa",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gpa",
+     "size": 1.18,
+     "height": "chest",
+     "az": 15,
+     "follow": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b2w0 b2w1 b2w2 b2w3 b2w4 b2w5 b2w6."
+  },
+  {
+   "set": "fam_home",
+   "place": {
+    "me": [
+     0,
+     -1.0,
+     0
+    ],
+    "gpa": [
+     -4.4,
+     -2.8,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "jump",
+     "at": "w0",
+     "dx": 0.0,
+     "dy": 0.0,
+     "height": 2.0
+    },
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0",
+     "face": "furious"
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "terror",
+     "at": "w0"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gpa",
+      "me"
+     ],
+     "size": 0.826,
+     "height": "chest",
+     "az": 0,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "punch_light",
+     "w0",
+     1.0
+    ]
+   ],
+   "text": "b3w0 b3w1 b3w2 b3w3 b3w4."
+  },
+  {
+   "set": "fam_home",
+   "place": {
+    "me": [
+     0,
+     -1.0,
+     0
+    ],
+    "gpa": [
+     -4.4,
+     -2.8,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "jump",
+     "at": "w0",
+     "dx": 0.0,
+     "dy": 0.0,
+     "height": 13.0
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -1
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w0",
+     1.2
+    ],
+    [
+     "thud",
+     "w2",
+     1.0
+    ]
+   ],
+   "text": "b4w0 b4w1 b4w2 b4w3 b4w4 b4w5."
+  },
+  {
+   "set": "fam_home",
+   "place": {
+    "me": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "me",
+     "do": "drop",
+     "at": "w1",
+     "height": 9
+    },
+    {
+     "who": "me",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -1
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b5w0 b5w1 b5w2 b5w3 b5w4 b5w5 b5w6."
+  },
+  {
+   "set": "fam_home",
+   "place": {
+    "gpa": [
+     -4.4,
+     -2.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w0",
+     "face": "smug"
+    },
+    {
+     "who": "gpa",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gpa",
+     "size": 1.18,
+     "height": "chest",
+     "az": 0,
+     "move": "push",
+     "amount": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "b6w0 b6w1 b6w2 b6w3 b6w4 b6w5 b6w6."
+  }
+ ]
+}
