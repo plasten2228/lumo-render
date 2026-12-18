@@ -35,7 +35,7 @@
     {
      "who": "kai",
      "do": "fly",
-     "h": 7.0,
+     "h": 4.8,
      "at": "w6",
      "dur": 0.4
     },
@@ -56,11 +56,11 @@
        "box": [
         4,
         3.0,
-        13
+        10.5
        ]
       }
      ],
-     "size": "wide",
+     "size": 0.7,
      "height": "chest",
      "az": 0,
      "world_az": true,
@@ -1179,17 +1179,29 @@
     {
      "at": 0,
      "on": [
+      "me",
+      "prop:tree"
+     ],
+     "size": 0.7,
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
       {
-       "x": 3.0,
-       "y": -4.0,
+       "x": 2.0,
+       "y": -3.5,
        "box": [
-        7,
+        6,
         3.0,
-        18.0
-       ]
+        9
+       ],
+       "z": 9.0
       }
      ],
-     "size": "wide",
+     "size": 0.7,
      "height": "chest",
      "az": 0,
      "world_az": true,
@@ -1543,13 +1555,13 @@
    "set": "park",
    "place": {
     "me": [
-     -1.0,
+     -0.9,
      0.5,
      0
     ],
     "sam": [
-     1.2,
      0.5,
+     1.8,
      0
     ]
    },
@@ -1563,10 +1575,31 @@
     },
     {
      "who": "sam",
-     "do": "drop",
-     "height": 10,
+     "do": "fly",
+     "h": 7.0,
+     "at": 0,
+     "dur": 0.01,
+     "bob": 0
+    },
+    {
+     "who": "sam",
+     "do": "fly",
+     "h": 1.6,
      "at": "w1",
-     "face": "scream"
+     "dur": 0.5,
+     "bob": 0
+    },
+    {
+     "who": "sam",
+     "do": "face",
+     "face": "scream",
+     "at": "w1"
+    },
+    {
+     "who": "sam",
+     "do": "face",
+     "face": "happy",
+     "at": "w5"
     },
     {
      "who": "me",
@@ -1585,11 +1618,11 @@
        "box": [
         6,
         3.0,
-        14
+        10
        ]
       }
      ],
-     "size": "wide",
+     "size": 0.7,
      "height": "chest",
      "az": 0,
      "world_az": true
@@ -1623,7 +1656,8 @@
     ]
    ],
    "not_shown": {
-    "arms": "he lands right at my hands"
+    "arms": "he lands right at my hands",
+    "fell": "he drops out of the sky into my hands"
    },
    "text": "Sam fell right into my arms."
   },
