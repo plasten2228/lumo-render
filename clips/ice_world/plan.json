@@ -727,9 +727,9 @@
    "set": "ice_world",
    "place": {
     "nora": [
+     3,
      -6,
-     0.5,
-     -90
+     0
     ]
    },
    "do": [
@@ -737,8 +737,8 @@
      "who": "nora",
      "do": "run",
      "to": [
-      6,
-      0.5
+      -2,
+      3
      ],
      "at": 0
     },
@@ -753,9 +753,9 @@
     {
      "at": 0,
      "on": "nora",
-     "size": "wide",
+     "size": 0.7,
      "height": "chest",
-     "az": 30,
+     "az": 20,
      "follow": true
     }
    ],
@@ -928,18 +928,24 @@
    "do": [
     {
      "who": "nora",
-     "do": "fall",
-     "at": "w1",
-     "face": "pain"
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "pain",
+     "at": "w1"
     }
    ],
    "shots": [
     {
      "at": 0,
      "on": "nora",
-     "size": "wide",
+     "size": 0.7,
      "height": "chest",
-     "az": -20
+     "az": -20,
+     "punch": "w1"
     }
    ],
    "life": [
