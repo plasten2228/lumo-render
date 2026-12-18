@@ -415,6 +415,15 @@ FACES.update({
 })
 
 
+# v6 (owner 12-18: "still childish"): calm grown-up resting face (relaxed lids, small pupils), used for neutral/talk.
+CALM = dict(esize=(128, 112), lid=0.36, lid_tilt=4, pupil=0.3)
+FACES.update({
+    'neutral': dict(CALM, mouth='smile', mouth_dy=-10),
+    'talk':    dict(CALM, mouth='talk', mouth_dy=-10),
+    'happy':   dict(CALM, lid=0.3, mouth='bigD'),
+})
+
+
 def sheet(path, names=None):
     names = names or list(FACES)
     cols = 7
