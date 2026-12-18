@@ -15,7 +15,7 @@ for i, f in sorted(fr, key=lambda x: -x[1]):
     k = load.index(min(load)); bins[k].append(i); load[k] += f
 mine = sorted(bins[G]); print('group', G, 'segments', mine, 'frames', load[G], flush=True)
 os.makedirs(OUT, exist_ok=True); t0 = time.time()
-RES = os.environ.get('RES', '1080x1920'); SPP = os.environ.get('SPP', '24')
+RES = os.environ.get('RES', '1080x1920'); SPP = os.environ.get('SPP', '32')
 
 def seg(i):
     out = os.path.join(clip, 'segs', str(i))

@@ -269,11 +269,18 @@ def night_light(k):
 
 
 def console(k):
-    k.box((3.0, 1.4, 1.2), (0, 0, 0.6), "#8b5a2b", rough=0.7)                    # TV stand
-    k.box((2.8, 0.25, 1.6), (0, -0.2, 2.0), "#111318", rough=0.3, bevel=0.06)     # TV
-    k.box((2.5, 0.05, 1.35), (0, -0.06, 2.0), "#38bdf8", emit=1.2, bevel=0.0)     # game on screen
-    k.box((1.6, 0.06, 0.35), (0, -0.04, 2.25), "#22c55e", emit=1.4, bevel=0.0)
-    k.box((0.9, 0.8, 0.25), (0.6, 0.1, 1.33), "#f8fafc", bevel=0.06)              # console
+    """modern flat TV (owner 12-18: 'a new big screen, not the old TV') on a low media console + game console."""
+    k.box((4.6, 1.3, 0.9), (0, 0, 0.55), "#3a2a20", rough=0.55, bevel=0.05)        # low media console (walnut)
+    k.box((4.4, 1.32, 0.04), (0, 0, 0.62), "#2a1e17", rough=0.6, bevel=0.0)       # drawer line
+    for x in (-1.9, 1.9):
+        k.box((0.18, 0.18, 0.1), (x, 0, 0.05), "#111111", rough=0.4, bevel=0.0)   # feet
+    k.box((0.5, 0.35, 0.05), (0, -0.1, 1.03), "#1b1d22", rough=0.3, bevel=0.0)    # TV foot
+    k.box((0.12, 0.1, 0.4), (0, -0.1, 1.25), "#1b1d22", rough=0.3, bevel=0.0)     # TV neck
+    k.box((4.4, 0.1, 2.5), (0, -0.1, 2.7), "#0b0c0f", rough=0.25, bevel=0.03)     # thin panel
+    k.box((4.25, 0.02, 2.35), (0, -0.04, 2.7), "#1e3a8a", emit=1.0, bevel=0.0)    # screen (game)
+    k.box((4.25, 0.02, 0.8), (0, -0.035, 2.05), "#16a34a", emit=1.1, bevel=0.0)
+    k.box((1.2, 0.02, 0.5), (0.9, -0.03, 3.2), "#facc15", emit=1.6, bevel=0.0)
+    k.box((1.0, 0.75, 0.22), (1.4, 0.1, 1.11), "#f4f4f5", rough=0.35, bevel=0.05)  # game console
 
 
 def skateboard(k):

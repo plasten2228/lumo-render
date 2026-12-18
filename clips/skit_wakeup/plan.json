@@ -10,7 +10,7 @@
  "camera": "lively",
  "beats": [
   {
-   "set": "bedroom",
+   "set": "fam_bedroom",
    "place": {
     "me": [
      -5.9,
@@ -68,7 +68,7 @@
    "text": "b0w0 b0w1 b0w2 b0w3 b0w4 b0w5 b0w6."
   },
   {
-   "set": "bedroom",
+   "set": "fam_bedroom",
    "place": {
     "me": [
      -5.9,
@@ -122,7 +122,7 @@
    "text": "b1w0 b1w1 b1w2 b1w3 b1w4 b1w5 b1w6."
   },
   {
-   "set": "bedroom",
+   "set": "fam_bedroom",
    "place": {
     "me": [
      -3.0,
@@ -161,7 +161,7 @@
    "text": "b2w0 b2w1 b2w2 b2w3 b2w4."
   },
   {
-   "set": "bedroom",
+   "set": "fam_bedroom",
    "place": {
     "me": [
      -5.9,
@@ -219,7 +219,7 @@
    "text": "b3w0 b3w1 b3w2 b3w3 b3w4 b3w5."
   },
   {
-   "set": "bedroom",
+   "set": "fam_bedroom",
    "place": {
     "me": [
      -5.9,
@@ -287,7 +287,7 @@
    "text": "b4w0 b4w1 b4w2 b4w3 b4w4 b4w5."
   },
   {
-   "set": "bedroom",
+   "set": "fam_bedroom",
    "place": {
     "me": [
      -1.5,
@@ -329,7 +329,7 @@
    "text": "b5w0 b5w1 b5w2 b5w3 b5w4 b5w5."
   },
   {
-   "set": "bedroom",
+   "set": "fam_bedroom",
    "place": {
     "dad": [
      -2.0,

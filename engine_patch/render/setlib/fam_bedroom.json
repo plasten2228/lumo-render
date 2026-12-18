@@ -1,0 +1,14 @@
+{
+  "use": "the kid's bedroom in the family home, bed, desk, gaming, sleeping, waking up",
+  "look": "room",
+  "surface": "wood",
+  "ambience": null,
+  "stage": [
+    -6,
+    -8,
+    6,
+    6
+  ],
+  "lanes": [],
+  "spots": []
+}

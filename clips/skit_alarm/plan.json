@@ -10,7 +10,7 @@
  "camera": "lively",
  "beats": [
   {
-   "set": "bedroom",
+   "set": "fam_bedroom",
    "place": {
     "mom": [
      3.0,
@@ -60,7 +60,7 @@
    "text": "b0w0 b0w1 b0w2 b0w3 b0w4 b0w5 b0w6."
   },
   {
-   "set": "bedroom",
+   "set": "fam_bedroom",
    "place": {
     "me": [
      -5.9,
@@ -100,7 +100,7 @@
    "text": "b1w0 b1w1 b1w2 b1w3 b1w4 b1w5 b1w6."
   },
   {
-   "set": "bedroom",
+   "set": "fam_bedroom",
    "place": {
     "me": [
      -5.9,
@@ -155,7 +155,7 @@
    "text": "b2w0 b2w1 b2w2 b2w3 b2w4 b2w5 b2w6."
   },
   {
-   "set": "bedroom",
+   "set": "fam_bedroom",
    "place": {
     "me": [
      -3.0,

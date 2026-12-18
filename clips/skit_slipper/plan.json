@@ -10,7 +10,7 @@
  "camera": "lively",
  "beats": [
   {
-   "set": "bedroom",
+   "set": "fam_bedroom",
    "place": {
     "me": [
      -1.0,
@@ -274,7 +274,7 @@
    "text": "b3w0 b3w1 b3w2 b3w3."
   },
   {
-   "set": "bedroom",
+   "set": "fam_bedroom",
    "place": {
     "me": [
      -1.0,
@@ -361,7 +361,7 @@
    "text": "b4w0 b4w1 b4w2 b4w3 b4w4 b4w5 b4w6."
   },
   {
-   "set": "bedroom",
+   "set": "fam_bedroom",
    "place": {
     "me": [
      -1.0,

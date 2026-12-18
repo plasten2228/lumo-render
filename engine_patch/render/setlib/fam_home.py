@@ -17,6 +17,58 @@ from sets import Batch, mat, emit_mat, plane, cutaway, hexcol
 TEX = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))),
                    "assets", "textures")
 
+MODELS = os.path.join(os.path.dirname(TEX), "models")
+
+
+def ph(mid, pos, yaw=0.0, scale=4.0, z=0.0):
+    """A Poly Haven CC0 model (assets/models/<id>/<id>_1k.gltf): metres -> studs (x scale), front (-Y) turned by
+    yaw degrees (0 = faces away from the camera, 180 = faces the camera, 90 = faces +x), base on z."""
+    before = set(bpy.data.objects)
+    bpy.ops.import_scene.gltf(filepath=os.path.join(MODELS, mid, mid + "_1k.gltf"))
+    new = [o for o in bpy.data.objects if o not in before]
+    root = bpy.data.objects.new("ph_" + mid, None)
+    bpy.context.scene.collection.objects.link(root)
+    for o in new:
+        if o.parent is None:
+            o.parent = root
+    root.scale = (scale, scale, scale)
+    root.rotation_euler = (0.0, 0.0, math.radians(yaw))
+    root.location = (pos[0], pos[1], z)
+    return root
+
+
+
+def soft(name, center, size, material, bevel=0.3, subdiv=2, wrinkle=0.0, seed=0):
+    """A soft cushion-like block (mattress, duvet, pillow, headboard): bevelled + subdivided, optional cloth
+    wrinkles (noise displace). center = (x, y, z_center), size = (sx, sy, sz) in studs."""
+    me = bpy.data.meshes.new(name)
+    sx, sy, sz = size[0] / 2, size[1] / 2, size[2] / 2
+    v = [(x, y, z) for x in (-sx, sx) for y in (-sy, sy) for z in (-sz, sz)]
+    f = [(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)]
+    me.from_pydata(v, [], f)
+    me.materials.append(material)
+    ob = bpy.data.objects.new(name, me)
+    bpy.context.scene.collection.objects.link(ob)
+    ob.location = center
+    bv = ob.modifiers.new("bevel", "BEVEL")
+    bv.width = min(bevel, sx * 0.95, sy * 0.95, sz * 0.95)
+    bv.segments = 4
+    if wrinkle:
+        sd0 = ob.modifiers.new("sub0", "SUBSURF")
+        sd0.levels = sd0.render_levels = 3
+        tex = bpy.data.textures.new(name + "_wr", "CLOUDS")
+        tex.noise_scale = 0.9
+        tex.noise_depth = 2
+        dp = ob.modifiers.new("wrinkle", "DISPLACE")
+        dp.texture = tex
+        dp.strength = wrinkle
+        dp.mid_level = 0.5
+    sd = ob.modifiers.new("smooth", "SUBSURF")
+    sd.levels = sd.render_levels = subdiv
+    for poly in me.polygons:
+        poly.use_smooth = True
+    return ob
+
 
 def tmat(name, kind, tile=8.0, tint=None, tint_mix=0.0, rough=0.7, normal=0.5, bright=0.0, metal=0.0):
     """Image texture in world space with box projection (works on floors AND walls of merged batches)."""
@@ -67,9 +119,9 @@ def tmat(name, kind, tile=8.0, tint=None, tint_mix=0.0, rough=0.7, normal=0.5, b
 
 def build(rng, lk):
     X0, X1, Y0, Y1, H = -18.0, 18.0, -13.0, 11.0, 11.0
-    floor = tmat("fh_floor", "floorwood", tile=9.0, rough=0.45, normal=0.4)
+    floor = tmat("fh_floor", "floorwood", tile=9.0, rough=0.45, normal=0.4, tint="#c49a6c", tint_mix=1.0)
     plane("fh_floor", X0 - 30, Y0 - 30, X1 + 30, Y1 + 30, 0.0, floor)
-    wall = tmat("fh_wall", "plaster", tile=10.0, tint="#ece6dc", tint_mix=0.85, rough=0.9, normal=0.25, bright=0.05)
+    wall = tmat("fh_wall", "plaster", tile=10.0, tint="#efe2c4", tint_mix=0.85, rough=0.9, normal=0.25, bright=0.03)
     accent = tmat("fh_accent", "plaster", tile=10.0, tint="#a9c2c9", tint_mix=0.9, rough=0.9, normal=0.25)
     trim = mat("fh_trim", "#fbfaf7", 0.45)
     sky = emit_mat("fh_sky", "#cfe8ff", 2.2)
@@ -163,33 +215,39 @@ def build(rng, lk):
     T.cone((-6.0, -6.0, 3.05), 0.35, 0.3, 1.2, glass, sides=12)                              # vase + flowers
     for k, c in enumerate(("#f7a1c4", "#ffffff", "#f9d342", "#f7a1c4")):
         T.cone((-6.0 + 0.3 * math.cos(k * 1.6), -6.0 + 0.3 * math.sin(k * 1.6), 4.1), 0.25, 0.3, 0.3, mat("fh_flower%d" % k, c, 0.6), sides=8)
-    chair = mat("fh_chair", "#f5f3ee", 0.45)
-    for x in range(-8, 9, 4):
-        T.box((x, -10.0, 1.45), (1.9, 1.9, 0.25), chair)
-        T.box((x, -10.9, 2.9), (1.9, 0.25, 2.7), chair)
-        for dx in (-0.8, 0.8):
-            for dy in (-0.8, 0.8):
-                T.box((x + dx, -10.0 + dy, 0.7), (0.18, 0.18, 1.4), wood)
     T.build()
+    for x in range(-8, 9, 4):                                # real tufted dining chairs (seat ~1.55 studs)
+        ph("dining_chair_02", (x, -10.0), yaw=180, scale=3.4)
 
-    # living corner: sofa, coffee table, plant, floor lamp
+    # living corner: real CC0 furniture (Poly Haven, owner 12-18: "design it all in Blender with materials")
+    ph("sofa_02", (X0 + 2.0, 3.0), yaw=90, scale=4.6)
+    ph("coffee_table_round_01", (X0 + 6.6, 3.0), scale=3.4)
+    ph("potted_plant_01", (-12.6, Y0 + 1.6), scale=4.2)
+    ph("wooden_display_shelves_01", (X0 + 2.4, Y0 + 1.0), yaw=90, scale=4.0)     # back-left corner shelf
+    ph("book_encyclopedia_set_01", (X0 + 0.9, Y0 + 1.0), scale=4.0, z=6.25)
+    ph("ceramic_vase_01", (X0 + 3.6, Y0 + 1.0), scale=4.0, z=6.25)
+    ph("ArmChair_01", (X0 + 6.8, 8.6), yaw=-135, scale=3.8)
+    ph("chess_set", (X0 + 6.6, 3.0), scale=2.6, z=1.67)
+    ph("brass_vase_01", (X0 + 7.6, 4.0), scale=3.0, z=1.67)
+    for y in (-4.0, 0.0, 4.0):                                  # bar stools at the kitchen counter
+        ph("bar_chair_round_01", (X1 - 4.9, y), yaw=90, scale=4.4)
+    ph("ceramic_vase_03", (X1 - 1.4, 5.0), scale=4.0, z=3.7)
+    ph("brass_vase_01", (X1 - 1.4, -6.0), scale=3.0, z=3.7)
+    ph("book_encyclopedia_set_01", (X1 - 1.0, -3.0), yaw=90, scale=3.0, z=3.7)
+    ph("side_table_01", (X0 + 1.6, -2.4), yaw=90, scale=4.0)
+    ph("potted_plant_04", (X0 + 1.6, -2.4), scale=4.5, z=2.2)
+    ph("wall_clock", (X0 + 0.45, -8.4), yaw=90, scale=4.0, z=9.4)
+    TVB = Batch("fh_tv")                                   # modern wall-mounted flat TV over a low walnut console
+    walnut = tmat("fh_walnut", "tablewood", tile=5.0, tint="#4a3324", tint_mix=0.7, rough=0.5, normal=0.3)
+    TVB.box((X0 + 1.0, -8.4, 1.0), (1.8, 7.0, 1.6), walnut)
+    TVB.box((X0 + 1.92, -8.4, 1.0), (0.04, 6.8, 0.05), frame)
+    TVB.box((X0 + 0.45, -8.4, 5.4), (0.15, 6.6, 3.8), mat("fh_tvpanel", "#0b0c0f", 0.25))
+    TVB.box((X0 + 0.54, -8.4, 5.4), (0.02, 6.4, 3.6), emit_mat("fh_tvscreen", "#2b4f8f", 0.9))
+    TVB.build()
+    ph("gaming_console", (X0 + 1.2, -6.6), yaw=90, scale=4.0, z=1.8)
+    ph("potted_plant_04", (X0 + 1.2, -10.6), scale=4.0, z=1.8)
+    ph("potted_plant_02", (X1 - 1.8, 8.6), scale=3.8)
     L = Batch("fh_living")
-    sofa = tmat("fh_sofa", "sofa", tile=4.0, tint="#5d7186", tint_mix=0.85, rough=0.95, normal=0.7)
-    L.box((X0 + 2.0, 3.0, 1.0), (3.2, 9.0, 2.0), sofa)               # seat block
-    L.box((X0 + 0.9, 3.0, 2.8), (1.0, 9.0, 3.2), sofa)               # back
-    for y in (-1.3, 7.3):
-        L.box((X0 + 2.0, y, 2.2), (3.2, 0.8, 2.0), sofa)             # arms
-    for k, c in enumerate(("#f2c14e", "#e8e1d4")):
-        L.box((X0 + 1.8, 0.8 + k * 4.2, 2.6), (0.7, 1.6, 1.4), mat("fh_pillow%d" % k, c, 0.9))
-    L.box((X0 + 6.0, 3.0, 1.0), (2.6, 4.0, 0.2), wood)                # coffee table
-    for dx in (-1.1, 1.1):
-        for dy in (-1.7, 1.7):
-            L.box((X0 + 6.0 + dx, 3.0 + dy, 0.45), (0.2, 0.2, 0.9), wood)
-    L.cone((X0 + 1.6, Y0 + 1.6, 0.0), 0.9, 1.1, 1.6, mat("fh_pot", "#c76b4a", 0.7), sides=14)   # plant
-    green = [mat("fh_leaf%d" % i, c, 0.7) for i, c in enumerate(("#3f7d3a", "#5a9a4a", "#2e6b34"))]
-    for k in range(9):
-        a = k * 0.7
-        L.cone((X0 + 1.6 + 0.5 * math.cos(a), Y0 + 1.6 + 0.5 * math.sin(a), 1.6 + 0.35 * (k % 3)), 0.55, 0.0, 2.6 + 0.4 * (k % 3), green[k % 3], sides=5, rot=a)
     L.cone((X0 + 2.0, 9.4, 0.0), 0.6, 0.6, 0.15, frame, sides=12)       # floor lamp
     L.box((X0 + 2.0, 9.4, 3.4), (0.15, 0.15, 6.6), frame)
     L.cone((X0 + 2.0, 9.4, 6.3), 0.9, 0.55, 1.2, emit_mat("fh_lampshade", "#fff1d6", 1.5), sides=16)
