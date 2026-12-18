@@ -801,8 +801,8 @@
    "set": "maze_exit",
    "place": {
     "theo": [
-     11,
-     -6,
+     0,
+     -5,
      0
     ]
    },
@@ -811,20 +811,27 @@
      "who": "theo",
      "do": "walk",
      "to": [
-      14,
-      -3.0
+      0,
+      -2.5
      ],
-     "at": "w2"
+     "at": "w1"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
     }
    ],
    "shots": [
     {
      "at": 0,
      "on": "theo",
-     "size": "wide",
+     "size": 0.7,
      "height": "chest",
      "az": 0,
-     "world_az": true
+     "world_az": true,
+     "still": true
     }
    ],
    "life": [
@@ -835,13 +842,13 @@
     {
      "text": "BAKERY",
      "pos": [
-      14,
-      -2.5,
-      7
+      0,
+      -7.5,
+      4.6
      ],
      "show": 0,
      "color": "#facc15",
-     "size": 1.4
+     "size": 1.0
     }
    ],
    "look": "dusk",
