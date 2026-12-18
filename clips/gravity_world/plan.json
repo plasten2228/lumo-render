@@ -482,25 +482,27 @@
    "do": [
     {
      "who": "dad",
-     "do": "pose",
-     "pose": "facepalm",
-     "at": "w1",
-     "face": "sleep"
+     "do": "face",
+     "face": "sleep",
+     "at": "w1"
     },
     {
      "who": "dad",
-     "do": "sleep",
-     "on": "bed",
-     "at": "w5"
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w5",
+     "face": "sleep"
     }
    ],
    "shots": [
     {
      "at": 0,
      "on": "dad",
-     "size": 0.7,
-     "height": "high",
-     "az": 15
+     "size": 1.0,
+     "height": "chest",
+     "az": 15,
+     "move": "push",
+     "amount": 0.3
     }
    ],
    "life": [
