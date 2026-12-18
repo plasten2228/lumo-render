@@ -464,7 +464,7 @@
    ],
    "signs": [
     {
-     "text": "→",
+     "text": "SIDEWAYS",
      "over": "tess",
      "show": "w1",
      "color": "#ffffff",
@@ -617,7 +617,7 @@
    ],
    "signs": [
     {
-     "text": "✦",
+     "text": "GLOW",
      "over": "tess",
      "show": "w3",
      "color": "#60a5fa",
