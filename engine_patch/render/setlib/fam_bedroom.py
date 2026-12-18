@@ -92,7 +92,7 @@ def build(rng, lk):
 
     # bed (same spot as the built-in bedroom; top of the duvet ~2.5): walnut frame + soft mattress, wrinkled navy
     # duvet folded back over a white sheet, puffy pillows, a tall upholstered headboard
-    bx, by = -X + 3.4, -3.0
+    bx, by = -X + 4.6, -3.2             # 1.3 clear of the accent wall (owner: bed was in the wall)
     bb = Batch("fb_bedframe")
     bb.box((bx, by, 0.55), (6.6, 10.6, 0.7), walnut)
     for dx in (-3.0, 3.0):
@@ -109,10 +109,10 @@ def build(rng, lk):
         soft("fb_pillow%d" % k, (px, by - 4.0, 2.35), (2.7, 1.5, 0.75), pil, bevel=0.35, subdiv=3)
     soft("fb_cushion", (bx, by - 3.2, 2.45), (1.6, 0.9, 0.9), mat("fb_cush", "#c49a3c", 0.9), bevel=0.3, subdiv=3)
     head = mat("fb_head", "#9a9ea5", 0.95)
-    soft("fb_headboard", (bx, -8.5, 3.1), (7.0, 0.7, 5.4), head, bevel=0.35)
+    soft("fb_headboard", (bx, -Y + 1.05, 3.1), (6.8, 0.6, 5.4), head, bevel=0.3)
     soft("fb_throw", (bx, by + 4.4, 2.3), (6.7, 1.4, 0.35), tmat("fb_throwt", "rug", tile=2.0, tint="#c9b79a", tint_mix=1.0, rough=1.0, normal=0.6), bevel=0.15, wrinkle=0.1)
-    ph("painted_wooden_nightstand", (-X + 1.4, -9.0 + 0.2), yaw=180, scale=3.6)   # left of the headboard
-    ph("desk_lamp_arm_01", (-X + 1.4, -8.8), yaw=150, scale=3.0, z=2.25)
+    ph("painted_wooden_nightstand", (bx + 4.9, -Y + 1.3), yaw=180, scale=3.6)   # right of the headboard
+    ph("desk_lamp_arm_01", (bx + 4.9, -Y + 1.4), yaw=150, scale=3.0, z=2.25)
 
     # desk + chair on the right wall (same desk top as the built-in bedroom)
     db = Batch("fb_desk")
@@ -127,7 +127,7 @@ def build(rng, lk):
     ph("gaming_console", (X - 1.6, 4.6), yaw=-90, scale=4.0, z=3.15)
 
     # dresser + clock + plants
-    ph("drawer_cabinet", (-5.0, -Y + 1.2), yaw=180, scale=3.4)
+    ph("drawer_cabinet", (-X + 1.2, 5.0), yaw=90, scale=3.4)        # against the accent wall, past the bed foot
     ph("potted_plant_02", (X - 1.6, -Y + 1.6), scale=3.8)
     ph("potted_plant_01", (X - 1.6, Y - 2.2), scale=3.6)
     ph("wooden_display_shelves_01", (X - 1.0, -5.2), scale=4.0)               # shelf next to the desk
