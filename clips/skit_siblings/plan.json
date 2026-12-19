@@ -13,12 +13,12 @@
    "set": "fam_home",
    "place": {
     "me": [
-     -2.6,
+     -3.068,
      -1.0,
      18
     ],
     "sis": [
-     2.6,
+     3.068,
      -1.0,
      -18
     ]
@@ -56,15 +56,13 @@
     {
      "who": "sis",
      "do": "pose",
-     "pose": "hips",
+     "pose": "arms_crossed",
      "at": "w4+0.1"
     },
     {
      "who": "sis",
-     "do": "look",
-     "turn": -12,
-     "nod": 4,
-     "at": "w1"
+     "do": "nod",
+     "at": "w5"
     }
    ],
    "shots": [
@@ -97,12 +95,12 @@
    "set": "fam_home",
    "place": {
     "me": [
-     -2.6,
+     -3.068,
      -1.0,
      18
     ],
     "sis": [
-     2.6,
+     3.068,
      -1.0,
      -18
     ]
@@ -128,28 +126,24 @@
     {
      "who": "me",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "think",
      "at": "w0+0.1"
     },
     {
      "who": "me",
      "do": "pose",
-     "pose": "hips",
+     "pose": "arms_crossed",
      "at": "w3"
     },
     {
      "who": "me",
-     "do": "look",
-     "turn": 12,
-     "nod": 4,
-     "at": "w1"
+     "do": "nod",
+     "at": "w3"
     },
     {
      "who": "sis",
-     "do": "look",
-     "turn": -12,
-     "nod": 4,
-     "at": "w1"
+     "do": "nod",
+     "at": "w3"
     }
    ],
    "shots": [
@@ -172,12 +166,12 @@
    "set": "fam_home",
    "place": {
     "me": [
-     -2.6,
+     -3.068,
      -1.0,
      18
     ],
     "sis": [
-     2.6,
+     3.068,
      -1.0,
      -18
     ]
@@ -206,21 +200,19 @@
     {
      "who": "sis",
      "do": "pose",
-     "pose": "hips",
+     "pose": "arms_crossed",
      "at": "w0+0.1"
     },
     {
      "who": "sis",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "think",
      "at": "w3"
     },
     {
      "who": "sis",
-     "do": "look",
-     "turn": -12,
-     "nod": 4,
-     "at": "w1"
+     "do": "nod",
+     "at": "w3"
     }
    ],
    "shots": [
@@ -299,17 +291,17 @@
    "set": "fam_home",
    "place": {
     "me": [
-     -2.6,
+     -2.618,
      -1.0,
      18
     ],
     "sis": [
-     2.6,
+     3.518,
      -1.0,
      -18
     ],
     "mom": [
-     -7.5,
+     -8.4,
      -5.0,
      40
     ]
@@ -350,21 +342,19 @@
     {
      "who": "me",
      "do": "pose",
-     "pose": "hands_on_head",
+     "pose": "arms_crossed",
      "at": "w0+0.1"
     },
     {
      "who": "me",
      "do": "pose",
-     "pose": "cover",
+     "pose": "think",
      "at": "w3"
     },
     {
      "who": "me",
-     "do": "look",
-     "turn": 12,
-     "nod": 4,
-     "at": "w1"
+     "do": "nod",
+     "at": "w5"
     },
     {
      "who": "mom",
@@ -384,7 +374,7 @@
     {
      "at": 0,
      "on": {
-      "x": 2.6,
+      "x": 3.518,
       "y": 0.4
      },
      "size": 1.18,
@@ -401,7 +391,7 @@
     {
      "name": "slipper",
      "pos": [
-      2.6,
+      3.518,
       -1.0,
       4.8
      ],
@@ -414,7 +404,7 @@
      "path": [
       [
        0,
-       -7.0,
+       -7.81,
        -4.7,
        0,
        4.6,
@@ -422,7 +412,7 @@
       ],
       [
        0.3,
-       -7.0,
+       -7.81,
        -4.7,
        0,
        4.6,
@@ -430,7 +420,7 @@
       ],
       [
        0.75,
-       2.6,
+       3.518,
        -1.0,
        540,
        4.8,
@@ -633,11 +623,11 @@
   }
  ],
  "sizes": {
-  "me": 0.9,
-  "sis": 0.92,
-  "dad": 1.08,
-  "mom": 1.0,
-  "gpa": 0.98,
-  "gma": 0.95
+  "me": 1.035,
+  "sis": 1.058,
+  "dad": 1.242,
+  "mom": 1.15,
+  "gpa": 1.127,
+  "gma": 1.092
  }
 }

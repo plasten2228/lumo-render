@@ -241,47 +241,16 @@ def nose(d, skin, head):
     return [acc('nose', 'Head', m, 'gear_skin.png', SKIN)]
 
 
-def floral_tex(path, base=(246, 214, 224), size=512, seed=7):
-    """pastel fabric with small five-petal flowers (original print)."""
-    from PIL import Image, ImageDraw
-    rng = np.random.default_rng(seed); im = Image.new('RGB', (size, size), base); dr = ImageDraw.Draw(im)
-    cols = [(236, 120, 150), (250, 250, 250), (140, 190, 120), (248, 196, 90)]
-    for _ in range(70):
-        x, y = rng.uniform(0, size, 2); r = rng.uniform(7, 12); c = cols[rng.integers(0, 3)]
-        for k in range(5):
-            a = k * 2 * np.pi / 5
-            dr.ellipse([x + r * np.cos(a) - r * 0.6, y + r * np.sin(a) - r * 0.6, x + r * np.cos(a) + r * 0.6, y + r * np.sin(a) + r * 0.6], fill=c)
-        dr.ellipse([x - r * 0.4, y - r * 0.4, x + r * 0.4, y + r * 0.4], fill=cols[3])
-    im.save(path)
-
-
-def apron(d):
-    """mom's floral apron: bib, waist band and two pocket patches on the torso front."""
-    floral_tex(os.path.join(d, 'gear_floral.png'))
-    flat_tex(os.path.join(d, 'gear_apronband.png'), (238, 160, 182), noise=3)
-    Z = 0.57
-    bib = _box(-0.62, 0.62, -1.0, 0.72, -Z - 0.05, -Z - 0.005)
-    band = _box(-1.16, 1.16, -0.62, -0.46, -Z - 0.07, Z + 0.07)
-    strap = _merge([_box(-0.6, -0.48, 0.72, 1.0, -Z - 0.05, -Z - 0.005), _box(0.48, 0.6, 0.72, 1.0, -Z - 0.05, -Z - 0.005)])
-    pocket = _box(-0.32, 0.32, -0.92, -0.66, -Z - 0.075, -Z - 0.04)
-    return [acc('apron', 'Torso', bib, 'gear_floral.png', CLOTH), acc('apron_band', 'Torso', _merge([band, strap, pocket]), 'gear_apronband.png', CLOTH)]
-
-
-def mustache(d, color=(70, 60, 55)):
-    flat_tex(os.path.join(d, 'gear_stache.png'), color, noise=3)
-    return [acc('stache', 'Head', _box(-0.30, 0.30, -0.22, -0.08, -0.62, -0.55), 'gear_stache.png', CLOTH)]
-
-
 DRESS = {
     'fam_dad': lambda d, av: leather_jacket(d) + jeans_gear(d) + neck_chain(d),
-    'fam_mom': lambda d, av: leather_jacket(d, hexc('#E3C2B4'), 0.48, 'knit', 'knit', lapels=False, collar=False) + apron(d),
+    'fam_mom': lambda d, av: leather_jacket(d, hexc('#E3C2B4'), 0.48, 'knit', 'knit', lapels=False, collar=False),
     'fam_grandma': lambda d, av: leather_jacket(d, hexc('#C7A8DE'), 0.46, 'knit', 'knit', lapels=False, collar=False),
     'fam_grandpa': lambda d, av: leather_jacket(d, hexc('#7A5430'), 0.12, 'knit', 'vest', lapels=True, collar=False,
                                                 pockets=False, sleeves=False) + jeans_gear(d, (110, 78, 50)),
     'fam_kid': lambda d, av: leather_jacket(d, hexc('#1F2A44'), 0.40, 'fleece', 'hoodie', lapels=False, collar=False,
                                             pockets=False, hood=True) + jeans_gear(d, (70, 100, 150)),
-    'fam_sis': lambda d, av: leather_jacket(d, hexc('#B07A8C'), 0.40, 'fleece', 'hoodie', lapels=False, collar=False,
-                                            pockets=True, hood=False) + jeans_gear(d, (34, 35, 42)),
+    'fam_sis': lambda d, av: leather_jacket(d, hexc('#857C8F'), 0.02, 'fleece', 'hoodie', lapels=False, collar=False,
+                                            pockets=True, hood=True) + jeans_gear(d, (34, 35, 42)),
     'fam_rich': lambda d, av: leather_jacket(d, hexc('#5E1A2B'), 0.32, 'suit', 'suit', collar=False) + neck_chain(d),
     'fam_biker': lambda d, av: leather_jacket(d) + jeans_gear(d, (35, 37, 43)) + neck_chain(d),
     'fam_gym': lambda d, av: [],
