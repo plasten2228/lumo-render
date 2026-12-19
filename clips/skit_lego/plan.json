@@ -410,10 +410,13 @@
    "shots": [
     {
      "at": 0,
-     "on": "me",
-     "size": "medium",
+     "on": {
+      "x": 2.0,
+      "y": 2.4
+     },
+     "size": 1.18,
      "height": "ground",
-     "az": -10,
+     "az": 25,
      "punch": "w0"
     }
    ],
@@ -475,5 +478,13 @@
    ],
    "text": "b6w0 b6w1 b6w2 b6w3 b6w4 b6w5 b6w6."
   }
- ]
+ ],
+ "sizes": {
+  "me": 0.7,
+  "sis": 0.8,
+  "dad": 1.08,
+  "mom": 1.0,
+  "gpa": 0.98,
+  "gma": 0.95
+ }
 }

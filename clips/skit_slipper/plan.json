@@ -29,9 +29,9 @@
      "who": "me",
      "do": "jump",
      "at": "w0",
-     "dx": 2.0,
+     "dx": 1.0,
      "dy": 0.0,
-     "height": 3.8
+     "height": 2.4
     },
     {
      "who": "me",
@@ -55,7 +55,7 @@
     {
      "at": 0,
      "on": "me",
-     "size": "medium",
+     "size": 0.401,
      "height": "chest",
      "az": 15,
      "punch": "w0"
@@ -385,8 +385,11 @@
    "shots": [
     {
      "at": 0,
-     "on": "me",
-     "size": "medium",
+     "on": {
+      "x": -1.0,
+      "y": 0.4
+     },
+     "size": 1.18,
      "height": "ground",
      "az": 10,
      "punch": "w0"
@@ -487,5 +490,13 @@
    ],
    "text": "b6w0 b6w1 b6w2 b6w3 b6w4 b6w5 b6w6."
   }
- ]
+ ],
+ "sizes": {
+  "me": 0.7,
+  "sis": 0.8,
+  "dad": 1.08,
+  "mom": 1.0,
+  "gpa": 0.98,
+  "gma": 0.95
+ }
 }

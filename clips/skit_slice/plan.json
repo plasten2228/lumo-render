@@ -340,7 +340,7 @@
      "on": "gma",
      "size": 1.18,
      "height": "chest",
-     "az": 0,
+     "az": -25,
      "whip": true
     }
    ],
@@ -1000,5 +1000,13 @@
    ],
    "text": "b8w0 b8w1 b8w2 b8w3 b8w4 b8w5 b8w6 b8w7 b8w8."
   }
- ]
+ ],
+ "sizes": {
+  "me": 0.7,
+  "sis": 0.8,
+  "dad": 1.08,
+  "mom": 1.0,
+  "gpa": 0.98,
+  "gma": 0.95
+ }
 }

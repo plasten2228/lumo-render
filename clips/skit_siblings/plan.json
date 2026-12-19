@@ -276,9 +276,12 @@
    "shots": [
     {
      "at": 0,
-     "on": "sis",
-     "size": "medium",
-     "height": "chest",
+     "on": {
+      "x": 2.6,
+      "y": 0.4
+     },
+     "size": 1.18,
+     "height": "ground",
      "az": -15,
      "punch": "w2"
     }
@@ -451,9 +454,12 @@
    "shots": [
     {
      "at": 0,
-     "on": "me",
-     "size": "medium",
-     "height": "chest",
+     "on": {
+      "x": -2.6,
+      "y": 0.4
+     },
+     "size": 1.18,
+     "height": "ground",
      "az": 15,
      "punch": "w2"
     }
@@ -518,5 +524,13 @@
    ],
    "text": "b7w0 b7w1 b7w2 b7w3 b7w4."
   }
- ]
+ ],
+ "sizes": {
+  "me": 0.7,
+  "sis": 0.8,
+  "dad": 1.08,
+  "mom": 1.0,
+  "gpa": 0.98,
+  "gma": 0.95
+ }
 }
