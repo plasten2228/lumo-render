@@ -91,6 +91,25 @@
      "do": "face",
      "face": "laugh",
      "at": "w2"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "think",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3"
+    },
+    {
+     "who": "sis",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -148,6 +167,25 @@
      "do": "face",
      "face": "evil",
      "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "think",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -201,6 +239,25 @@
      "do": "face",
      "face": "terror",
      "at": "w0"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "think",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -257,6 +314,25 @@
      "do": "face",
      "face": "scream",
      "at": 0
+    },
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "think",
+     "at": "w3"
+    },
+    {
+     "who": "gpa",
+     "do": "look",
+     "turn": 12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -373,8 +449,8 @@
   }
  ],
  "sizes": {
-  "me": 0.7,
-  "sis": 0.8,
+  "me": 0.88,
+  "sis": 0.92,
   "dad": 1.08,
   "mom": 1.0,
   "gpa": 0.98,

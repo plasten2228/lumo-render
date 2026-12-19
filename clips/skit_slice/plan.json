@@ -113,6 +113,44 @@
      "do": "face",
      "face": "shock",
      "at": "w1"
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w3"
+    },
+    {
+     "who": "gma",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w3"
+    },
+    {
+     "who": "sis",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -248,6 +286,44 @@
      "do": "face",
      "face": "sus",
      "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "think",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3"
+    },
+    {
+     "who": "gma",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "think",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3"
+    },
+    {
+     "who": "sis",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -332,6 +408,44 @@
      "do": "face",
      "face": "evil",
      "at": 0
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "think",
+     "at": "w3"
+    },
+    {
+     "who": "gma",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "think",
+     "at": "w3"
+    },
+    {
+     "who": "sis",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -433,6 +547,44 @@
      "do": "face",
      "face": "grin",
      "at": "w2"
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "think",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3"
+    },
+    {
+     "who": "gma",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "think",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3"
+    },
+    {
+     "who": "sis",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -550,6 +702,53 @@
      ],
      "face": "angry",
      "at": "w4"
+    },
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3+0.1"
+    },
+    {
+     "who": "gpa",
+     "do": "look",
+     "turn": 12,
+     "nod": 4,
+     "at": "w1"
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w4+0.1"
+    },
+    {
+     "who": "gma",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
+    },
+    {
+     "who": "sis",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -647,6 +846,82 @@
      "do": "face",
      "face": "shock",
      "at": "w3"
+    },
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "think",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3"
+    },
+    {
+     "who": "gpa",
+     "do": "look",
+     "turn": 12,
+     "nod": 4,
+     "at": "w1"
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "think",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3"
+    },
+    {
+     "who": "gma",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "think",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "think",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3"
+    },
+    {
+     "who": "sis",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -747,6 +1022,82 @@
      "do": "face",
      "face": "sad",
      "at": "w2"
+    },
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "gpa",
+     "do": "pose",
+     "pose": "think",
+     "at": "w3"
+    },
+    {
+     "who": "gpa",
+     "do": "look",
+     "turn": 12,
+     "nod": 4,
+     "at": "w1"
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "think",
+     "at": "w3"
+    },
+    {
+     "who": "gma",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "think",
+     "at": "w3"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "think",
+     "at": "w3"
+    },
+    {
+     "who": "sis",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -855,6 +1206,63 @@
      "do": "face",
      "face": "joy",
      "at": "w3"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "think",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "think",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3"
+    },
+    {
+     "who": "sis",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "think",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "gma",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3"
+    },
+    {
+     "who": "gma",
+     "do": "look",
+     "turn": 12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -1002,8 +1410,8 @@
   }
  ],
  "sizes": {
-  "me": 0.7,
-  "sis": 0.8,
+  "me": 0.88,
+  "sis": 0.92,
   "dad": 1.08,
   "mom": 1.0,
   "gpa": 0.98,

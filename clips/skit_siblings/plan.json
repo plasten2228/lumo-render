@@ -52,6 +52,19 @@
       -2.6,
       -1.0
      ]
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w4+0.1"
+    },
+    {
+     "who": "sis",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -111,6 +124,32 @@
      "do": "face",
      "face": "angry",
      "at": 0
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": 12,
+     "nod": 4,
+     "at": "w1"
+    },
+    {
+     "who": "sis",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -163,6 +202,25 @@
      "do": "face",
      "face": "angry",
      "at": 0
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "sis",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3"
+    },
+    {
+     "who": "sis",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -202,6 +260,23 @@
      "do": "face",
      "face": "furious",
      "at": "w2"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "point",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "nod",
+     "at": "w4"
     }
    ],
    "shots": [
@@ -271,6 +346,38 @@
      "do": "face",
      "face": "shock",
      "at": "w2"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "me",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w3"
+    },
+    {
+     "who": "me",
+     "do": "look",
+     "turn": 12,
+     "nod": 4,
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w3+0.1"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "turn": 12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -526,8 +633,8 @@
   }
  ],
  "sizes": {
-  "me": 0.7,
-  "sis": 0.8,
+  "me": 0.88,
+  "sis": 0.92,
   "dad": 1.08,
   "mom": 1.0,
   "gpa": 0.98,

@@ -104,6 +104,19 @@
      "do": "face",
      "face": "love",
      "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "think",
+     "at": "w4+0.1"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -370,8 +383,8 @@
   }
  ],
  "sizes": {
-  "me": 0.7,
-  "sis": 0.8,
+  "me": 0.88,
+  "sis": 0.92,
   "dad": 1.08,
   "mom": 1.0,
   "gpa": 0.98,

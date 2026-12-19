@@ -180,6 +180,17 @@
       0,
       5
      ]
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "point",
+     "at": "w5+0.1"
+    },
+    {
+     "who": "mom",
+     "do": "nod",
+     "at": "w6"
     }
    ],
    "shots": [
@@ -240,6 +251,19 @@
      "do": "face",
      "face": "shock",
      "at": "w4"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w5+0.1"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "turn": 12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -329,8 +353,8 @@
   }
  ],
  "sizes": {
-  "me": 0.7,
-  "sis": 0.8,
+  "me": 0.88,
+  "sis": 0.92,
   "dad": 1.08,
   "mom": 1.0,
   "gpa": 0.98,

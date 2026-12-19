@@ -212,6 +212,17 @@
      "who": "dad",
      "do": "shock",
      "at": "w1"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w4+0.1"
+    },
+    {
+     "who": "dad",
+     "do": "nod",
+     "at": "w4"
     }
    ],
    "shots": [
@@ -600,8 +611,8 @@
   }
  ],
  "sizes": {
-  "me": 0.7,
-  "sis": 0.8,
+  "me": 0.88,
+  "sis": 0.92,
   "dad": 1.08,
   "mom": 1.0,
   "gpa": 0.98,

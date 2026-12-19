@@ -123,6 +123,19 @@
      "do": "face",
      "face": "happy",
      "at": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "think",
+     "at": "w6+0.1"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -182,6 +195,25 @@
      "who": "mom",
      "do": "face",
      "face": "love",
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "think",
+     "at": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
      "at": "w1"
     }
    ],
@@ -322,6 +354,19 @@
      "do": "face",
      "face": "terror",
      "at": "w1"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w6+0.1"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -405,6 +450,25 @@
      "do": "face",
      "face": "sob",
      "at": "w3"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "think",
+     "at": "w0+0.1"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w3"
+    },
+    {
+     "who": "dad",
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -436,8 +500,8 @@
   }
  ],
  "sizes": {
-  "me": 0.7,
-  "sis": 0.8,
+  "me": 0.88,
+  "sis": 0.92,
   "dad": 1.08,
   "mom": 1.0,
   "gpa": 0.98,
