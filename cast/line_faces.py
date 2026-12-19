@@ -57,6 +57,8 @@ def _mouth(d, kind):
         d.line([((CX - 45) * S, MY * S), ((CX + 45) * S, MY * S)], fill=INK, width=10 * S)
     elif kind == 'frown':
         d.arc([(CX - 60) * S, (MY - 6) * S, (CX + 60) * S, (MY + 70) * S], 205, 335, fill=INK, width=10 * S)
+    elif kind == 'grin':                      # small open smile
+        d.chord([(CX - 60) * S, (MY - 75) * S, (CX + 60) * S, (MY + 45) * S], 0, 180, fill=INK)
     elif kind in ('open', 'laugh'):           # black D mouth with a white teeth band
         h = 95 if kind == 'laugh' else 70
         box = [(CX - 95) * S, (MY - 40 - h) * S, (CX + 95) * S, (MY - 40 + h) * S]
@@ -79,8 +81,8 @@ def _mouth(d, kind):
 
 # name: (eyes, brow angle or None, brow lift, mouth, extra)
 SPEC = {
-    'neutral': ('dot', 4, 0, 'flat', None), 'talk': ('dot', 0, 0, 'smile', None), 'happy': ('dot', -4, 6, 'smile', None),
-    'joy': ('happy', -6, 10, 'open', None), 'laugh': ('happy', -8, 12, 'laugh', None), 'grin': ('dot', 0, 4, 'open', None),
+    'neutral': ('dot', None, 0, 'smile', None), 'talk': ('dot', None, 0, 'grin', None), 'happy': ('dot', None, 0, 'smile', None),
+    'joy': ('happy', -6, 10, 'open', None), 'laugh': ('happy', -8, 12, 'laugh', None), 'grin': ('dot', None, 0, 'open', None),
     'blushing': ('happy', -6, 6, 'smile', 'blush'), 'smug': ('lid', 10, 0, 'smirk', None), 'stare': ('small', 0, 0, 'flat', None),
     'sus': ('lid', 14, -4, 'flat', None), 'evil': ('lid', 22, -4, 'smirk', None), 'blank': ('small', 0, 0, 'flat', None),
     'shock': ('wide', -12, 16, 'o', None), 'terror': ('wide', -20, 14, 'open', 'sweat'), 'scream': ('wide', -18, 16, 'laugh', None),
