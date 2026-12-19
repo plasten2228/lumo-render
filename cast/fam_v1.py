@@ -5,7 +5,7 @@ Run from kitroot/town-story-engine:  python3 /home/user/lumo-render/cast/fam_v1.
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import our_outfits as O
-import meme_faces_v1 as M
+import line_faces as M          # owner 12-19: Hawks-like thin line faces (the meme faces were not liked)
 
 FAM = {
   'fam_kid':     ('jax',     'the cheeky kid (me)', dict(top=dict(style='jacket', color='#1C1C22', trim='#1C1C22', inner='#F4F4F2', fabric='fleece'), bottom=dict(style='jeans', color='#3A5F9A', shoes='#F4F4F4', sole='#1C1C22', accent='#D93025')), None),
@@ -36,5 +36,7 @@ if __name__ == '__main__':
         j = os.path.join('assets', 'avatars_classic', n, 'avatar.json'); a = json.load(open(j))
         a['accessories'] = [x for x in a.get('accessories', []) if not str(x.get('id', x.get('name', ''))).startswith('gear_') and not str(x.get('name', '')).startswith('gear_')]
         json.dump(a, open(j, 'w'))
+        import subprocess              # owner 12-19: "same people, change only the clothes" -> the new 3D clothes
+        subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'gear.py'), n], check=True)
         import shutil; shutil.rmtree(os.path.join('assets', 'avatars_classic', n, 'faces'), ignore_errors=True)
         M.install(n)

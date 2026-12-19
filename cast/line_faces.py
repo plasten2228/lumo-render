@@ -126,7 +126,11 @@ def draw(name):
                    (y + 34 + 30 * math.sin(r)) * S], a + 135, a + 225, fill=(200, 40, 40, 255), width=9 * S)
     if extra == 'zz':
         d.text(((CX + 170) * S, (EY - 190) * S), 'z', fill=INK)
-    return im.resize((1024, 1024), Image.LANCZOS).filter(ImageFilter.SMOOTH)
+    im = im.resize((1024, 1024), Image.LANCZOS)
+    Z = 2.2                                    # features fill the face area like the reference channels
+    big = im.resize((int(1024 * Z), int(1024 * Z)), Image.LANCZOS)
+    cx, cy = int(512 * Z), int(593 * Z)
+    return big.crop((cx - 512, cy - 640, cx + 512, cy + 384)).filter(ImageFilter.SMOOTH)
 
 
 def install(avatar, neutral=None):
