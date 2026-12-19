@@ -115,7 +115,7 @@ if __name__ == '__main__':
         O.build(n, base, role, S, h)
         big_head(n); wide_body(n)
         whiten(n)
-        import sheet_faces; sheet_faces.install(n, NEUTRAL.get(n), adult=n in ('fam_kid', 'fam_sis', 'fam_mom', 'fam_dad', 'fam_grandpa', 'fam_grandma', 'fam_rich', 'fam_gym', 'fam_biker', 'fam_goof'))     # owner's own expressions sheet (2026-12-18)
+        import line_faces; line_faces.install(n, NEUTRAL.get(n))     # owner 12-19: mature line faces (the sheet faces read childish)
         if n in ('fam_grandpa', 'fam_grandma'):
             import glob as G
             from PIL import Image

@@ -58,7 +58,7 @@ jobs:
           s.update(blender='/tmp/blender/blender', render_jobs=2)
           json.dump(s, open(p, 'w'))
           EOF
-          cd /tmp/tse && python $GITHUB_WORKSPACE/cast/our_outfits.py | tail -1 && python $GITHUB_WORKSPACE/cast/old_faces.py | tail -1 && GY=0.16 GZ=-0.48 GS=1.15 python $GITHUB_WORKSPACE/brand/make_hero.py | tail -1 && python $GITHUB_WORKSPACE/stories/lie_sinks_cast.py | tail -1 && python $GITHUB_WORKSPACE/cast/teen_faces.py&& python $GITHUB_WORKSPACE/cast/teen_faces.py python $GITHUB_WORKSPACE/cast/teen_faces.py && python $GITHUB_WORKSPACE/brand/make_world_hero.py hero_volt | tail -1 && python $GITHUB_WORKSPACE/cast/teen_faces.py hero_volt && python $GITHUB_WORKSPACE/cast/fam_cast.py | tail -2 && python $GITHUB_WORKSPACE/cast/gear.py | tail -2
+          cd /tmp/tse && python $GITHUB_WORKSPACE/cast/our_outfits.py | tail -1 && python $GITHUB_WORKSPACE/cast/old_faces.py | tail -1 && GY=0.16 GZ=-0.48 GS=1.15 python $GITHUB_WORKSPACE/brand/make_hero.py | tail -1 && python $GITHUB_WORKSPACE/stories/lie_sinks_cast.py | tail -1 && python $GITHUB_WORKSPACE/cast/teen_faces.py&& python $GITHUB_WORKSPACE/cast/teen_faces.py python $GITHUB_WORKSPACE/cast/teen_faces.py && python $GITHUB_WORKSPACE/brand/make_world_hero.py hero_volt | tail -1 && python $GITHUB_WORKSPACE/cast/teen_faces.py hero_volt && python $GITHUB_WORKSPACE/cast/fam_cast.py | tail -2 && python $GITHUB_WORKSPACE/cast/gear.py | tail -2 && python $GITHUB_WORKSPACE/cast/fam_v1.py | tail -1
       - name: render group ${{ matrix.group }}
         env:
           ONLY: ${{ inputs.only }}
