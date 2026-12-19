@@ -29,8 +29,7 @@ jobs:
           pip -q install numpy scipy pillow opencv-python-headless soundfile
       - name: blender
         run: |
-          cd /tmp && for i in 1 2 3; do wget -q https://download.blender.org/release/Blender5.2/blender-5.2.6-linux-x64.tar.xz -O b.tar.xz && break; sleep 20; done; [ -s b.tar.xz ] \
-            || wget -q https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz -O b.tar.xz
+          cd /tmp && F=Blender5.2/blender-5.2.6-linux-x64.tar.xz; ok=; for i in 1 2 3; do for M in https://download.blender.org/release https://mirrors.ocf.berkeley.edu/blender/release https://ftp.halifax.rwth-aachen.de/blender/release https://mirror.clarkson.edu/blender/release; do rm -f b.tar.xz; wget -q --tries=2 --timeout=60 $M/$F -O b.tar.xz && tar tJf b.tar.xz >/dev/null 2>&1 && ok=1 && break 2; done; sleep 30; done; [ -n "$ok" ]  # mirrors: blender.org download failed 12-18
           mkdir -p /tmp/blender && tar xf b.tar.xz -C /tmp/blender --strip-components=1 && rm b.tar.xz
           /tmp/blender/blender --version | head -1
       - name: engine + our files + our cast
