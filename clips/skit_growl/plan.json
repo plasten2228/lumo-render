@@ -74,36 +74,40 @@
     {
      "who": "mom",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "think",
      "at": "w0+0.1"
     },
     {
      "who": "mom",
      "do": "pose",
-     "pose": "think",
+     "pose": "rest",
      "at": "w3"
     },
     {
      "who": "mom",
-     "do": "nod",
-     "at": "w5"
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     },
     {
      "who": "dad",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "think",
      "at": "w0+0.1"
     },
     {
      "who": "dad",
      "do": "pose",
-     "pose": "think",
+     "pose": "rest",
      "at": "w3"
     },
     {
      "who": "dad",
-     "do": "nod",
-     "at": "w5"
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -240,36 +244,40 @@
     {
      "who": "mom",
      "do": "pose",
-     "pose": "think",
+     "pose": "rest",
      "at": "w0+0.1"
     },
     {
      "who": "mom",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "think",
      "at": "w3"
     },
     {
      "who": "mom",
-     "do": "nod",
-     "at": "w3"
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     },
     {
      "who": "dad",
      "do": "pose",
-     "pose": "think",
+     "pose": "rest",
      "at": "w0+0.1"
     },
     {
      "who": "dad",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "think",
      "at": "w3"
     },
     {
      "who": "dad",
-     "do": "nod",
-     "at": "w3"
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -345,36 +353,40 @@
     {
      "who": "mom",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "think",
      "at": "w0+0.1"
     },
     {
      "who": "mom",
      "do": "pose",
-     "pose": "think",
+     "pose": "rest",
      "at": "w3"
     },
     {
      "who": "mom",
-     "do": "nod",
-     "at": "w4"
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     },
     {
      "who": "dad",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "think",
      "at": "w0+0.1"
     },
     {
      "who": "dad",
      "do": "pose",
-     "pose": "think",
+     "pose": "rest",
      "at": "w3"
     },
     {
      "who": "dad",
-     "do": "nod",
-     "at": "w4"
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -475,36 +487,40 @@
     {
      "who": "mom",
      "do": "pose",
-     "pose": "think",
+     "pose": "rest",
      "at": "w0+0.1"
     },
     {
      "who": "mom",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "think",
      "at": "w3"
     },
     {
      "who": "mom",
-     "do": "nod",
-     "at": "w4"
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     },
     {
      "who": "dad",
      "do": "pose",
-     "pose": "think",
+     "pose": "rest",
      "at": "w0+0.1"
     },
     {
      "who": "dad",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "think",
      "at": "w3"
     },
     {
      "who": "dad",
-     "do": "nod",
-     "at": "w4"
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -589,30 +605,34 @@
     {
      "who": "mom",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "think",
      "at": "w0+0.1"
     },
     {
      "who": "mom",
      "do": "pose",
-     "pose": "think",
+     "pose": "rest",
      "at": "w3"
     },
     {
      "who": "mom",
-     "do": "nod",
-     "at": "w4"
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     },
     {
      "who": "dad",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "think",
      "at": "w4+0.1"
     },
     {
      "who": "dad",
-     "do": "nod",
-     "at": "w4"
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -694,36 +714,40 @@
     {
      "who": "mom",
      "do": "pose",
-     "pose": "think",
+     "pose": "rest",
      "at": "w0+0.1"
     },
     {
      "who": "mom",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "think",
      "at": "w3"
     },
     {
      "who": "mom",
-     "do": "nod",
-     "at": "w3"
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     },
     {
      "who": "dad",
      "do": "pose",
-     "pose": "think",
+     "pose": "rest",
      "at": "w0+0.1"
     },
     {
      "who": "dad",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "think",
      "at": "w3"
     },
     {
      "who": "dad",
-     "do": "nod",
-     "at": "w3"
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -821,36 +845,40 @@
     {
      "who": "mom",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "think",
      "at": "w0+0.1"
     },
     {
      "who": "mom",
      "do": "pose",
-     "pose": "think",
+     "pose": "rest",
      "at": "w3"
     },
     {
      "who": "mom",
-     "do": "nod",
-     "at": "w6"
+     "do": "look",
+     "turn": 12,
+     "nod": 4,
+     "at": "w1"
     },
     {
      "who": "dad",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "think",
      "at": "w0+0.1"
     },
     {
      "who": "dad",
      "do": "pose",
-     "pose": "think",
+     "pose": "rest",
      "at": "w3"
     },
     {
      "who": "dad",
-     "do": "nod",
-     "at": "w6"
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -925,36 +953,40 @@
     {
      "who": "mom",
      "do": "pose",
-     "pose": "think",
+     "pose": "rest",
      "at": "w0+0.1"
     },
     {
      "who": "mom",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "think",
      "at": "w3"
     },
     {
      "who": "mom",
-     "do": "nod",
-     "at": "w4"
+     "do": "look",
+     "turn": 12,
+     "nod": 4,
+     "at": "w1"
     },
     {
      "who": "dad",
      "do": "pose",
-     "pose": "think",
+     "pose": "rest",
      "at": "w0+0.1"
     },
     {
      "who": "dad",
      "do": "pose",
-     "pose": "arms_crossed",
+     "pose": "think",
      "at": "w3"
     },
     {
      "who": "dad",
-     "do": "nod",
-     "at": "w4"
+     "do": "look",
+     "turn": -12,
+     "nod": 4,
+     "at": "w1"
     }
    ],
    "shots": [
@@ -976,11 +1008,11 @@
   }
  ],
  "sizes": {
-  "me": 1.035,
-  "sis": 1.058,
-  "dad": 1.242,
-  "mom": 1.15,
-  "gpa": 1.127,
-  "gma": 1.092
+  "me": 0.997,
+  "sis": 0.997,
+  "dad": 1.134,
+  "mom": 1.05,
+  "gpa": 1.029,
+  "gma": 0.997
  }
 }

@@ -28,11 +28,11 @@ O.LOOK.update({
   'fam_grandpa': dict(drop=['Hair', 'Cap', 'Hat'], add=[{'from': 'fogg', 'match': 'mustache'}, {'from': 'teacher', 'match': 'round glasses'}]),
   'fam_grandma': dict(drop=['wispy', 'MeshPart'], add=[{'from': 'rosa', 'match': 'Spring Floral Bun'}, {'from': 'teacher', 'match': 'round glasses'}])})
 
-NEUTRAL = {'fam_rich': 'smug', 'fam_gym': 'determined', 'fam_biker': 'serious', 'fam_goof': 'derp', 'fam_dad': 'serious', 'fam_kid': 'checkit', 'fam_mom': 'happy', 'fam_grandpa': 'happy', 'fam_grandma': 'smile', 'fam_sis': 'smug'}
+NEUTRAL = {'fam_rich': 'smug', 'fam_gym': 'determined', 'fam_biker': 'serious', 'fam_goof': 'derp', 'fam_dad': 'serious', 'fam_kid': 'determined', 'fam_mom': 'happy', 'fam_grandpa': 'happy', 'fam_grandma': 'smile', 'fam_sis': 'smug'}
 WHITEN = {'fam_grandpa': ['mustache'], 'fam_grandma': ['Spring Floral Bun']}
 
 
-HEAD = {'fam_rich': 1.05, 'fam_gym': 1.0, 'fam_biker': 1.05, 'fam_goof': 1.1, 'fam_kid': 1.08, 'fam_sis': 1.05, 'fam_mom': 1.05, 'fam_dad': 1.05, 'fam_grandpa': 1.05, 'fam_grandma': 1.05}
+HEAD = {'fam_rich': 1.05, 'fam_gym': 1.0, 'fam_biker': 1.05, 'fam_goof': 1.1, 'fam_kid': 1.0, 'fam_sis': 1.05, 'fam_mom': 1.05, 'fam_dad': 1.05, 'fam_grandpa': 1.05, 'fam_grandma': 1.05}
 WIDE = {'fam_rich': 1.15, 'fam_gym': 1.4, 'fam_biker': 1.25, 'fam_goof': 1.3, 'fam_kid': 1.0, 'fam_sis': 1.0, 'fam_mom': 1.12, 'fam_dad': 1.15, 'fam_grandpa': 1.12, 'fam_grandma': 1.1}
 
 
@@ -115,7 +115,7 @@ if __name__ == '__main__':
         O.build(n, base, role, S, h)
         big_head(n); wide_body(n)
         whiten(n)
-        import sheet_faces; sheet_faces.install(n, NEUTRAL.get(n), adult=n in ('fam_mom', 'fam_dad', 'fam_grandpa', 'fam_grandma', 'fam_rich', 'fam_gym', 'fam_biker', 'fam_goof'))     # owner's own expressions sheet (2026-12-18)
+        import sheet_faces; sheet_faces.install(n, NEUTRAL.get(n), adult=n in ('fam_kid', 'fam_sis', 'fam_mom', 'fam_dad', 'fam_grandpa', 'fam_grandma', 'fam_rich', 'fam_gym', 'fam_biker', 'fam_goof'))     # owner's own expressions sheet (2026-12-18)
         if n in ('fam_grandpa', 'fam_grandma'):
             import glob as G
             from PIL import Image
