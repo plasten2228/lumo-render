@@ -241,6 +241,82 @@ def nose(d, skin, head):
     return [acc('nose', 'Head', m, 'gear_skin.png', SKIN)]
 
 
+def _cyl(r, y0, y1, seg=24, rz=None, cap=True):
+    """A closed cylinder on the head's up axis (y), centred on x=z=0; rz makes it oval."""
+    rz = r if rz is None else rz
+    V, F, N, U = [], [], [], []
+    for i in range(seg):
+        a0, a1 = 2 * np.pi * i / seg, 2 * np.pi * (i + 1) / seg
+        p = [(r * np.cos(a), rz * np.sin(a)) for a in (a0, a1)]
+        b = len(V)
+        V += [[p[0][0], y0, p[0][1]], [p[1][0], y0, p[1][1]], [p[1][0], y1, p[1][1]], [p[0][0], y1, p[0][1]]]
+        n = [np.cos((a0 + a1) / 2), 0, np.sin((a0 + a1) / 2)]
+        N += [n] * 4; U += [[i / seg, 0], [(i + 1) / seg, 0], [(i + 1) / seg, 1], [i / seg, 1]]
+        F += [[b, b + 2, b + 1], [b, b + 3, b + 2]]
+        if cap:
+            for y, ny in ((y1, 1), (y0, -1)):
+                c = len(V); V += [[0, y, 0], [p[0][0], y, p[0][1]], [p[1][0], y, p[1][1]]]
+                N += [[0, ny, 0]] * 3; U += [[0.5, 0.5], [0, 0], [1, 0]]
+                F += [[c, c + 2, c + 1]] if ny > 0 else [[c, c + 1, c + 2]]
+    return V, F, N, U
+
+
+def _dome(r, y0, h, a0, a1, seg=8, rings=6):
+    """A quarter (a0..a1) of a dome: one coloured panel of a beanie."""
+    V, F, N, U = [], [], [], []
+    for j in range(rings):
+        t0, t1 = np.pi / 2 * j / rings, np.pi / 2 * (j + 1) / rings
+        for i in range(seg):
+            b0, b1 = a0 + (a1 - a0) * i / seg, a0 + (a1 - a0) * (i + 1) / seg
+            q = [(t0, b0), (t0, b1), (t1, b1), (t1, b0)]
+            b = len(V)
+            for t, a in q:
+                n = [np.cos(t) * np.cos(a), np.sin(t), np.cos(t) * np.sin(a)]
+                V.append([r * n[0], y0 + h * n[1], r * n[2]]); N.append(n); U.append([i / seg, j / rings])
+            F += [[b, b + 2, b + 1], [b, b + 3, b + 2]]
+    return V, F, N, U
+
+
+def _head_top(av):
+    H = np.array(av['parts']['Head']['verts'], float)
+    return H[:, 0].max(), H[:, 1].max(), H[:, 2].max()
+
+
+def top_hat(d, av):
+    """Rich: tall black silk top hat with a gold band (owner's lineup 12-19)."""
+    hx, ty, hz = _head_top(av); r = hx * 0.78
+    flat_tex(os.path.join(d, 'gear_hat_black.png'), (20, 20, 23), noise=3)
+    flat_tex(os.path.join(d, 'gear_gold.png'), (212, 166, 64), noise=5)
+    y0 = ty + 0.08
+    return [acc('hat_brim', 'Head', _cyl(r * 1.45, y0 - 0.04, y0 + 0.02, rz=r * 1.3), 'gear_hat_black.png', LEATHER),
+            acc('hat_crown', 'Head', _cyl(r, y0, y0 + 1.0, rz=r * 0.95), 'gear_hat_black.png', LEATHER),
+            acc('hat_band', 'Head', _cyl(r * 1.03, y0 + 0.03, y0 + 0.2, rz=r * 0.98, cap=False), 'gear_gold.png', METAL)]
+
+
+def cowboy_hat(d, av):
+    """Criminal friend: white cowboy hat."""
+    hx, ty, hz = _head_top(av); r = hx * 0.8
+    flat_tex(os.path.join(d, 'gear_hat_white.png'), (236, 234, 228), noise=4)
+    flat_tex(os.path.join(d, 'gear_hat_band.png'), (60, 60, 64), noise=3)
+    y0 = ty + 0.02
+    return [acc('hat_brim', 'Head', _cyl(r * 1.75, y0 - 0.03, y0 + 0.03, rz=r * 1.55), 'gear_hat_white.png', CLOTH),
+            acc('hat_crown', 'Head', _cyl(r, y0, y0 + 0.55, rz=r * 0.9), 'gear_hat_white.png', CLOTH),
+            acc('hat_band', 'Head', _cyl(r * 1.03, y0 + 0.03, y0 + 0.14, rz=r * 0.93, cap=False), 'gear_hat_band.png', CLOTH)]
+
+
+def propeller_beanie(d, av):
+    """Little friend: 4-colour beanie with a propeller on a pin."""
+    hx, ty, hz = _head_top(av); r = hx * 1.02; y0 = ty - 0.22
+    out = []
+    for i, (nm, c) in enumerate((('red', (214, 50, 48)), ('yel', (240, 196, 40)), ('grn', (60, 170, 80)), ('blu', (50, 110, 210)))):
+        flat_tex(os.path.join(d, 'gear_bn_%s.png' % nm), c, noise=3)
+        out.append(acc('beanie_' + nm, 'Head', _dome(r, y0, r * 0.6, np.pi / 2 * i, np.pi / 2 * (i + 1)), 'gear_bn_%s.png' % nm, CLOTH))
+    top = y0 + r * 0.6
+    out.append(acc('beanie_pin', 'Head', _cyl(0.05, top - 0.02, top + 0.16, seg=10), 'gear_bn_red.png', CLOTH))
+    out.append(acc('beanie_prop', 'Head', _merge([_box(-0.62, 0.62, top + 0.15, top + 0.19, -0.08, 0.08)]), 'gear_bn_yel.png', CLOTH))
+    return out
+
+
 DRESS = {
     'fam_dad': lambda d, av: leather_jacket(d) + jeans_gear(d) + neck_chain(d),
     'fam_mom': lambda d, av: leather_jacket(d, hexc('#E3C2B4'), 0.48, 'knit', 'knit', lapels=False, collar=False),
@@ -251,10 +327,10 @@ DRESS = {
                                             pockets=False, hood=True) + jeans_gear(d, (70, 100, 150)),
     'fam_sis': lambda d, av: leather_jacket(d, hexc('#857C8F'), 0.02, 'fleece', 'hoodie', lapels=False, collar=False,
                                             pockets=True, hood=True) + jeans_gear(d, (34, 35, 42)),
-    'fam_rich': lambda d, av: leather_jacket(d, hexc('#5E1A2B'), 0.32, 'suit', 'suit', collar=False) + neck_chain(d),
+    'fam_rich': lambda d, av: leather_jacket(d, hexc('#18181B'), 0.32, 'suit', 'suit', collar=False) + neck_chain(d) + top_hat(d, av),
     'fam_biker': lambda d, av: leather_jacket(d) + jeans_gear(d, (35, 37, 43)) + neck_chain(d),
-    'fam_gym': lambda d, av: [],
-    'fam_goof': lambda d, av: [],
+    'fam_gym': lambda d, av: leather_jacket(d, hexc('#ECEBE6'), 0.30, 'suit', 'suit', collar=False) + cowboy_hat(d, av),
+    'fam_goof': lambda d, av: jeans_gear(d, (60, 105, 175)) + propeller_beanie(d, av),
 
 }
 
