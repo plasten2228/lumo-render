@@ -306,14 +306,14 @@ def cowboy_hat(d, av):
 
 def propeller_beanie(d, av):
     """Little friend: 4-colour beanie with a propeller on a pin."""
-    hx, ty, hz = _head_top(av); r = hx * 1.02; y0 = ty - 0.22
+    hx, ty, hz = _head_top(av); r = hx * 1.02; y0 = ty - 0.12
     out = []
     for i, (nm, c) in enumerate((('red', (214, 50, 48)), ('yel', (240, 196, 40)), ('grn', (60, 170, 80)), ('blu', (50, 110, 210)))):
         flat_tex(os.path.join(d, 'gear_bn_%s.png' % nm), c, noise=3)
         out.append(acc('beanie_' + nm, 'Head', _dome(r, y0, r * 0.6, np.pi / 2 * i, np.pi / 2 * (i + 1)), 'gear_bn_%s.png' % nm, CLOTH))
     top = y0 + r * 0.6
-    out.append(acc('beanie_pin', 'Head', _cyl(0.05, top - 0.02, top + 0.16, seg=10), 'gear_bn_red.png', CLOTH))
-    out.append(acc('beanie_prop', 'Head', _merge([_box(-0.62, 0.62, top + 0.15, top + 0.19, -0.08, 0.08)]), 'gear_bn_yel.png', CLOTH))
+    out.append(acc('beanie_pin', 'Head', _cyl(0.06, top - 0.02, top + 0.26, seg=10), 'gear_bn_red.png', CLOTH))
+    out.append(acc('beanie_prop', 'Head', _merge([_box(-0.85, 0.85, top + 0.24, top + 0.31, -0.12, 0.12)]), 'gear_bn_red.png', CLOTH))
     return out
 
 
@@ -329,7 +329,7 @@ DRESS = {
                                             pockets=True, hood=True) + jeans_gear(d, (34, 35, 42)),
     'fam_rich': lambda d, av: leather_jacket(d, hexc('#18181B'), 0.32, 'suit', 'suit', collar=False) + neck_chain(d) + top_hat(d, av),
     'fam_biker': lambda d, av: leather_jacket(d) + jeans_gear(d, (35, 37, 43)) + neck_chain(d),
-    'fam_gym': lambda d, av: leather_jacket(d, hexc('#ECEBE6'), 0.30, 'suit', 'suit', collar=False) + cowboy_hat(d, av),
+    'fam_gym': lambda d, av: leather_jacket(d, hexc('#F3EEE2'), 0.30, 'suit', 'suit', collar=False) + cowboy_hat(d, av),
     'fam_goof': lambda d, av: jeans_gear(d, (60, 105, 175)) + propeller_beanie(d, av),
 
 }
