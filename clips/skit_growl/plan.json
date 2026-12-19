@@ -487,13 +487,13 @@
     {
      "who": "mom",
      "do": "pose",
-     "pose": "cover",
+     "pose": "think",
      "at": "w0+0.1"
     },
     {
      "who": "mom",
      "do": "pose",
-     "pose": "hands_on_head",
+     "pose": "arms_crossed",
      "at": "w3"
     },
     {
@@ -506,13 +506,13 @@
     {
      "who": "dad",
      "do": "pose",
-     "pose": "cover",
+     "pose": "think",
      "at": "w0+0.1"
     },
     {
      "who": "dad",
      "do": "pose",
-     "pose": "hands_on_head",
+     "pose": "arms_crossed",
      "at": "w3"
     },
     {
@@ -845,13 +845,13 @@
     {
      "who": "mom",
      "do": "pose",
-     "pose": "hands_on_head",
+     "pose": "arms_crossed",
      "at": "w0+0.1"
     },
     {
      "who": "mom",
      "do": "pose",
-     "pose": "cover",
+     "pose": "think",
      "at": "w3"
     },
     {
@@ -864,13 +864,13 @@
     {
      "who": "dad",
      "do": "pose",
-     "pose": "hands_on_head",
+     "pose": "arms_crossed",
      "at": "w0+0.1"
     },
     {
      "who": "dad",
      "do": "pose",
-     "pose": "cover",
+     "pose": "think",
      "at": "w3"
     },
     {
@@ -1009,8 +1009,8 @@
   }
  ],
  "sizes": {
-  "me": 0.96,
-  "sis": 0.98,
+  "me": 0.9,
+  "sis": 0.92,
   "dad": 1.08,
   "mom": 1.0,
   "gpa": 0.98,
