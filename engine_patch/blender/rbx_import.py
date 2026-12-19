@@ -67,8 +67,11 @@ def head_material(name, face_path, color):
     return mat
 
 
-def accessory_material(name, tex_path, tint):
-    mat, nt, bsdf = _principled(name, 0.7)
+def accessory_material(name, tex_path, tint, pbr=None):
+    pbr = pbr or {}
+    mat, nt, bsdf = _principled(name, pbr.get("rough", 0.7))
+    if pbr.get("metal"):
+        bsdf.inputs["Metallic"].default_value = pbr["metal"]
     tint = lin(tint)
     if tex_path:
         tex = _tex_node(nt, tex_path)
@@ -82,6 +85,10 @@ def accessory_material(name, tex_path, tint):
             nt.links.new(mul.outputs[2], bsdf.inputs["Base Color"])
         else:
             nt.links.new(tex.outputs["Color"], bsdf.inputs["Base Color"])
+        if pbr.get("bump"):
+            bmp = nt.nodes.new("ShaderNodeBump"); bmp.inputs["Strength"].default_value = pbr["bump"]
+            bmp.inputs["Distance"].default_value = 0.02
+            nt.links.new(tex.outputs["Color"], bmp.inputs["Height"]); nt.links.new(bmp.outputs["Normal"], bsdf.inputs["Normal"])
     else:
         bsdf.inputs["Base Color"].default_value = (tint[0], tint[1], tint[2], 1)
     return mat
@@ -242,7 +249,7 @@ def import_avatar(avatar_dir, name=None):
 
     for a in data["accessories"]:
         tex = os.path.join(avatar_dir, a["texture"]) if a["texture"] else None
-        mat = accessory_material("%s_acc_%s" % (name, a["id"]), tex, a["tint"])
+        mat = accessory_material("%s_acc_%s" % (name, a["id"]), tex, a["tint"], a.get("pbr"))
         ob = make_mesh("%s_%s" % (name, a["name"]), a, mat, col)
         ob.parent = parts[a["part"]]
 
