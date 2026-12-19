@@ -8,20 +8,92 @@ import meme_faces as M
 
 FAM = {   # name: (base for hair/hats, role, outfit, height). v2 (owner 12-18: "they look childish"): muted grown-up
           # colours and layers (leather jackets over tees/hoodies, cardigans, dark denim), like the competitors.
-  'fam_kid':     ('dad',     'the cheeky kid (me)', dict(top=dict(style='jacket', color='#5A3B28', trim='#47301F', inner='#E4E1DA', fabric='leather', zip='#C9CDD2'), bottom=dict(style='jeans', color='#27303F', shoes='#F2F2F2', sole='#1C1C22')), None),
-  'fam_sis':     ('mia',     'big sister',          dict(top=dict(style='hoodie', color='#857C8F', trim='#6F6779', fabric='fleece'), bottom=dict(style='jeans', color='#1E1F24', shoes='#F2F2F2', sole='#D8D8D8')), 1.05),
-  'fam_mom':     ('mom',     'Mom (apron)',         dict(top=dict(style='jacket', color='#2E8C80', trim='#257368', inner='#F6F1E6', deco='apron', fabric='knit'), bottom=dict(style='slacks', color='#2A2E3A', shoes='#C63C36', sole='#F4EFE6', belt='#5A3A22')), 1.12),
-  'fam_dad':     ('principal', 'Dad (older, strict, glasses)', dict(top=dict(style='shirt_tie', color='#3D6FB6', tie='#1E2A44', pocket=True), bottom=dict(style='slacks', color='#3E4452', shoes='#3A2618', sole='#1E140C', belt='#2A1A10')), 1.2),
-  'fam_grandpa': ('gary',    'Grandpa (grey hair, glasses, moustache, brown knit cardigan)', dict(top=dict(style='jacket', color='#7A5A3C', trim='#5E4630', inner='#F2EEE6', fabric='knit'), bottom=dict(style='slacks', color='#5B5348', shoes='#3A2618', sole='#1E140C', belt='#2A1A10')), 1.15),
-  'fam_grandma': ('grandma', 'Grandma (grey buns, glasses, soft blue knit)', dict(top=dict(style='jacket', color='#9EC1E3', trim='#86AED6', inner='#FFFFFF', fabric='knit'), bottom=dict(style='slacks', color='#B9A9CC', shoes='#2A2422', sole='#1C1816')), 1.1),
+  'fam_kid':     ('doctor',  'the naughty kid (me)', dict(top=dict(style='hoodie', color='#1F2A44', trim='#18213A', zip='#C9CDD2', fabric='fleece', deco='skull'), bottom=dict(style='jeans', color='#5277A8', shoes='#2F2F33', sole='#FFFFFF', accent='#3CC35A', cargo=True), photo=dict(file=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'faces_sheet', 'family2.png'), torso=(985,284,1160,462), left_arm=(1162,284,1248,460), right_arm=(895,284,983,460), left_leg=(1073,462,1160,632), right_leg=(985,462,1073,632))), 0.78),
+  'fam_sis':     ('mia',     'big sister',          dict(top=dict(style='hoodie', color='#857C8F', trim='#6F6779', fabric='fleece'), bottom=dict(style='jeans', color='#1E1F24', shoes='#F2F2F2', sole='#D8D8D8')), 0.9),
+  'fam_mom':     ('mom',     'Mom (pink cardigan, apron)', dict(top=dict(style='jacket', color='#E3C2B4', trim='#D3AE9E', inner='#F7E1E6', deco='apron', fabric='knit'), bottom=dict(style='skirt', color='#F2CDD6', shoes='#8A5A44', sole='#5A3A2A'), photo=dict(file=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'faces_sheet', 'family1.png'), torso=(347,334,470,462), left_arm=(472,334,535,460), right_arm=(287,334,345,460), left_leg=(409,462,470,585), right_leg=(347,462,409,585))), 1.3),
+  'fam_dad':     ('dad',     'Dad (shades, black jacket, blue tee)', dict(top=dict(style='jacket', color='#1C1C20', trim='#141417', inner='#7E2630', fabric='leather', cuffs='#F2F2F2'), bottom=dict(style='jeans', color='#2A3550', shoes='#1C1C22', sole='#F2F2F2'), photo=dict(file=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'faces_sheet', 'family1.png'), left_arm=(212,334,278,460), right_arm=(26,334,82,460))), 1.4),
+  'fam_grandpa': ('gary',    'Grandpa (bald, white moustache, glasses, sweater vest)', dict(top=dict(style='sweater', color='#7A5430', trim='#664626', fabric='knit', sleeve_color='#CFE0EE', sleeve_fabric='fleece', collar='#CFE0EE'), bottom=dict(style='slacks', color='#7A5536', shoes='#3A2618', sole='#1E140C', belt='#2A1A10'), photo=dict(file=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'faces_sheet', 'family2.png'), torso=(190, 284, 370, 462), left_arm=(374, 284, 456, 460), right_arm=(456, 284, 374, 460), left_leg=(288, 462, 383, 632), right_leg=(190, 462, 288, 632))), 1.28),
+  'fam_grandma': ('grandma', 'Grandma (white bun, glasses, lilac cardigan)', dict(top=dict(style='jacket', color='#C7A8DE', trim='#B596CE', inner='#F6EEF2', fabric='knit'), bottom=dict(style='slacks', color='#EADCF0', shoes='#B89A8A', sole='#8A6E60'), photo=dict(file=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'faces_sheet', 'family2.png'), torso=(587,284,758,462), left_arm=(760,284,843,460), right_arm=(502,284,585,460), left_leg=(673,462,758,632), right_leg=(587,462,673,632))), 1.22),
+  'fam_rich':    ('skye',    'Dad friend: the rich one', dict(top=dict(style='suit', color='#5E1A2B', inner='#141417', tie='#E2B44A', pocket=True), bottom=dict(style='slacks', color='#3E1220', shoes='#141417', sole='#0C0C0C', belt='#E2B44A')), 1.42),
+  'fam_gym':     ('principal', 'Dad friend: gym bro', dict(top=dict(style='tee', color='#C9302C', trim='#A82622', sleeves='short'), bottom=dict(style='shorts', color='#1F1F24', shoes='#F2F2F2', sole='#D0D0D0', accent='#C9302C')), 1.45),
+  'fam_biker':   ('pizza_guy', 'Dad friend: biker boss', dict(top=dict(style='jacket', color='#18181B', trim='#101012', inner='#E9E9E6', zip='#B8BCC2', fabric='leather'), bottom=dict(style='jeans', color='#23252B', shoes='#3A2618', sole='#1E140C')), 1.42),
+  'fam_goof':    ('red',     'Dad friend: the goofy one', dict(top=dict(style='tee', color='#F2C230', trim='#E0A820', sleeves='short'), bottom=dict(style='shorts', color='#3E5E8E', shoes='#FFFFFF', sole='#E0E0E0', accent='#F2C230', cargo=True)), 1.28),
 }
-O.SKIN.update({'fam_kid': '#F2F2F0', 'fam_sis': '#F6D5B6', 'fam_mom': '#F4D0B0', 'fam_dad': '#EDC39C', 'fam_grandpa': '#F0CDB0', 'fam_grandma': '#F3D3BA'})
+O.SKIN.update({'fam_rich': '#F1CFB0', 'fam_gym': '#C98E62', 'fam_biker': '#E8C09C', 'fam_goof': '#F4D3B5', 'fam_kid': '#F4D3B5', 'fam_sis': '#F6D5B6', 'fam_mom': '#F4D0B0', 'fam_dad': '#F2F2F0', 'fam_grandpa': '#F0CDB0', 'fam_grandma': '#F3D3BA'})
 O.LOOK.update({
-  'fam_dad': dict(),
-  'fam_mom': dict(hair_tint=[1.0, 0.62, 0.38], add=[{'from': 'teacher', 'match': 'round glasses'}]),
+  'fam_rich': dict(drop=['Glasses'], add=[{'from': 'skye', 'match': 'Glasses', 'offset': [0, -0.95, 0.05]}]), 'fam_gym': dict(), 'fam_biker': dict(drop=['Cap', 'Beard'], add=[{'from': 'skye', 'match': 'Glasses', 'offset': [0, -0.95, 0.05]}]), 'fam_goof': dict(),
+  'fam_kid': dict(),
+  'fam_dad': dict(add=[{'from': 'skye', 'match': 'Glasses', 'offset': [0, -0.95, 0.05]}]),
+  'fam_mom': dict(),
   'fam_grandpa': dict(drop=['Hair', 'Cap', 'Hat'], add=[{'from': 'fogg', 'match': 'mustache'}, {'from': 'teacher', 'match': 'round glasses'}]),
   'fam_grandma': dict(drop=['wispy', 'MeshPart'], add=[{'from': 'rosa', 'match': 'Spring Floral Bun'}, {'from': 'teacher', 'match': 'round glasses'}])})
+
+NEUTRAL = {'fam_rich': 'smug', 'fam_gym': 'determined', 'fam_biker': 'serious', 'fam_goof': 'derp', 'fam_dad': 'serious', 'fam_kid': 'checkit', 'fam_mom': 'happy', 'fam_grandpa': 'happy', 'fam_grandma': 'smile', 'fam_sis': 'smug'}
 WHITEN = {'fam_grandpa': ['mustache'], 'fam_grandma': ['Spring Floral Bun']}
+
+
+HEAD = {'fam_rich': 1.05, 'fam_gym': 1.0, 'fam_biker': 1.05, 'fam_goof': 1.1, 'fam_kid': 1.08, 'fam_sis': 1.05, 'fam_mom': 1.05, 'fam_dad': 1.05, 'fam_grandpa': 1.05, 'fam_grandma': 1.05}
+WIDE = {'fam_rich': 1.15, 'fam_gym': 1.4, 'fam_biker': 1.25, 'fam_goof': 1.3, 'fam_kid': 1.0, 'fam_sis': 1.0, 'fam_mom': 1.12, 'fam_dad': 1.15, 'fam_grandpa': 1.12, 'fam_grandma': 1.1}
+
+
+def big_head(n):
+    """Owner 2026-12-18 (his own drawings): big heads, almost as wide as the torso. Scales the head and everything
+    worn on it (hair, glasses, moustache) about the neck."""
+    import json
+    import numpy as np
+    k = HEAD.get(n)
+    if not k: return
+    d = f'assets/avatars_classic/{n}/'; av = json.load(open(d + 'avatar.json'))
+    V = np.array(av['parts']['Head']['verts'], float)
+    c = np.array([(V[:, 0].min() + V[:, 0].max()) / 2, V[:, 1].min(), (V[:, 2].min() + V[:, 2].max()) / 2])
+    av['parts']['Head']['verts'] = ((V - c) * k + c).round(5).tolist()
+    for a in av['accessories']:
+        A = np.array(a['verts'], float); a['verts'] = ((A - c) * k + c).round(5).tolist()
+    json.dump(av, open(d + 'avatar.json', 'w'))
+
+
+def round_head(n):
+    """Competitor look (2026-12-18): round, egg-like heads instead of box heads. Pushes the head's box corners
+    onto an ellipse (top view) and rounds the top edge; face texture stays in place."""
+    import json
+    import numpy as np
+    d = f'assets/avatars_classic/{n}/'; av = json.load(open(d + 'avatar.json')); h = av['parts']['Head']
+    V = np.array(h['verts'], float); lo, hi = V.min(0), V.max(0); c = (lo + hi) / 2; r = (hi - lo) / 2
+    u = (V[:, 0] - c[0]) / r[0]; w = (V[:, 2] - c[2]) / r[2]; t = (V[:, 1] - lo[1]) / (hi[1] - lo[1])
+    u2 = u * np.sqrt(np.clip(1 - w * w / 2, 0, 1)); w2 = w * np.sqrt(np.clip(1 - u * u / 2, 0, 1))
+    top = np.clip((t - 0.55) / 0.45, 0, 1); bot = np.clip((0.2 - t) / 0.2, 0, 1)
+    sq = np.sqrt(np.clip(1 - (0.55 * top) ** 2, 0, 1)) * np.sqrt(np.clip(1 - (0.35 * bot) ** 2, 0, 1))
+    V[:, 0] = c[0] + u2 * r[0] * 1.04 * sq; V[:, 2] = c[2] + w2 * r[2] * 1.04 * sq
+    V[:, 1] = V[:, 1] - 0.10 * r[1] * (top * np.sqrt(u2 * u2 + w2 * w2)) ** 2
+    F = np.array(h['faces'], int); N = np.zeros_like(V)
+    fn = np.cross(V[F[:, 1]] - V[F[:, 0]], V[F[:, 2]] - V[F[:, 0]])
+    for i in range(3): np.add.at(N, F[:, i], fn)
+    N /= np.linalg.norm(N, axis=1, keepdims=True) + 1e-9
+    if (N * (V - c)).sum() < 0: N = -N
+    h['verts'] = V.round(5).tolist(); h['normals'] = N.round(4).tolist()
+    json.dump(av, open(d + 'avatar.json', 'w'))
+
+
+def wide_body(n):
+    """Owner 2026-12-19: keep the v5 look, just make them bigger: the whole body wider and deeper (joints move
+    with it), so adults look big and mature."""
+    import json
+    import numpy as np
+    k = WIDE.get(n)
+    if not k: return
+    d = f'assets/avatars_classic/{n}/'; av = json.load(open(d + 'avatar.json'))
+    S = np.array([k, 1.0, k])
+    def sc(a):
+        return (np.array(a, float) * S).round(5).tolist()
+    for p in av['parts'].values():
+        p['verts'] = sc(p['verts'])
+        for key in ('center', 'pivot'):
+            if key in p: p[key] = sc(p[key])
+    for a in av['accessories']:
+        a['verts'] = sc(a['verts'])
+        for key in ('center', 'pivot'):
+            if key in a: a[key] = sc(a[key])
+    json.dump(av, open(d + 'avatar.json', 'w'))
 
 
 def whiten(n):
@@ -41,8 +113,9 @@ if __name__ == '__main__':
     for n in names:
         base, role, S, h = FAM[n]
         O.build(n, base, role, S, h)
+        big_head(n); wide_body(n)
         whiten(n)
-        M.install(n)
+        import sheet_faces; sheet_faces.install(n, NEUTRAL.get(n), adult=n in ('fam_mom', 'fam_dad', 'fam_grandpa', 'fam_grandma', 'fam_rich', 'fam_gym', 'fam_biker', 'fam_goof'))     # owner's own expressions sheet (2026-12-18)
         if n in ('fam_grandpa', 'fam_grandma'):
             import glob as G
             from PIL import Image
@@ -52,4 +125,4 @@ if __name__ == '__main__':
             src = open(sp.origin).read().split('\ngrandpa_hair_and_glasses()')[0]
             ns = {}; exec(src, ns)
             for f in G.glob(f'assets/avatars_classic/{n}/faces/*.png') + [f'assets/avatars_classic/{n}/face.png']:
-                ns['old'](Image.open(f).convert('RGBA'), n == 'fam_grandpa', os.path.basename(f)[:-4] in ('angry', 'furious', 'evil')).save(f)
+                ns['old'](Image.open(f).convert('RGBA'), False, os.path.basename(f)[:-4] in ('angry', 'furious', 'evil')).save(f)

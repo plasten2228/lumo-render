@@ -326,6 +326,20 @@ def folds(part, pos, nz):
     return k
 
 
+_PH = {}
+
+
+def _photo_front(ph, part, pos, lo, hi, col):
+    """ph = {'file': path, 'flip': bool, part: (x0, y0, x1, y1) box in the picture}; samples the front face."""
+    f = ph['file']
+    if f not in _PH: _PH[f] = np.asarray(Image.open(f).convert('RGB')).astype(float) / 255
+    a = _PH[f]; x0, y0, x1, y1 = ph[part]
+    u = (pos[:, 0] - lo[0]) / max(hi[0] - lo[0], 1e-6); v = (hi[1] - pos[:, 1]) / max(hi[1] - lo[1], 1e-6)
+    if ph.get('flip', True): u = 1 - u
+    px = np.clip((x0 + u * (x1 - x0)).astype(int), 0, a.shape[1] - 1); py = np.clip((y0 + v * (y1 - y0)).astype(int), 0, a.shape[0] - 1)
+    return a[py, px]
+
+
 def paint(av, S, scale=4):
     W, H = outfit.ATLAS_W * scale, outfit.ATLAS_H * scale
     img = np.zeros((H, W, 3)); filled = np.zeros((H, W), bool)
@@ -348,6 +362,8 @@ def paint(av, S, scale=4):
             col = fn(part, pos[:, 0], pos[:, 1], pos[:, 2], np.full(len(pos), nrm[2]), np.full(len(pos), nrm[1]), S)
             k = (1.0 - 0.10 * (1 - (pos[:, 1] + 1) / 2) - (0.05 if abs(nrm[0]) > 0.5 else 0.0)) * folds(part, pos, np.full(len(pos), nrm[2])) * np.where(np.abs(col - outfit.rgb(S.get('skin', '#F2CBA6'))[None, :]).max(axis=1) < 0.07, 1.0,
                                                                      wrinkles(part, pos, np.full(len(pos), nrm[2]), lo, hi))
+            if S.get('photo') and part in S['photo'] and nrm[2] < -0.5:      # owner's own drawing on the front face
+                col = _photo_front(S['photo'], part, pos, lo, hi, col)
             yy, xx = np.nonzero(m); img[yy + ya, xx + xa] = col * k[:, None]; filled[yy + ya, xx + xa] = True
     img += np.random.RandomState(7).normal(0, 0.006, img.shape[:2])[:, :, None] * filled[:, :, None]
     for _ in range(10):
