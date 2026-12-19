@@ -456,3 +456,24 @@ if __name__ == '__main__':
     else:
         for av in a:
             install(av)
+
+
+# v7 (owner 12-19 "the kid and the faces are too childish", competitors' look): heavy lids, eye bags, cheek folds,
+# chin line, gritted teeth, cut brows. Our own drawings.
+_LID = dict(esize=(140, 112), lid=0.42, lid_tilt=6, pupil=0.28, bags=True)
+MATURE = {
+    'neutral': dict(_LID, mouth='flat', fx=('folds', 'chin')),
+    'talk':    dict(_LID, mouth='talk', fx=('folds',)),
+    'happy':   dict(_LID, lid=0.5, lid_tilt=10, mouth='bigD', fx=('folds',)),
+    'smug':    dict(esize=(130, 110), lid=0.55, lid_tilt=12, pupil=0.3, bags=True, brow=(-4, 30), brow_r=(-14, 8), mouth='smirk', fx=('folds', 'chin')),
+    'sus':     dict(esize=(140, 110), lid=0.6, low=0.2, look=(0.7, 0), pupil=0.3, brow=(16, 34), brow_r=(-12, 10), mouth='flat', fx=('folds',)),
+    'angry':   dict(esize=(140, 120), lid=0.38, lid_tilt=-22, pupil=0.2, brow=(30, 44), mouth='frown_big', fx=('wrinkle', 'folds', 'chin')),
+    'furious': dict(esize=(140, 125), lid=0.34, lid_tilt=-26, pupil=0.18, brow=(32, 44), mouth='gritted_wide', fx=('vein', 'wrinkle', 'folds', 'chin')),
+    'shock':   dict(esize=(180, 180), pupil=0.12, brow=(-14, -20), mouth='line_wide', fx=('folds',)),
+    'terror':  dict(esize=(200, 210), pupil=0.09, brow=(-22, -16), mouth='gritted_wide', fx=('sweat', 'folds')),
+    'worried': dict(_LID, lid=0.3, lid_tilt=-8, brow=(-22, 40), mouth='wavy', fx=('sweat', 'folds')),
+    'sad':     dict(_LID, lid=0.5, lid_tilt=-14, brow=(-24, 40), mouth='frown_big', fx=('folds', 'chin')),
+    'laugh':   dict(eye='closed', esize=(120, 120), brow=(-10, 30), mouth='laugh', fx=('folds',)),
+    'pain':    dict(eye='closed', esize=(120, 120), brow=(26, 40), mouth='gritted_wide', fx=('sweat', 'wrinkle')),
+    'dizzy':   dict(eye='x', mouth='tongue'),
+}
