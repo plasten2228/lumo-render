@@ -1,0 +1,17 @@
+apt-ok
+blender-ok
+keylen 32 keyhash 4a5e83a1ca9c
+bendy.py
+chain_ctl.py
+film_chain.py
+flight.py
+monster_move.py
+motions.py
+shots_chain.py
+vo_words.json
+-rw-r--r-- 1 runner runner 126277759 Dec 26 22:55 /tmp/giant.blend
+-rw-r--r-- 1 runner runner 253787996 Dec 26 22:55 /tmp/street.blend
+00:02.060  cycles           | WARNING CUEW initialization failed: Error opening the library
+  File "shots_chain.py", line 9, in pp
+AttributeError: module 'chain_ctl' has no attribute 'PORCH'
+steps done; frames 5
