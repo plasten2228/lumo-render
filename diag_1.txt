@@ -1,0 +1,10 @@
+apt-ok
+blender-ok
+keylen 32 keyhash 4a5e83a1ca9c
+-rw-r--r-- 1 runner runner  39739533 Dec 26 11:47 /tmp/above.blend
+-rw-r--r-- 1 runner runner 212276698 Dec 26 11:47 /tmp/town.blend
+  File "film_lost.py", line 201, in main
+  File "film_lost.py", line 169, in which
+  File "film_lost.py", line 201, in main
+  File "film_lost.py", line 169, in which
+steps done; frames 0
