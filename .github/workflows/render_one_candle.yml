@@ -26,7 +26,7 @@ jobs:
           mkdir -p /tmp/blender && tar xf b.tar.xz -C /tmp/blender --strip-components=1 && rm b.tar.xz && echo blender-ok >> /tmp/diag.txt
       - name: film file
         env:
-          KEY: ${{ secrets.ONE_CANDLE_KEY }}
+          KEY: ${{ secrets.ONE_CANDLE_KEY || vars.ONE_CANDLE_KEY }}
         run: |
           echo "keylen ${#KEY} keyhash $(printf %s "$KEY" | sha256sum | cut -c1-12)" | tee -a /tmp/diag.txt
           openssl enc -d -aes-256-cbc -pbkdf2 -in one_candle/film.blend.enc -out /tmp/film.blend -k "$KEY" 2>&1 | tee -a /tmp/diag.txt
