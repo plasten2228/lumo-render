@@ -30,10 +30,11 @@ jobs:
         run: |
           echo "keylen ${#KEY} keyhash $(printf %s "$KEY" | sha256sum | cut -c1-12)" | tee -a /tmp/diag.txt
           for w in room street city mini; do cat sock_film/$w.enc.* | openssl enc -d -aes-256-cbc -pbkdf2 -out /tmp/$w.blend -k "$KEY" 2>&1 | tee -a /tmp/diag.txt; done
+          mkdir -p /tmp/code; openssl enc -d -aes-256-cbc -pbkdf2 -in sock_film/code.enc -k "$KEY" | tar xz -C /tmp/code; ls /tmp/code | tee -a /tmp/diag.txt
           ls -la /tmp/*.blend | tee -a /tmp/diag.txt
       - name: render group ${{ matrix.group }}
         run: |
-          G=${{ matrix.group }}; N=3120; SPP=$(sed -n 1p sock_film/trigger.txt | tr -dc 0-9)
+          G=${{ matrix.group }}; N=3120; SPP=9
           FR=$(cat sock_film/todo.txt 2>/dev/null | awk -v g=$G '(NR-1)%20==g' | paste -sd,); [ -n "$FR" ] || FR=$(seq $((G + 1)) 20 $N | paste -sd,)
           cp sock_film/run.py /tmp/run.py
           STOP=$(( $(date +%s) + 300 * 60 )); mkdir -p /tmp/out
