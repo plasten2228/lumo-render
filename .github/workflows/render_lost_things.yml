@@ -13,7 +13,7 @@ jobs:
       fail-fast: false
       max-parallel: 20
       matrix:
-        group: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+        group: [0,1]
     steps:
       - uses: actions/checkout@v4
       - name: system packages
@@ -35,7 +35,7 @@ jobs:
         run: |
           G=${{ matrix.group }}; N=4179; SPP=$(sed -n 1p lost_things/trigger.txt | tr -dc 0-9)
           FR=$(cat lost_things/todo.txt 2>/dev/null | awk -v g=$G '(NR-1)%20==g' | paste -sd,); [ -n "$FR" ] || FR=$(seq $((G + 1)) 20 $N | paste -sd,)
-          echo "import bpy; exec(compile(bpy.data.texts['film_lost.py'].as_string(), 'film_lost.py', 'exec'))" > /tmp/run.py
+          cp lost_things/run.py /tmp/run.py
           STOP=$(( $(date +%s) + 300 * 60 )); mkdir -p /tmp/out
           export FAST=1; for w in above town; do /tmp/blender/blender -b /tmp/$w.blend -P /tmp/run.py -- /tmp/out $SPP 100 $STOP $FR 2>&1 | grep -E "^FRAME|^STOP|Error|line [0-9]+, in" | tee /tmp/log_$w.txt || true; tail -2 /tmp/log_$w.txt >> /tmp/diag.txt; done
           ls /tmp/out | wc -l
@@ -45,8 +45,8 @@ jobs:
           G=${{ matrix.group }}
           echo "steps done; frames $(ls /tmp/out 2>/dev/null | wc -l)" >> /tmp/diag.txt
           mkdir -p /tmp/res && cp /tmp/diag.txt /tmp/res/diag_$G.txt 2>/dev/null || echo none > /tmp/res/diag_$G.txt
-          if ! ls /tmp/out/f*.jpg >/dev/null 2>&1; then cd /tmp/res && git init -q && git config user.name render-bot && git config user.email render-bot@users.noreply.github.com && git add . && git commit -qm diag && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/lt-out-g$G; exit 0; fi
+          if ! ls /tmp/out/f*.jpg >/dev/null 2>&1; then cd /tmp/res && git init -q && git config user.name render-bot && git config user.email render-bot@users.noreply.github.com && git add . && git commit -qm diag && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/lt-out-b$G; exit 0; fi
           mkdir -p /tmp/res && cp /tmp/out/f*.jpg /tmp/res/
           cd /tmp/res && git init -q && git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
           git add . && git commit -qm "lost things group $G"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/lt-out-g$G
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/lt-out-b$G
