@@ -1,0 +1,17 @@
+apt-ok
+blender-ok
+keylen 32 keyhash 4a5e83a1ca9c
+film_c.py
+shots_c.py
+-rw-r--r-- 1 runner runner  50424916 Dec 26 22:47 /tmp/bakery.blend
+-rw-r--r-- 1 runner runner  36322626 Dec 26 22:47 /tmp/gpa.blend
+-rw-r--r-- 1 runner runner  49351463 Dec 26 22:47 /tmp/hall.blend
+-rw-r--r-- 1 runner runner 170266724 Dec 26 22:47 /tmp/street.blend
+00:01.709  cycles           | WARNING CUEW initialization failed: Error opening the library
+FRAME 4255 lit_one 60.2
+00:00.532  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:00.777  cycles           | WARNING CUEW initialization failed: Error opening the library
+FRAME 3368 shelves_ 50.5
+FRAME 1711 door_slam 61.4
+FRAME 2477 eats_wish 46.7
+steps done; frames 6
