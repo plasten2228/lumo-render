@@ -1,0 +1,53 @@
+name: Chain Film render (Blender Cycles CPU)
+on:
+  push:
+    branches: [claude/one-candle]
+    paths: [chain_film/trigger.txt]
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        group: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    steps:
+      - uses: actions/checkout@v4
+      - name: system packages
+        run: |
+          sudo apt-get -qq update 2>&1 | tail -2; echo apt-ok >> /tmp/diag.txt
+          sudo apt-get -qq install -y ffmpeg libegl1 libgl1 libxi6 libxkbcommon0 libsm6 libxrender1 libxxf86vm1 libxfixes3 > /dev/null
+      - name: blender
+        run: |
+          cd /tmp && F=Blender5.2/blender-5.2.6-linux-x64.tar.xz; ok=; for i in 1 2 3; do for M in https://download.blender.org/release https://mirrors.ocf.berkeley.edu/blender/release https://ftp.halifax.rwth-aachen.de/blender/release https://mirror.clarkson.edu/blender/release; do rm -f b.tar.xz; wget -q --tries=2 --timeout=60 $M/$F -O b.tar.xz && tar tJf b.tar.xz >/dev/null 2>&1 && ok=1 && break 2; done; sleep 30; done; [ -n "$ok" ]
+          mkdir -p /tmp/blender && tar xf b.tar.xz -C /tmp/blender --strip-components=1 && rm b.tar.xz && echo blender-ok >> /tmp/diag.txt
+      - name: film file
+        env:
+          KEY: ${{ secrets.ONE_CANDLE_KEY || vars.ONE_CANDLE_KEY }}
+        run: |
+          echo "keylen ${#KEY} keyhash $(printf %s "$KEY" | sha256sum | cut -c1-12)" | tee -a /tmp/diag.txt
+          for w in street giant; do cat chain_film/$w.enc.* | openssl enc -d -aes-256-cbc -pbkdf2 -out /tmp/$w.blend -k "$KEY" 2>&1 | tee -a /tmp/diag.txt; done
+          mkdir -p /tmp/code; openssl enc -d -aes-256-cbc -pbkdf2 -in chain_film/code.enc -k "$KEY" | tar xz -C /tmp/code; ls /tmp/code | tee -a /tmp/diag.txt
+          ls -la /tmp/*.blend | tee -a /tmp/diag.txt
+      - name: render group ${{ matrix.group }}
+        run: |
+          G=${{ matrix.group }}; N=3519; SPP=9
+          FR=$(cat chain_film/todo.txt 2>/dev/null | awk -v g=$G '(NR-1)%20==g' | paste -sd,); [ -n "$FR" ] || FR=$(seq $((G + 1)) 20 $N | paste -sd,)
+          cp chain_film/run.py /tmp/run.py
+          STOP=$(( $(date +%s) + 300 * 60 )); mkdir -p /tmp/out
+          export INFILE=1; for w in giant street; do /tmp/blender/blender -b /tmp/$w.blend -P /tmp/run.py -- /tmp/out $SPP 100 $STOP $FR 2>&1 | grep -E "^FRAME|^STOP|Error|line [0-9]+, in" | tee /tmp/log_$w.txt || true; tail -2 /tmp/log_$w.txt >> /tmp/diag.txt; done
+          ls /tmp/out | wc -l
+      - name: push result
+        if: always()
+        run: |
+          G=${{ matrix.group }}
+          echo "steps done; frames $(ls /tmp/out 2>/dev/null | wc -l)" >> /tmp/diag.txt
+          mkdir -p /tmp/res && cp /tmp/diag.txt /tmp/res/diag_$G.txt 2>/dev/null || echo none > /tmp/res/diag_$G.txt
+          if ! ls /tmp/out/f*.jpg >/dev/null 2>&1; then cd /tmp/res && git init -q && git config user.name render-bot && git config user.email render-bot@users.noreply.github.com && git add . && git commit -qm diag && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/ch-out-g$G; exit 0; fi
+          mkdir -p /tmp/res && cp /tmp/out/f*.jpg /tmp/res/
+          cd /tmp/res && git init -q && git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
+          git add . && git commit -qm "chain film group $G"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/ch-out-g$G
