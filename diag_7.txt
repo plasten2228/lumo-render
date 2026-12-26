@@ -1,0 +1,10 @@
+apt-ok
+blender-ok
+keylen 32 keyhash 4a5e83a1ca9c
+-rw-r--r-- 1 runner runner  39739533 Dec 26 11:36 /tmp/above.blend
+-rw-r--r-- 1 runner runner 212276698 Dec 26 11:36 /tmp/town.blend
+FRAME 3748 crack 58.9
+FRAME 3768 crack 61.0
+FRAME 4148 heavy_end 77.0
+FRAME 4168 heavy_end 75.5
+steps done; frames 209
