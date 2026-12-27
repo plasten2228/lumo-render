@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-11-arm, macos-latest]
+        os: [windows-11-arm]
     defaults:
       run:
         shell: bash
@@ -32,7 +32,7 @@ jobs:
           openssl enc -d -aes-256-cbc -pbkdf2 -in films/ash_king/code.enc -out w/code.tgz -k "$KEY"; tar xzf w/code.tgz -C w/code
           case "$RUNNER_OS" in
             Linux) sudo apt-get -qq update; sudo apt-get -qq install -y libegl1 libgl1 libxi6 libxkbcommon0 libsm6 libxrender1 libxxf86vm1 libxfixes3 >/dev/null; curl -sL $D-linux-x64.tar.xz | tar xJ -C w; echo "BL=$PWD/w/blender-5.2.6-linux-x64/blender" >> $GITHUB_ENV; lscpu | grep -E "Model name|^CPU\(s\)";;
-            Windows) curl -sL $D-windows-arm64.zip -o w/b.zip; (cd w && unzip -q b.zip); echo "BL=$PWD/w/blender-5.2.6-windows-arm64/blender.exe" >> $GITHUB_ENV; echo "CPUS $NUMBER_OF_PROCESSORS";;
+            Windows) curl -sL $D-windows-arm64.zip -o w/b.zip; (cd w && /c/Windows/System32/tar.exe -xf b.zip); echo "BL=$PWD/w/blender-5.2.6-windows-arm64/blender.exe" >> $GITHUB_ENV; echo "CPUS $NUMBER_OF_PROCESSORS";;
             macOS) curl -sL $D-macos-arm64.dmg -o w/b.dmg; hdiutil attach -nobrowse -quiet w/b.dmg -mountpoint w/mnt; echo "BL=$PWD/w/mnt/Blender.app/Contents/MacOS/Blender" >> $GITHUB_ENV; sysctl -n machdep.cpu.brand_string hw.ncpu;;
           esac
       - name: speed
