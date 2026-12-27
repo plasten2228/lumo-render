@@ -1,0 +1,45 @@
+name: Machine speed test
+on:
+  push:
+    branches: [claude/one-candle]
+    paths: [films/bench.txt]
+permissions:
+  contents: read
+jobs:
+  bench:
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-11-arm, macos-latest]
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            films/bench.*
+            films/ash_king/*
+          sparse-checkout-cone-mode: false
+      - name: prepare
+        env:
+          KEY: ${{ secrets.ONE_CANDLE_KEY || vars.ONE_CANDLE_KEY }}
+        run: |
+          mkdir -p w/code w/out; D=https://download.blender.org/release/Blender5.2/blender-5.2.6
+          cat films/ash_king/city.enc.* | openssl enc -d -aes-256-cbc -pbkdf2 -out w/city.blend -k "$KEY"
+          openssl enc -d -aes-256-cbc -pbkdf2 -in films/ash_king/code.enc -out w/code.tgz -k "$KEY"; tar xzf w/code.tgz -C w/code
+          case "$RUNNER_OS" in
+            Linux) sudo apt-get -qq update; sudo apt-get -qq install -y libegl1 libgl1 libxi6 libxkbcommon0 libsm6 libxrender1 libxxf86vm1 libxfixes3 >/dev/null; curl -sL $D-linux-x64.tar.xz | tar xJ -C w; echo "BL=$PWD/w/blender-5.2.6-linux-x64/blender" >> $GITHUB_ENV; lscpu | grep -E "Model name|^CPU\(s\)";;
+            Windows) curl -sL $D-windows-arm64.zip -o w/b.zip; (cd w && unzip -q b.zip); echo "BL=$PWD/w/blender-5.2.6-windows-arm64/blender.exe" >> $GITHUB_ENV; echo "CPUS $NUMBER_OF_PROCESSORS";;
+            macOS) curl -sL $D-macos-arm64.dmg -o w/b.dmg; hdiutil attach -nobrowse -quiet w/b.dmg -mountpoint w/mnt; echo "BL=$PWD/w/mnt/Blender.app/Contents/MacOS/Blender" >> $GITHUB_ENV; sysctl -n machdep.cpu.brand_string hw.ncpu;;
+          esac
+      - name: speed
+        run: |
+          export CODE=w/code INFILE=1; "$BL" -b w/city.blend -P films/bench.py -- w/out 8 100 0 700,701,2600 2>&1 | grep -E "^FRAME|Error|line [0-9]+, in" || true
+          if [ "$RUNNER_OS" = macOS ]; then GPU=METAL "$BL" -b w/city.blend -P films/bench.py -- w/out2 8 100 0 700,701,2600 2>&1 | grep -E "^FRAME|^DEVS|Error|line [0-9]+, in" || true; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pic-${{ matrix.os }}
+          path: w/out*/*.jpg
