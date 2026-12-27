@@ -1,0 +1,19 @@
+dont_drop_him 4948
+apt-ok
+blender-ok
+keylen 32 keyhash 4a5e83a1ca9c
+bendy.py
+flight.py
+monster_move.py
+motions.py
+realfx.py
+shots.py
+stage.py
+vo_words.json
+-rw-r--r-- 1 runner runner 129653489 Dec 27 12:38 /tmp/flood.blend
+-rw-r--r-- 1 runner runner 197451982 Dec 27 12:38 /tmp/sleep.blend
+FRAME 4923 hold_hands 46.3
+FRAME 4943 hold_hands 46.1
+FRAME 4223 eyes_closing 134.6
+STOP 4243
+steps done; frames 229
