@@ -1,2 +1,2 @@
-final_boss 5178 8 hill
-1798371765
+ash_king 5324 8 city
+1798373774
