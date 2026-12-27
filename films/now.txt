@@ -1,2 +1,2 @@
-ash_king 5324 8 city
-1798370336
+paper_crown 5323 8 capital
+1798371023
