@@ -44,11 +44,12 @@ jobs:
           openssl enc -d -aes-256-cbc -pbkdf2 -in films/$NAME/code.enc -k "$KEY" -out w/code.tgz; tar xzf w/code.tgz -C w/code; ls w/code | tee -a w/diag.txt; ls -la w/*.blend | tee -a w/diag.txt
       - name: render group ${{ matrix.group }}
         run: |
+          set +e +o pipefail
           G=${{ matrix.group }}; echo "$NAME $N $SPP $WORLDS"
           FR=$(cat films/$NAME/todo.txt 2>/dev/null | tr -d '\r' | awk -v g=$G '(NR-1)%20==g' | paste -sd,); [ -n "$FR" ] || FR=$(seq $((G + 1)) 20 $N | paste -sd,)
           STOP=$(( $(date +%s) + 320 * 60 )); export INFILE=1 CODE="$R/code"
           for x in $WORLDS; do "$BL" -b "$R/$x.blend" -P "$R/../films/run.py" -- "$R/out" $SPP 100 $STOP $FR 2>&1 | tr -d '\r' | grep -E "^FRAME|^STOP|Error|line [0-9]+, in" | tee w/log_$x.txt || true; tail -2 w/log_$x.txt >> w/diag.txt; done
-          ls w/out | wc -l
+          n=$(ls w/out | wc -l); echo "frames $n"; [ "$n" -gt 0 ]
       - name: push result
         if: always()
         run: |
