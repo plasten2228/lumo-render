@@ -1,0 +1,18 @@
+apt-ok
+blender-ok
+keylen 32 keyhash 4a5e83a1ca9c
+bendy.py
+chain_ctl.py
+film_chain.py
+flight.py
+monster_move.py
+motions.py
+shots_chain.py
+vo_words.json
+-rw-r--r-- 1 runner runner 126277759 Dec 27 02:30 /tmp/giant.blend
+-rw-r--r-- 1 runner runner 253787996 Dec 27 02:30 /tmp/street.blend
+FRAME 3413 school_walks 31.4
+FRAME 3433 school_walks 61.6
+FRAME 3493 on_his_way 48.1
+FRAME 3513 on_his_way 49.8
+steps done; frames 176
