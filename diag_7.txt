@@ -1,0 +1,19 @@
+apt-ok
+blender-ok
+keylen 32 keyhash 4a5e83a1ca9c
+film_sock.py
+pull.json
+shots_sock.py
+-rw-r--r-- 1 runner runner  63323841 Dec 27 04:06 /tmp/city.blend
+-rw-r--r-- 1 runner runner 115997238 Dec 27 04:06 /tmp/mini.blend
+-rw-r--r-- 1 runner runner 104365817 Dec 27 04:06 /tmp/room.blend
+-rw-r--r-- 1 runner runner 201760250 Dec 27 04:06 /tmp/street.blend
+FRAME 2929 two_ 83.3
+FRAME 3070 last 82.8
+FRAME 2380 through 131.1
+FRAME 2454 kids_out 88.2
+FRAME 774 b_punch 83.3
+FRAME 796 explode 98.9
+FRAME 638 school 87.4
+FRAME 667 wedding 66.7
+steps done; frames 28
