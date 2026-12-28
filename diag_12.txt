@@ -1,0 +1,15 @@
+no_returns 5153
+blender-ok
+keylen 32
+bendy.py
+flight.py
+monster_move.py
+motions.py
+realfx.py
+shots.py
+stage.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 252651482 Dec 28 11:19 w/store.blend
+FRAME 5133 the_bill 38.5
+FRAME 5153 the_bill 38.6
+steps done; frames 258
