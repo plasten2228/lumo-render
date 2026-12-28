@@ -1,0 +1,15 @@
+golden_chair 5324
+blender-ok
+keylen 32
+bendy.py
+flight.py
+monster_move.py
+motions.py
+realfx.py
+shots.py
+stage.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 209961796 Dec 28 07:42 w/crown.blend
+FRAME 5293 no2 60.3
+FRAME 5313 no2 59.7
+steps done; frames 266
