@@ -1,0 +1,15 @@
+slide 5324
+blender-ok
+keylen 32
+bendy.py
+flight.py
+monster_move.py
+motions.py
+realfx.py
+shots.py
+stage.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 183614632 Dec 28 04:47 w/park.blend
+FRAME 5302 waves_back 42.4
+FRAME 5322 waves_back 42.1
+steps done; frames 267
