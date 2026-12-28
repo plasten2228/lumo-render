@@ -1,0 +1,15 @@
+paper_crown 5323
+blender-ok
+keylen 32
+bendy.py
+flight.py
+monster_move.py
+motions.py
+realfx.py
+shots.py
+stage.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 185162613 Dec 27 14:13 w/capital.blend
+FRAME 5301 nobody_runs 42.8
+FRAME 5321 nobody_runs 43.5
+steps done; frames 267
