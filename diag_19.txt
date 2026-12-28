@@ -1,0 +1,15 @@
+tenth_giant 5282
+blender-ok
+keylen 32
+bendy.py
+flight.py
+monster_move.py
+motions.py
+realfx.py
+shots.py
+stage.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 197483424 Dec 28 02:41 w/hill.blend
+FRAME 5260 welcome 43.1
+FRAME 5280 welcome 43.8
+steps done; frames 264
