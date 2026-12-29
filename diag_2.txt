@@ -1,0 +1,15 @@
+biggest_coward 5104
+blender-ok
+keylen 32
+bendy.py
+flight.py
+monster_move.py
+motions.py
+realfx.py
+shots.py
+stage.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 87293902 Dec 28 20:40 w/kingdom.blend
+FRAME 4444 that_was_finn 54.6
+FRAME 4844 walk_by 51.3
+steps done; frames 13
