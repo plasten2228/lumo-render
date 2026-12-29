@@ -1,0 +1,15 @@
+sheriff 4930
+blender-ok
+keylen 32
+bendy.py
+flight.py
+monster_move.py
+motions.py
+realfx.py
+shots.py
+stage.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 129165023 Dec 29 00:43 w/west.blend
+FRAME 4892 because_he_is 41.3
+FRAME 4912 because_he_is 40.7
+steps done; frames 246
