@@ -1,0 +1,15 @@
+birthday_giant 4987
+blender-ok
+keylen 32
+bendy.py
+flight.py
+monster_move.py
+motions.py
+realfx.py
+shots.py
+stage.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 125119627 Dec 29 07:01 w/party.blend
+FRAME 4955 it_was_a_hat 55.0
+FRAME 4975 it_was_a_hat 55.4
+steps done; frames 249
