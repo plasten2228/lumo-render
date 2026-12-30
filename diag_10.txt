@@ -1,0 +1,15 @@
+sky_whale 3903
+blender-ok
+keylen 32
+bendy.py
+flight.py
+monster_move.py
+motions.py
+realfx.py
+shots.py
+stage.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 225866496 Dec 30 05:41 w/whale.blend
+FRAME 3871 still_his_birthday 49.9
+FRAME 3891 still_his_birthday 48.7
+steps done; frames 195
