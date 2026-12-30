@@ -1,0 +1,15 @@
+footprints 4406
+blender-ok
+keylen 32
+bendy.py
+flight.py
+monster_move.py
+motions.py
+realfx.py
+shots.py
+stage.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 228712103 Dec 29 23:50 w/prints.blend
+FRAME 4375 the_cookie_jar_again 37.6
+FRAME 4395 the_cookie_jar_again 37.4
+steps done; frames 220
