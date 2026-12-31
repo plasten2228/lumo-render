@@ -1,0 +1,15 @@
+look_down_w 4379
+blender-ok
+keylen 32
+bendy.py
+flight.py
+monster_move.py
+motions.py
+realfx.py
+shots.py
+stage.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 263668034 Dec 30 22:34 w/gorge.blend
+FRAME 3805 the_baker_found_her_brother 108.8
+FRAME 3825 the_baker_found_her_brother 49.5
+steps done; frames 2
