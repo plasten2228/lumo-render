@@ -1,0 +1,15 @@
+night_curtain_w 4072
+blender-ok
+keylen 32
+bendy.py
+flight.py
+monster_move.py
+motions.py
+realfx.py
+shots.py
+stage.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 253485228 Dec 30 22:23 w/veil.blend
+FRAME 2706 the_moon_rolled 46.9
+FRAME 2726 down_main_street 47.2
+steps done; frames 7
