@@ -1,0 +1,15 @@
+statues_w 4379
+blender-ok
+keylen 32
+bendy.py
+flight.py
+monster_move.py
+motions.py
+realfx.py
+shots.py
+stage.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 244907826 Dec 30 22:24 w/port.blend
+FRAME 4020 thats_why 42.1
+FRAME 4040 thats_why 41.5
+steps done; frames 8
