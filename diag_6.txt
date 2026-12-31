@@ -1,0 +1,15 @@
+look_down 4379
+blender-ok
+keylen 32
+bendy.py
+flight.py
+monster_move.py
+motions.py
+realfx.py
+shots.py
+stage.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 263668034 Dec 30 19:07 w/gorge.blend
+FRAME 4347 everybody_waves 33.0
+FRAME 4367 everybody_waves 32.7
+steps done; frames 219
