@@ -1,0 +1,15 @@
+echo_run 4015
+blender-ok
+keylen 32
+bendy.py
+flight.py
+monster_move.py
+motions.py
+realfx.py
+shots.py
+stage.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 187267803 Dec 30 22:37 w/canyon.blend
+FRAME 3978 what_my_echo_says 39.5
+FRAME 3998 what_my_echo_says 37.9
+steps done; frames 200
