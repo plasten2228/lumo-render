@@ -1,0 +1,11 @@
+mail_bank 1686
+blender-ok
+keylen 32
+film.py
+stage.py
+toon.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 67407549 Jan  1 13:02 w/mailt.blend
+FRAME 1652  77.7
+FRAME 1672  79.0
+steps done; frames 84
