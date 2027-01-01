@@ -1,0 +1,16 @@
+one_drop 4315
+blender-ok
+keylen 32
+bendy.py
+flight.py
+joint.py
+monster_move.py
+motions.py
+realfx.py
+shots.py
+stage.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 202324021 Dec 31 18:35 w/well.blend
+FRAME 4282 somebodys_always_inside 57.5
+FRAME 4302 somebodys_always_inside 56.5
+steps done; frames 216
