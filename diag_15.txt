@@ -1,0 +1,11 @@
+island_ship 2205
+blender-ok
+keylen 32
+film.py
+stage.py
+toon.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 179575390 Jan  1 04:03 w/isle.blend
+FRAME 2176  132.9
+FRAME 2196  134.9
+steps done; frames 110
