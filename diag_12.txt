@@ -1,0 +1,2 @@
+volcano_clock 4278
+steps done; frames 0
