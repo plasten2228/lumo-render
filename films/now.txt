@@ -1,2 +1,2 @@
-mail_bank 1686 8 mailt
-1798832762
+mine_rat 1817 8 minet
+1798835427
