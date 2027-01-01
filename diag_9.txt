@@ -1,0 +1,11 @@
+ship_balls 1980
+blender-ok
+keylen 32
+shots.py
+stage.py
+toon.py
+vo_words.json
+-rw-r--r-- 1 runneradmin 197121 95594364 Jan  1 00:29 w/harbour.blend
+FRAME 1950 duck 60.3
+FRAME 1970 duck 60.0
+steps done; frames 99
